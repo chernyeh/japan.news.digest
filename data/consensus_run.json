@@ -1,14 +1,14 @@
 {
-  "attempted": 977,
-  "companies_with_consensus": 977,
-  "companies_with_guidance": 938,
-  "consensus_rows": 3685,
-  "guidance_rows": 5115,
+  "attempted": 976,
+  "companies_with_consensus": 976,
+  "companies_with_guidance": 936,
+  "consensus_rows": 3681,
+  "guidance_rows": 5105,
   "jquants_failures": 0,
   "jquants_key_present": true,
   "jquants_key_rejected": false,
-  "ran_at": "2026-11-22",
+  "ran_at": "2026-11-29",
   "sample_errors": [],
-  "universe": 977,
+  "universe": 976,
   "yahoo_failures": 0
 }

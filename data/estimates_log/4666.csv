@@ -27,6 +27,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-24,eps,FY2026,consensus,226.09338,yfinance,backfill,2026-10-24
 2026-02-27,eps,FY2026,ytd_1q,34.02,jquants,filing,2026-11-01
 2026-06-15,eps,FY2026,ytd_2q,173.75,jquants,filing,2026-11-01
+2026-08-31,eps,FY2026,ytd_3q,212.97,jquants,filing,2026-11-29
 2026-08-27,eps,FY2027,consensus,159.53787,yfinance,backfill,2026-08-27
 2026-08-27,eps,FY2027,consensus,199.54317,yfinance,backfill,2026-08-27
 2026-08-27,eps,FY2027,consensus,159.53787,yfinance,backfill,2026-08-27
@@ -55,6 +56,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-06-15,net_profit,FY2026,company_h1,-19000000000.0,jquants,backfill,2026-09-12
 2026-02-27,net_profit,FY2026,ytd_1q,5806000000.0,jquants,filing,2026-11-01
 2026-06-15,net_profit,FY2026,ytd_2q,29657000000.0,jquants,filing,2026-11-01
+2026-08-31,net_profit,FY2026,ytd_3q,36354000000.0,jquants,filing,2026-11-29
 2024-12-16,net_sales,FY2024,actual,370913000000.0,jquants,filing,2026-11-01
 2024-09-17,net_sales,FY2024,company,357000000000.0,jquants,backfill,2024-09-17
 2024-09-17,net_sales,FY2024,ytd_3q,270216000000.0,jquants,filing,2026-11-01
@@ -76,6 +78,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-17,net_sales,FY2026,consensus,411761299290.0,yfinance,backfill,2026-10-17
 2026-02-27,net_sales,FY2026,ytd_1q,106549000000.0,jquants,filing,2026-11-01
 2026-06-15,net_sales,FY2026,ytd_2q,202275000000.0,jquants,filing,2026-11-01
+2026-08-31,net_sales,FY2026,ytd_3q,304049000000.0,jquants,filing,2026-11-29
 2026-08-27,net_sales,FY2027,consensus,446391838330.0,yfinance,backfill,2026-08-27
 2026-08-27,net_sales,FY2027,consensus,424921972000.0,yfinance,backfill,2026-08-27
 2026-08-27,net_sales,FY2027,consensus,446391838330.0,yfinance,backfill,2026-08-27
@@ -101,6 +104,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2025-12-15,operating_profit,FY2026,company_h1,16200000000.0,jquants,filing,2026-11-01
 2026-02-27,operating_profit,FY2026,ytd_1q,9194000000.0,jquants,filing,2026-11-01
 2026-06-15,operating_profit,FY2026,ytd_2q,17295000000.0,jquants,filing,2026-11-01
+2026-08-31,operating_profit,FY2026,ytd_3q,28946000000.0,jquants,filing,2026-11-29
 2024-12-16,ordinary_profit,FY2024,actual,35445000000.0,jquants,filing,2026-11-01
 2024-09-17,ordinary_profit,FY2024,company,31000000000.0,jquants,backfill,2024-09-17
 2024-09-17,ordinary_profit,FY2024,ytd_3q,24014000000.0,jquants,filing,2026-11-01
@@ -115,6 +119,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2025-12-15,ordinary_profit,FY2026,company_h1,14500000000.0,jquants,filing,2026-11-01
 2026-02-27,ordinary_profit,FY2026,ytd_1q,8341000000.0,jquants,filing,2026-11-01
 2026-06-15,ordinary_profit,FY2026,ytd_2q,15730000000.0,jquants,filing,2026-11-01
+2026-08-31,ordinary_profit,FY2026,ytd_3q,26726000000.0,jquants,filing,2026-11-29
 2024-12-16,shares,FY2024,actual,171048369.0,jquants,filing,2026-11-01
 2024-09-17,shares,FY2024,ytd_3q,171048369.0,jquants,filing,2026-11-01
 2025-12-15,shares,FY2025,actual,171048369.0,jquants,filing,2026-11-01
@@ -123,6 +128,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2025-09-16,shares,FY2025,ytd_3q,171048369.0,jquants,filing,2026-11-01
 2026-02-27,shares,FY2026,ytd_1q,171048369.0,jquants,filing,2026-11-01
 2026-06-15,shares,FY2026,ytd_2q,171048369.0,jquants,filing,2026-11-01
+2026-08-31,shares,FY2026,ytd_3q,171048369.0,jquants,filing,2026-11-29
 2024-12-16,treasury,FY2024,actual,455109.0,jquants,filing,2026-11-01
 2024-09-17,treasury,FY2024,ytd_3q,455109.0,jquants,filing,2026-11-01
 2025-12-15,treasury,FY2025,actual,382497.0,jquants,filing,2026-11-01
@@ -131,3 +137,4 @@ date,metric,fy,basis,value,source,origin,logged_at
 2025-09-16,treasury,FY2025,ytd_3q,379310.0,jquants,filing,2026-11-01
 2026-02-27,treasury,FY2026,ytd_1q,382495.0,jquants,filing,2026-11-01
 2026-06-15,treasury,FY2026,ytd_2q,317202.0,jquants,filing,2026-11-01
+2026-08-31,treasury,FY2026,ytd_3q,317252.0,jquants,filing,2026-11-29
