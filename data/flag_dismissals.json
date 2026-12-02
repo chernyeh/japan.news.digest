@@ -36,6 +36,19 @@
       "text": "3Q FY26 (13 Nov): beat cons. +77.0% on OP, but stock -11.6% vs TOPIX · priced in / over-owned? (rule 10)"
     }
   ],
+  "4612": [
+    {
+      "code": "4612",
+      "date": "2026-12-02",
+      "flag": "4612|peer_beat_fell|4004:2026-11-13",
+      "id": "4612|peer_beat_fell|4004:2026-11-13@2026-12-02",
+      "kind": "peer_beat_fell",
+      "name": "Nippon Paint Holdings Co., Ltd.",
+      "severity": "info",
+      "short": "Peer beat, fell",
+      "text": "Sector peer beat, stock fell vs TOPIX: Resonac Holdings Corporation -11.6% · sector priced in?"
+    }
+  ],
   "4919": [
     {
       "code": "4919",
