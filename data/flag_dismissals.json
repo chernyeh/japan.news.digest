@@ -11,5 +11,29 @@
       "short": "Beat, stock fell",
       "text": "2Q FY27 (9 Nov): beat cons. +237.9% on OP, but stock -12.9% vs TOPIX · priced in / over-owned? (rule 10)"
     }
+  ],
+  "4004": [
+    {
+      "code": "4004",
+      "date": "2026-12-02",
+      "flag": "4004|cons_rev|2026-11-13|Cons. mixed|act",
+      "id": "4004|cons_rev|2026-11-13|Cons. mixed|act@2026-12-02",
+      "kind": "cons_rev",
+      "name": "Resonac Holdings Corporation",
+      "severity": "act",
+      "short": "Cons. mixed",
+      "text": "Since 3Q FY26 (13 Nov): cons. EPS FY26 -20.7%, FY27 +12.7% (Yahoo) · EPS FY26 ¥587.8→466.2 · stock +2.0% vs TOPIX · near yr cut, outer yr raised · stock up on a cut → looking through / short cover?"
+    },
+    {
+      "code": "4004",
+      "date": "2026-12-02",
+      "flag": "4004|beat_fell|2026-11-13",
+      "id": "4004|beat_fell|2026-11-13@2026-12-02",
+      "kind": "beat_fell",
+      "name": "Resonac Holdings Corporation",
+      "severity": "warn",
+      "short": "Beat, stock fell",
+      "text": "3Q FY26 (13 Nov): beat cons. +77.0% on OP, but stock -11.6% vs TOPIX · priced in / over-owned? (rule 10)"
+    }
   ]
 }
