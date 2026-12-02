@@ -36,6 +36,30 @@
       "text": "3Q FY26 (13 Nov): beat cons. +77.0% on OP, but stock -11.6% vs TOPIX · priced in / over-owned? (rule 10)"
     }
   ],
+  "4919": [
+    {
+      "code": "4919",
+      "date": "2026-12-02",
+      "flag": "4919|peer_beat_fell|2802:2026-11-09",
+      "id": "4919|peer_beat_fell|2802:2026-11-09@2026-12-02",
+      "kind": "peer_beat_fell",
+      "name": "Milbon Co., Ltd.",
+      "severity": "info",
+      "short": "Peer beat, fell",
+      "text": "Sector peer beat, stock fell vs TOPIX: Ajinomoto Co., Inc. -12.9% · sector priced in?"
+    },
+    {
+      "code": "4919",
+      "date": "2026-12-02",
+      "flag": "4919|cons_rev|2026-11-16|Cons. raised|warn",
+      "id": "4919|cons_rev|2026-11-16|Cons. raised|warn@2026-12-02",
+      "kind": "cons_rev",
+      "name": "Milbon Co., Ltd.",
+      "severity": "warn",
+      "short": "Cons. raised",
+      "text": "Since 3Q FY26 (16 Nov): cons. EPS FY26 +3.3% (Yahoo) · EPS FY26 ¥144.9→149.7 · stock +13.3% vs TOPIX · upgrade being priced in"
+    }
+  ],
   "6504": [
     {
       "code": "6504",
