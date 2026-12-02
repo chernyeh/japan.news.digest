@@ -1,0 +1,15 @@
+{
+  "2802": [
+    {
+      "code": "2802",
+      "date": "2026-12-02",
+      "flag": "2802|beat_fell|2026-11-09",
+      "id": "2802|beat_fell|2026-11-09@2026-12-02",
+      "kind": "beat_fell",
+      "name": "Ajinomoto Co., Inc.",
+      "severity": "warn",
+      "short": "Beat, stock fell",
+      "text": "2Q FY27 (9 Nov): beat cons. +237.9% on OP, but stock -12.9% vs TOPIX · priced in / over-owned? (rule 10)"
+    }
+  ]
+}
