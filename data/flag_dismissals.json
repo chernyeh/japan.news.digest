@@ -73,6 +73,30 @@
       "text": "Since 2Q FY27 (6 Nov): cons. EPS FY27 +2.7%, FY28 +3.7% (Yahoo) · EPS FY27 ¥809.7→831.7 · stock +2.8% vs TOPIX · upgrade being priced in"
     }
   ],
+  "6588": [
+    {
+      "code": "6588",
+      "date": "2026-12-02",
+      "flag": "6588|peer_beat_fell|6952:2026-11-12",
+      "id": "6588|peer_beat_fell|6952:2026-11-12@2026-12-02",
+      "kind": "peer_beat_fell",
+      "name": "Toshiba Tec Corporation",
+      "severity": "info",
+      "short": "Peer beat, fell",
+      "text": "Sector peer beat, stock fell vs TOPIX: Casio Computer Co.,Ltd. -2.8% · sector priced in?"
+    },
+    {
+      "code": "6588",
+      "date": "2026-12-02",
+      "flag": "6588|beat_fell|2026-11-19",
+      "id": "6588|beat_fell|2026-11-19@2026-12-02",
+      "kind": "beat_fell",
+      "name": "Toshiba Tec Corporation",
+      "severity": "warn",
+      "short": "Beat, stock fell",
+      "text": "2Q FY27 (19 Nov): OP guide raised +10.0%, but stock -0.6% vs TOPIX · priced in / over-owned? (rule 10)"
+    }
+  ],
   "6952": [
     {
       "code": "6952",
