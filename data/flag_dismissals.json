@@ -157,5 +157,18 @@
       "short": "Beat, stock fell",
       "text": "2Q FY27 (6 Nov): beat cons. +0.3% on OP, but stock -13.9% vs TOPIX · priced in / over-owned? (rule 10)"
     }
+  ],
+  "9983": [
+    {
+      "code": "9983",
+      "date": "2026-12-02",
+      "flag": "9983|peer_beat_fell|8136:2026-11-06",
+      "id": "9983|peer_beat_fell|8136:2026-11-06@2026-12-02",
+      "kind": "peer_beat_fell",
+      "name": "Fast Retailing Co., Ltd.",
+      "severity": "info",
+      "short": "Peer beat, fell",
+      "text": "Sector peer beat, stock fell vs TOPIX: Sanrio Company, Ltd. -13.9% · sector priced in?"
+    }
   ]
 }
