@@ -35,5 +35,40 @@
       "short": "Beat, stock fell",
       "text": "3Q FY26 (13 Nov): beat cons. +77.0% on OP, but stock -11.6% vs TOPIX · priced in / over-owned? (rule 10)"
     }
+  ],
+  "6952": [
+    {
+      "code": "6952",
+      "date": "2026-12-02",
+      "flag": "6952|peer_beat_fell|6588:2026-11-19",
+      "id": "6952|peer_beat_fell|6588:2026-11-19@2026-12-02",
+      "kind": "peer_beat_fell",
+      "name": "Casio Computer Co.,Ltd.",
+      "severity": "info",
+      "short": "Peer beat, fell",
+      "text": "Sector peer beat, stock fell vs TOPIX: Toshiba Tec Corporation -0.6% · sector priced in?"
+    },
+    {
+      "code": "6952",
+      "date": "2026-12-02",
+      "flag": "6952|cons_rev|2026-11-12|Cons. raised|warn",
+      "id": "6952|cons_rev|2026-11-12|Cons. raised|warn@2026-12-02",
+      "kind": "cons_rev",
+      "name": "Casio Computer Co.,Ltd.",
+      "severity": "warn",
+      "short": "Cons. raised",
+      "text": "Since 2Q FY27 (12 Nov): cons. EPS FY27 +2.9%, FY28 +3.2% (Yahoo) · EPS FY27 ¥124.2→127.8 · stock +2.1% vs TOPIX · upgrade being priced in"
+    },
+    {
+      "code": "6952",
+      "date": "2026-12-02",
+      "flag": "6952|beat_fell|2026-11-12",
+      "id": "6952|beat_fell|2026-11-12@2026-12-02",
+      "kind": "beat_fell",
+      "name": "Casio Computer Co.,Ltd.",
+      "severity": "warn",
+      "short": "Beat, stock fell",
+      "text": "2Q FY27 (12 Nov): beat cons. +10.2% on OP, but stock -2.8% vs TOPIX · priced in / over-owned? (rule 10)"
+    }
   ]
 }
