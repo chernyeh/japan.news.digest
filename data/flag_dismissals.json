@@ -83,5 +83,18 @@
       "short": "Beat, stock fell",
       "text": "2Q FY27 (12 Nov): beat cons. +10.2% on OP, but stock -2.8% vs TOPIX · priced in / over-owned? (rule 10)"
     }
+  ],
+  "6971": [
+    {
+      "code": "6971",
+      "date": "2026-12-02",
+      "flag": "6971|cons_rev|2026-11-02|Cons. raised|warn",
+      "id": "6971|cons_rev|2026-11-02|Cons. raised|warn@2026-12-02",
+      "kind": "cons_rev",
+      "name": "Kyocera Corporation",
+      "severity": "warn",
+      "short": "Cons. raised",
+      "text": "Since 2Q FY27 (2 Nov): cons. EPS FY27 +2.6%, FY28 +6.0% (Yahoo) · EPS FY27 ¥131.0→134.4 · stock -13.3% vs TOPIX · upgrade not rewarded → priced in / over-owned? (rule 10)"
+    }
   ]
 }
