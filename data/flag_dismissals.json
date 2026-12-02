@@ -120,5 +120,18 @@
       "short": "Cons. raised",
       "text": "Since 2Q FY27 (2 Nov): cons. EPS FY27 +2.6%, FY28 +6.0% (Yahoo) · EPS FY27 ¥131.0→134.4 · stock -13.3% vs TOPIX · upgrade not rewarded → priced in / over-owned? (rule 10)"
     }
+  ],
+  "8136": [
+    {
+      "code": "8136",
+      "date": "2026-12-02",
+      "flag": "8136|beat_fell|2026-11-06",
+      "id": "8136|beat_fell|2026-11-06@2026-12-02",
+      "kind": "beat_fell",
+      "name": "Sanrio Company, Ltd.",
+      "severity": "warn",
+      "short": "Beat, stock fell",
+      "text": "2Q FY27 (6 Nov): beat cons. +0.3% on OP, but stock -13.9% vs TOPIX · priced in / over-owned? (rule 10)"
+    }
   ]
 }
