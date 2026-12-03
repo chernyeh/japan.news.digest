@@ -15,6 +15,10 @@ date,metric,fy,basis,value,source,origin,logged_at
 2024-11-07,eps,FY2025,ytd_2q,104.17,jquants,filing,2026-11-01
 2025-02-10,eps,FY2025,ytd_3q,214.2,jquants,filing,2026-11-01
 2026-05-14,eps,FY2026,actual,94.93,jquants,filing,2026-11-01
+2026-12-03,eps,FY2026,actual_q1,18.92,typed:Koyfin,typed,2026-12-03
+2026-12-03,eps,FY2026,actual_q2,21.64,typed:Koyfin,typed,2026-12-03
+2026-12-03,eps,FY2026,actual_q3,27.05,typed:Koyfin,typed,2026-12-03
+2026-12-03,eps,FY2026,actual_q4,27.32,typed:Koyfin,typed,2026-12-03
 2025-05-13,eps,FY2026,company,326.21,jquants,backfill,2025-05-13
 2025-08-07,eps,FY2026,company,373.31,jquants,filing,2026-11-01
 2025-11-07,eps,FY2026,company,478.4,jquants,filing,2026-11-01
@@ -25,6 +29,8 @@ date,metric,fy,basis,value,source,origin,logged_at
 2025-08-07,eps,FY2026,ytd_1q,113.51,jquants,filing,2026-11-01
 2025-11-07,eps,FY2026,ytd_2q,243.35,jquants,filing,2026-11-01
 2026-02-09,eps,FY2026,ytd_3q,405.67,jquants,filing,2026-11-01
+2026-12-03,eps,FY2027,actual_q1,48.58,typed:Koyfin,typed,2026-12-03
+2026-12-03,eps,FY2027,actual_q2,60.29,typed:Koyfin,typed,2026-12-03
 2026-05-14,eps,FY2027,company,94.22,jquants,backfill,2026-08-27
 2026-06-18,eps,FY2027,company,138.31,jquants,backfill,2026-09-12
 2026-08-07,eps,FY2027,company,196.88,jquants,backfill,2026-10-31
@@ -43,6 +49,8 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-24,eps,FY2027,consensus,203.48943,yfinance,backfill,2026-10-24
 2026-11-14,eps,FY2027,consensus,214.11421,yfinance,collect,2026-11-14
 2026-11-29,eps,FY2027,consensus,213.23157,yfinance,collect,2026-11-29
+2026-12-03,eps,FY2027,consensus_q3,51.68,typed:Koyfin,typed,2026-12-03
+2026-12-03,eps,FY2027,consensus_q4,63.57,typed:Koyfin,typed,2026-12-03
 2026-08-07,eps,FY2027,ytd_1q,48.58,jquants,filing,2026-11-01
 2026-08-27,eps,FY2028,consensus,210.947,yfinance,backfill,2026-08-27
 2026-09-05,eps,FY2028,consensus,217.04726,yfinance,backfill,2026-09-05
@@ -54,6 +62,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-24,eps,FY2028,consensus,233.01501,yfinance,backfill,2026-10-24
 2026-11-14,eps,FY2028,consensus,233.41048,yfinance,collect,2026-11-14
 2026-11-29,eps,FY2028,consensus,238.87279,yfinance,collect,2026-11-29
+2026-12-03,eps,FY2029,consensus,280.91,typed:Koyfin,typed,2026-12-03
 2025-05-13,net_profit,FY2025,actual,91123000000.0,jquants,filing,2026-11-01
 2024-11-07,net_profit,FY2025,company,62000000000.0,jquants,backfill,2024-11-07
 2025-02-10,net_profit,FY2025,company,74000000000.0,jquants,backfill,2025-02-10
