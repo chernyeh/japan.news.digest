@@ -628,6 +628,60 @@
     }
   },
   "5803": {
+    "eps|FY2026|actual_q1": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 18.92
+    },
+    "eps|FY2026|actual_q2": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 21.64
+    },
+    "eps|FY2026|actual_q3": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 27.05
+    },
+    "eps|FY2026|actual_q4": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 27.32
+    },
+    "eps|FY2027|actual_q1": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 48.58
+    },
+    "eps|FY2027|actual_q2": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 60.29
+    },
+    "eps|FY2027|consensus_q3": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 51.68
+    },
+    "eps|FY2027|consensus_q4": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 63.57
+    },
+    "eps|FY2029|consensus": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy",
+      "value": 280.91
+    },
     "operating_profit|FY2026|actual_q1": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
