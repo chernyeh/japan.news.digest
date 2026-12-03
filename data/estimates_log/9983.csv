@@ -83,6 +83,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-31,net_sales,FY2026,consensus,4421530471870.0,yfinance,backfill,2026-10-31
 2026-11-18,net_sales,FY2026,consensus,4423083805200.0,yfinance,collect,2026-11-18
 2026-11-28,net_sales,FY2026,consensus,4422203805200.0,yfinance,collect,2026-11-28
+2026-12-03,net_sales,FY2026,consensus,4416004077000.0,yfinance,collect,2026-12-03
 2026-01-08,net_sales,FY2026,ytd_1q,1027745000000.0,jquants,filing,2026-11-01
 2026-04-09,net_sales,FY2026,ytd_2q,2055227000000.0,jquants,filing,2026-11-01
 2026-07-09,net_sales,FY2026,ytd_3q,3065182000000.0,jquants,filing,2026-11-01
