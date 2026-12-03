@@ -628,6 +628,12 @@
     }
   },
   "5803": {
+    "dps|FY2027|company": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy",
+      "value": 80.0
+    },
     "eps|FY2026|actual_q1": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
@@ -664,6 +670,12 @@
       "unit": "jpy",
       "value": 60.29
     },
+    "eps|FY2027|company": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy",
+      "value": 196.86
+    },
     "eps|FY2027|consensus_q3": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
@@ -676,11 +688,23 @@
       "unit": "jpy",
       "value": 63.57
     },
+    "eps|FY2027|ytd_2q": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy",
+      "value": 108.87
+    },
     "eps|FY2029|consensus": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
       "unit": "jpy",
       "value": 280.91
+    },
+    "net_profit|FY2027|ytd_2q": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 180289000000.0
     },
     "net_sales|FY2026|actual_q1": {
       "as_of": "2026-12-03",
@@ -718,6 +742,12 @@
       "unit": "jpy_abs",
       "value": 465420000000.0
     },
+    "net_sales|FY2027|company": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 1768000000000.0
+    },
     "net_sales|FY2027|consensus_q2": {
       "as_of": "2026-12-03",
       "source": "typed",
@@ -735,6 +765,12 @@
       "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 479570000000.0
+    },
+    "net_sales|FY2027|ytd_2q": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 867433000000.0
     },
     "net_sales|FY2029|consensus": {
       "as_of": "2026-12-03",
@@ -778,6 +814,12 @@
       "unit": "jpy_abs",
       "value": 130190000000.0
     },
+    "operating_profit|FY2027|company": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 429000000000.0
+    },
     "operating_profit|FY2027|consensus": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
@@ -802,6 +844,12 @@
       "unit": "jpy_abs",
       "value": 115180000000.0
     },
+    "operating_profit|FY2027|ytd_2q": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 235013000000.0
+    },
     "operating_profit|FY2028|consensus": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
@@ -813,6 +861,12 @@
       "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 599960000000.0
+    },
+    "ordinary_profit|FY2027|ytd_2q": {
+      "as_of": "2026-12-03",
+      "source": "typed:Company data",
+      "unit": "jpy_abs",
+      "value": 243086000000.0
     }
   },
   "6501": {
