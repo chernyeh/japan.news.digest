@@ -91,6 +91,10 @@ date,metric,fy,basis,value,source,origin,logged_at
 2024-11-07,net_sales,FY2025,ytd_2q,447539000000.0,jquants,filing,2026-11-01
 2025-02-10,net_sales,FY2025,ytd_3q,710987000000.0,jquants,filing,2026-11-01
 2026-05-14,net_sales,FY2026,actual,1182358000000.0,jquants,filing,2026-11-01
+2026-12-03,net_sales,FY2026,actual_q1,267910000000.00003,typed:Koyfin,typed,2026-12-03
+2026-12-03,net_sales,FY2026,actual_q2,291090000000.0,typed:Koyfin,typed,2026-12-03
+2026-12-03,net_sales,FY2026,actual_q3,295940000000.0,typed:Koyfin,typed,2026-12-03
+2026-12-03,net_sales,FY2026,actual_q4,327430000000.0,typed:Koyfin,typed,2026-12-03
 2025-05-13,net_sales,FY2026,company,957000000000.0,jquants,backfill,2025-05-13
 2025-08-07,net_sales,FY2026,company,996000000000.0,jquants,filing,2026-11-01
 2025-11-07,net_sales,FY2026,company,1109000000000.0,jquants,filing,2026-11-01
