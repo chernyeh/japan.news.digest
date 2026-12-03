@@ -126,6 +126,10 @@ date,metric,fy,basis,value,source,origin,logged_at
 2024-11-07,operating_profit,FY2025,ytd_2q,55141000000.0,jquants,filing,2026-11-01
 2025-02-10,operating_profit,FY2025,ytd_3q,96274000000.0,jquants,filing,2026-11-01
 2026-05-14,operating_profit,FY2026,actual,188707000000.0,jquants,filing,2026-11-01
+2026-12-03,operating_profit,FY2026,actual_q1,41090000000.0,typed:Koyfin,typed,2026-12-03
+2026-12-03,operating_profit,FY2026,actual_q2,49090000000.0,typed:Koyfin,typed,2026-12-03
+2026-12-03,operating_profit,FY2026,actual_q3,52020000000.0,typed:Koyfin,typed,2026-12-03
+2026-12-03,operating_profit,FY2026,actual_q4,46510000000.0,typed:Koyfin,typed,2026-12-03
 2025-05-13,operating_profit,FY2026,company,122000000000.0,jquants,backfill,2025-05-13
 2025-08-07,operating_profit,FY2026,company,142000000000.0,jquants,filing,2026-11-01
 2025-11-07,operating_profit,FY2026,company,179000000000.0,jquants,filing,2026-11-01
