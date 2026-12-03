@@ -682,27 +682,51 @@
       "unit": "jpy",
       "value": 280.91
     },
+    "net_sales|FY2026|actual_q1": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 267910000000.00003
+    },
+    "net_sales|FY2026|actual_q2": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 291090000000.0
+    },
+    "net_sales|FY2026|actual_q3": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 295940000000.0
+    },
+    "net_sales|FY2026|actual_q4": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 327430000000.0
+    },
     "net_sales|FY2027|actual_q1": {
       "as_of": "2026-12-03",
-      "source": "typed",
+      "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 402010000000.0
     },
     "net_sales|FY2027|actual_q2": {
       "as_of": "2026-12-03",
-      "source": "typed",
+      "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 465420000000.0
     },
     "net_sales|FY2027|consensus_q3": {
       "as_of": "2026-12-03",
-      "source": "typed",
+      "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 440640000000.0
     },
     "net_sales|FY2027|consensus_q4": {
       "as_of": "2026-12-03",
-      "source": "typed",
+      "source": "typed:Koyfin",
       "unit": "jpy_abs",
       "value": 479570000000.0
     },
