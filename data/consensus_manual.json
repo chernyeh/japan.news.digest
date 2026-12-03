@@ -867,6 +867,12 @@
       "source": "typed:Company data",
       "unit": "jpy_abs",
       "value": 243086000000.0
+    },
+    "sh_equity|latest|fin": {
+      "as_of": "2026-12-03",
+      "source": "typed",
+      "unit": "jpy_abs",
+      "value": 597150000000.0
     }
   },
   "6501": {
