@@ -147,6 +147,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-05-14,operating_profit,FY2027,company_h1,92000000000.0,jquants,backfill,2026-08-27
 2026-06-18,operating_profit,FY2027,company_h1,174000000000.0,jquants,backfill,2026-09-12
 2026-08-07,operating_profit,FY2027,company_h1,198000000000.0,jquants,backfill,2026-10-31
+2026-12-03,operating_profit,FY2027,consensus,459040000000.0,typed:Koyfin,typed,2026-12-03
 2026-12-03,operating_profit,FY2027,consensus_q3,109380000000.0,typed:Koyfin,typed,2026-12-03
 2026-12-03,operating_profit,FY2027,consensus_q4,115180000000.0,typed:Koyfin,typed,2026-12-03
 2026-08-07,operating_profit,FY2027,ytd_1q,104828000000.0,jquants,filing,2026-11-01
