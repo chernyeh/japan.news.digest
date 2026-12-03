@@ -718,6 +718,12 @@
       "unit": "jpy_abs",
       "value": 465420000000.0
     },
+    "net_sales|FY2027|consensus_q2": {
+      "as_of": "2026-12-03",
+      "source": "typed",
+      "unit": "jpy_abs",
+      "value": 425000000000.0
+    },
     "net_sales|FY2027|consensus_q3": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
