@@ -628,6 +628,30 @@
     }
   },
   "5803": {
+    "operating_profit|FY2026|actual_q1": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 41090000000.0
+    },
+    "operating_profit|FY2026|actual_q2": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 49090000000.0
+    },
+    "operating_profit|FY2026|actual_q3": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 52020000000.0
+    },
+    "operating_profit|FY2026|actual_q4": {
+      "as_of": "2026-12-03",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 46510000000.0
+    },
     "operating_profit|FY2027|actual_q1": {
       "as_of": "2026-12-03",
       "source": "typed:Koyfin",
