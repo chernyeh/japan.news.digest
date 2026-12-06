@@ -37,6 +37,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-09-12,eps,FY2028,consensus,549.9076,yfinance,backfill,2026-09-12
 2026-09-19,eps,FY2028,consensus,553.4576,yfinance,backfill,2026-09-19
 2026-11-29,eps,FY2028,consensus,531.1576,yfinance,collect,2026-11-29
+2026-12-06,eps,FY2028,consensus,531.1301,yfinance,collect,2026-12-06
 2025-05-13,net_profit,FY2025,actual,57671000000.0,jquants,filing,2026-11-01
 2024-08-09,net_profit,FY2025,company,79000000000.0,jquants,backfill,2024-08-09
 2024-08-09,net_profit,FY2025,ytd_1q,24697000000.0,jquants,filing,2026-11-01
@@ -69,6 +70,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-09-12,net_sales,FY2027,consensus,3062027500000.0,yfinance,backfill,2026-09-12
 2026-09-19,net_sales,FY2027,consensus,3047527500000.0,yfinance,backfill,2026-09-19
 2026-11-29,net_sales,FY2027,consensus,3166640000000.0,yfinance,collect,2026-11-29
+2026-12-06,net_sales,FY2027,consensus,3182890000000.0,yfinance,collect,2026-12-06
 2026-08-06,net_sales,FY2027,ytd_1q,761592000000.0,jquants,filing,2026-11-01
 2026-08-27,net_sales,FY2028,consensus,2829966571430.0,yfinance,backfill,2026-08-27
 2026-08-29,net_sales,FY2028,consensus,2794252285710.0,yfinance,backfill,2026-08-29
@@ -76,6 +78,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-09-12,net_sales,FY2028,consensus,2905121000000.0,yfinance,backfill,2026-09-12
 2026-09-19,net_sales,FY2028,consensus,2913121000000.0,yfinance,backfill,2026-09-19
 2026-11-29,net_sales,FY2028,consensus,2972258500000.0,yfinance,collect,2026-11-29
+2026-12-06,net_sales,FY2028,consensus,2994758500000.0,yfinance,collect,2026-12-06
 2025-05-13,operating_profit,FY2025,actual,128249000000.0,jquants,filing,2026-11-01
 2024-08-09,operating_profit,FY2025,company,154000000000.0,jquants,backfill,2024-08-09
 2024-08-09,operating_profit,FY2025,ytd_1q,45017000000.0,jquants,filing,2026-11-01

@@ -26,6 +26,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-10,eps,FY2026,consensus,57.795,yfinance,backfill,2026-10-10
 2026-11-06,eps,FY2026,consensus,64.8,yfinance,collect,2026-11-06
 2026-11-14,eps,FY2026,consensus,59.9425,yfinance,collect,2026-11-14
+2026-12-06,eps,FY2026,consensus,76.9,yfinance,collect,2026-12-06
 2026-02-05,eps,FY2026,ytd_1q,9.38,jquants,filing,2026-11-01
 2026-05-14,eps,FY2026,ytd_2q,31.3,jquants,filing,2026-11-01
 2026-08-06,eps,FY2026,ytd_3q,43.05,jquants,filing,2026-11-01
@@ -74,6 +75,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-11-06,net_sales,FY2026,consensus,237802000000.0,yfinance,collect,2026-11-06
 2026-11-10,net_sales,FY2026,consensus,237800000000.0,typed:Company data,typed,2026-11-11
 2026-11-14,net_sales,FY2026,consensus,238251949170.0,yfinance,collect,2026-11-14
+2026-12-06,net_sales,FY2026,consensus,262490400000.0,yfinance,collect,2026-12-06
 2026-02-05,net_sales,FY2026,ytd_1q,51910000000.0,jquants,filing,2026-11-01
 2026-05-14,net_sales,FY2026,ytd_2q,112496000000.0,jquants,filing,2026-11-01
 2026-08-06,net_sales,FY2026,ytd_3q,173047000000.0,jquants,filing,2026-11-01

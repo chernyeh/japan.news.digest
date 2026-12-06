@@ -22,11 +22,13 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-02-06,eps,FY2026,company,84.91,jquants,backfill,2026-02-06
 2026-02-06,eps,FY2026,company_h1,35.35,jquants,filing,2026-11-01
 2026-08-27,eps,FY2026,consensus,85.14419,yfinance,backfill,2026-08-27
+2026-12-06,eps,FY2026,consensus,84.47752,yfinance,collect,2026-12-06
 2026-05-01,eps,FY2026,ytd_1q,16.82,jquants,filing,2026-11-01
 2026-08-07,eps,FY2026,ytd_2q,38.42,jquants,filing,2026-11-01
 2026-08-27,eps,FY2027,consensus,90.77363,yfinance,backfill,2026-08-27
 2026-09-12,eps,FY2027,consensus,85.14419,yfinance,backfill,2026-09-12
 2026-10-31,eps,FY2027,consensus,90.77363,yfinance,backfill,2026-10-31
+2026-12-06,eps,FY2027,consensus,89.1403,yfinance,collect,2026-12-06
 2026-09-12,eps,FY2028,consensus,90.77363,yfinance,backfill,2026-09-12
 2025-02-07,net_profit,FY2024,actual,14526000000.0,jquants,filing,2026-11-01
 2024-11-06,net_profit,FY2024,company,14430000000.0,jquants,backfill,2024-11-06
@@ -58,11 +60,13 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-08-07,net_sales,FY2026,company,93000000000.0,jquants,backfill,2026-10-31
 2026-02-06,net_sales,FY2026,company_h1,41400000000.0,jquants,filing,2026-11-01
 2026-08-27,net_sales,FY2026,consensus,93065000000.0,yfinance,backfill,2026-08-27
+2026-12-06,net_sales,FY2026,consensus,93276666670.0,yfinance,collect,2026-12-06
 2026-05-01,net_sales,FY2026,ytd_1q,18485000000.0,jquants,filing,2026-11-01
 2026-08-07,net_sales,FY2026,ytd_2q,43281000000.0,jquants,filing,2026-11-01
 2026-08-27,net_sales,FY2027,consensus,96100000000.0,yfinance,backfill,2026-08-27
 2026-09-12,net_sales,FY2027,consensus,93065000000.0,yfinance,backfill,2026-09-12
 2026-10-31,net_sales,FY2027,consensus,96100000000.0,yfinance,backfill,2026-10-31
+2026-12-06,net_sales,FY2027,consensus,96700000000.0,yfinance,collect,2026-12-06
 2026-09-12,net_sales,FY2028,consensus,96100000000.0,yfinance,backfill,2026-09-12
 2025-02-07,operating_profit,FY2024,actual,19201000000.0,jquants,filing,2026-11-01
 2024-11-06,operating_profit,FY2024,company,19600000000.0,jquants,backfill,2024-11-06

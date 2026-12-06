@@ -19,6 +19,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-04-02,eps,FY2027,company,139.78,jquants,backfill,2026-04-02
 2026-04-02,eps,FY2027,company_h1,84.82,jquants,filing,2026-11-01
 2026-08-27,eps,FY2027,consensus,136.61,yfinance,backfill,2026-08-27
+2026-12-06,eps,FY2027,consensus,135.47,yfinance,collect,2026-12-06
 2026-06-26,eps,FY2027,ytd_1q,62.98,jquants,filing,2026-11-01
 2026-08-27,eps,FY2028,consensus,141.89667,yfinance,backfill,2026-08-27
 2026-11-06,eps,FY2028,consensus,140.7,yfinance,collect,2026-11-06
