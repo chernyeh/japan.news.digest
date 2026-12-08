@@ -140,7 +140,7 @@ def _claude_chunk(client, chunk: list) -> dict:
     attempts = (
         {"output_config": {"format": {"type": "json_schema", "schema": _SCHEMA},
                            "effort": models.FAST_EFFORT},
-         "thinking": {"type": "adaptive"}},
+         "thinking": models.NO_THINKING},
         {},
     )
     resp = None

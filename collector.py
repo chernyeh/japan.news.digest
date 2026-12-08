@@ -674,7 +674,7 @@ Rules:
 - Extract TSE code from article content or known companies (Toyota=7203, Sony=6758, SoftBank=9984, Nintendo=7974, Honda=7267, Keyence=6861, Tokyo Electron=8035, NTT=9432, KDDI=9433, Recruit=6098, Hitachi=6501, Fanuc=6954, Daikin=6367, Mitsubishi UFJ=8306, Sumitomo Mitsui=8316, Mizuho=8411, Fast Retailing=9983, Kokusai Electric=6525, etc.)
 - high confidence = headline explicitly states the action; medium = implied; low = uncertain
 
-Return ONLY a JSON array, no markdown, no explanation:
+Return ONLY a JSON array, no markdown, no explanation. Do not include internal or system XML tags in your response:
 [{{"idx":0,"corp_action":"...","direction":"...","company_code":"...","company_name":"...","confidence":"..."}}]
 
 Headlines:
@@ -687,10 +687,12 @@ Headlines:
                      "content-type": "application/json"},
             json={
                 "model": models.CLASSIFY_MODEL,
-                # Room for Haiku 5.5's thinking as well as the JSON, which it
-                # also counts as ~30% more tokens than Haiku 4.5 did.
+                # Room for the JSON, which Haiku 5.5 counts as ~30% more
+                # tokens than Haiku 4.5 did. A cap, not a charge.
                 "max_tokens": 16000,
                 "output_config": {"effort": models.FAST_EFFORT},
+                # Thinking off: see models.NO_THINKING.
+                "thinking": models.NO_THINKING,
                 "messages": [{"role": "user", "content": prompt}]
             },
             timeout=45,
