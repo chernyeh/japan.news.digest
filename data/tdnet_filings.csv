@@ -1,30 +1,272 @@
 Code,Name,NameEN,Title,TitleEN,PubDateTime,DocUrl,EngUrl
-1557,Ｅ－ＳＳＧＡＴＣ,,State Street SPDR S&P500 ETFに関する日々の開示事項,Daily disclosures for the State Street SPDR S&P500 ETF,2026-12-07 11:40,https://www.release.tdnet.info/inbs/140120261207592455.pdf,
-1326,Ｅ－ワールド,,SPDRゴールド・シェアに関する日々の開示事項,Daily disclosures regarding SPDR Gold Shares,2026-12-07 11:35,https://www.release.tdnet.info/inbs/140120261207592452.pdf,
-1349,Ｅ－ＳＳＧＡ－ＳＩＮ,,アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項,Daily disclosures regarding the Asian Government Bond/Government ETF (official name: ABF Pan-Asia Bond Index Fund),2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592450.pdf,
-2070,Ｎ－三菱ＵＦＪ証ＨＤ,,上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項,"Daily disclosures regarding listed ETNs (issuer: Mitsubishi UFJ Securities Holdings Co., Ltd.)",2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592377.pdf,
-7636,ハンズマン,,2026年11月度 売上高の状況（2026年7月1日～2026年11月30日）,"Sales status for November 2026 (July 1, 2026 to November 30, 2026)",2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592398.pdf,
+1398,ＳＭＤＡＭ　Ｊリート,,ＥＴＦの収益分配のお知らせ,Notice of ETF profit distribution,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208593362.pdf,
+2721,ＪＨＤ,,連結子会社による固定資産の取得（フットサル施設の改修）に関するお知らせ,Notice regarding acquisition of fixed assets (renovation of futsal facility) by a consolidated subsidiary,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261207592539.pdf,
+3653,Ｇ－モルフォ,,通期連結業績予想の修正に関するお知らせ,,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208593314.pdf,
+4521,科研薬,"KAKEN PHARMACEUTICAL CO.,LTD.",当社の農業薬品等に関する事業の会社分割（簡易吸収分割）及び新設子会社の株式譲渡に関するお知らせ,Notice Regarding the Company Split and Transfer of Shares in Kaken’s Crop Protection Products Business,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261130589140.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593309.pdf
+7674,Ｇ－ＮＡＴＴＹＨＤ,,月次報告（2026年11月度）,,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208592925.pdf,
+8103,明和産,Meiwa Corporation,株式の売出し並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ,,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261207592864.pdf,
+8103,明和産,Meiwa Corporation,自己株式取得及び自己株式消却に係る事項の決定に関するお知らせ,Notice Concerning Resolution on Share Repurchase and Share Cancellation,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261207592866.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592867.pdf
+8783,ａｂｃ,,上場株式のトレーディングによる営業外収益の計上並びに引受新株予約権の一部行使に関するお知らせ,,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208593361.pdf,
+9658,ビジ太田昭和,BUSINESS BRAIN SHOWA・OTA INC.,資本業務提携契約の締結、第三者割当による新株式の発行及び主要株主である筆頭株主の異動に関するお知らせ,,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208592938.pdf,
+9658,ビジ太田昭和,BUSINESS BRAIN SHOWA・OTA INC.,自己株式取得に係る事項の決定に関するお知らせ,Notice Concerning Determination of Matters Relating to Acquisition of Treasury Shares,2026-12-08 16:00,https://www.release.tdnet.info/inbs/140120261208592950.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593299.pdf
+7603,ジーイエット,"Gyet Co.,Ltd.",非上場の親会社等の決算に関するお知らせ,,2026-12-08 15:35,https://www.release.tdnet.info/inbs/140120261208593339.pdf,
+1435,ｒｏｂｏｔ　ｈｏｍｅ,robot home Inc.,2026年11月度月次KPI（速報）に関するお知らせ,Notice Concerning Monthly KPI (Preliminary) for November 2026,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592877.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592878.pdf
+1436,Ｇ－グリーンエナジー,,2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結),,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593290.pdf,
+1436,Ｇ－グリーンエナジー,,業績予想の修正（上方修正）に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592971.pdf,
+1436,Ｇ－グリーンエナジー,,2027年4月期第2四半期決算説明資料,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593341.pdf,
+1840,土屋ＨＤ,,通期業績予想の修正及び子会社株式の減損損失計上（個別）に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592905.pdf,
+2164,地域新聞社,,（開示事項の経過）当社第12回Ｂ新株予約権の一部取得（当社普通株式の発行を対価とするもの）及び消却に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593067.pdf,
+2438,Ｇ－アスカネット,"Asukanet Company,Limited",2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結),"Consolidated Financial Results for the Six Months Ended October 31, 2026 [Japanese GAAP]",2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592839.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592863.pdf
+2438,Ｇ－アスカネット,"Asukanet Company,Limited",2027年４月期 中間期決算説明資料,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592840.pdf,
+2984,ヤマイチ,,当社が利用するサーバーへの不正アクセス及び個人情報漏えいの可能性に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593257.pdf,
+3086,Ｊフロント,"J.FRONT RETAILING Co.,Ltd.",株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ,Notice Regarding Suspension of Services and Potential Leakage of Personal Information Due to Unauthorized Access to Systems of PARCO Digital Marketing,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593210.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593214.pdf
+3180,ビューティガレージ,BEAUTY GARAGE Inc.,2027年４月期　第２四半期（中間期）決算短信〔日本基準〕(連結),"[Summary] Financial Results for the Six Months Ended October 31, 2026",2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593104.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593198.pdf
+3180,ビューティガレージ,BEAUTY GARAGE Inc.,2027年４月期　第２四半期決算補足説明資料,2Q FY 2027（Fiscal Year Ended April 2027） Financial Report Supplementary Material,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593213.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593228.pdf
+3180,ビューティガレージ,BEAUTY GARAGE Inc.,剰余金の配当（中間配当）に関するお知らせ,Notice Regarding Dividend of Surplus（Interim Dividend）,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593238.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593243.pdf
+3295,Ｒ－ヒューリックＲＥ,,投資法人債の発行に係る包括決議に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593235.pdf,
+3358,Ｔｒａｉｌｈｅａｄ,,2026年11月の月次売上高（速報）に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593315.pdf,
+3690,イルグルム,,2026年11月の月次売上高（速報）に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592913.pdf,
+3762,テクマト,TECHMATRIX CORPORATION,連結子会社株式の追加取得の決定に関するお知らせ,Notice Regarding the Acquisition of Additional Shares of a Consolidated Subsidiary,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593267.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593270.pdf
+4188,三菱ケミカルグループ,Mitsubishi Chemical Group Corporation,代表執行役の異動に関するお知らせ,Notice Regarding Change to Representative Corporate Executive Officer,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592991.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593000.pdf
+4287,ジャストプラ,,2027年１月期 第３四半期決算短信〔日本基準〕（連結）,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593046.pdf,
+4417,Ｇ－グローバルセキュ,,臨時株主総会招集のための基準日設定に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593186.pdf,
+4478,Ｇ－フリー,freee K.K.,自己株式の取得状況に関するお知らせ,Notice Regarding the Status of Share Repurchases,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592976.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592984.pdf
+4582,Ｇ－シンバイオ製薬,,第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593332.pdf,
+4587,ペプチドリーム,PeptiDream Inc.,Novartis社との提携プログラムに関するアップデートのお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593306.pdf,
+4587,ペプチドリーム,PeptiDream Inc.,臨床マイルストーン達成のお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593316.pdf,
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",ＳＢＩグローバルアセットマネジメント株式会社とＳＢＩインシュアランスグループ株式会社による合併契約締結のお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592983.pdf,
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",合併等による実質的存続性の喪失に係る猶予期間入りの見込みに関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592992.pdf,
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",新たな事業の開始及び定款の一部変更に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593018.pdf,
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",代表取締役の異動及び役員人事について,Notice Regarding Change in Representative Directors and Officer Appointments,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593034.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593039.pdf
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",臨時株主総会開催及び付議議案の決定に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593047.pdf,
+4765,ＳＢＩＧアセットＭ,"SBI Global Asset Management Co.,Ltd.",ＳＢＩインシュアランスグループ株式会社との吸収合併に伴う子会社の異動、親会社、その他の関係会社及び主要株主の異動に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593310.pdf,
+4882,Ｇ－ペルセウス,,第三者割当による第31回新株予約権（行使価額修正条項付）の発行に係る払込完了に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261130588417.pdf,
+4985,アース製薬,Earth Corporation,特許権侵害訴訟における当社勝訴判決の確定に関するお知らせ,Notice Regarding Finality of Judgment in Patent Infringement Litigation (Winning Case),2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593130.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593131.pdf
+5033,Ｇ－ヌーラボ,,当社従業員に対するストックオプション（新株予約権）の発行内容確定に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592841.pdf,
+6141,ＤＭＧ森精機,"DMG MORI CO.,LTD.",譲渡制限付株式報酬としての自己株式の処分に関するお知らせ,Notice Regarding Disposition of Treasury Shares as Restricted Stock Compensation,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592931.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592939.pdf
+6306,日工,"NIKKO CO.,LTD.",2027年3月期 第2四半期 決算説明会スクリプト_質疑応答スクリプト,Financial Results Briefing Script for the Second Quarter of FY2026,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593326.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593331.pdf
+6387,サムコ,SAMCO INC.,2027年７月期 第１四半期決算短信〔日本基準〕（非連結）,"Non-consolidated Financial Results for the Three Months Ended October 31, 2026 (Under Japanese GAAP)",2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592967.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593087.pdf
+7047,Ｇ－ポート,,臨時株主総会に係る基準日設定に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593035.pdf,
+7134,アップガレージＧ,,自己株式の公開買付けの結果及び取得終了に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593135.pdf,
+7203,トヨタ自,TOYOTA MOTOR CORPORATION,自己株式の公開買付けの結果に関するお知らせ,Notice Concerning Results of Tender Offer for Own Shares,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593182.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593185.pdf
+7326,Ｇ－ＳＢＩインシュ,,ＳＢＩグローバルアセットマネジメント株式会社とＳＢＩインシュアランスグループ株式会社による合併契約締結のお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261204591855.pdf,
+7326,Ｇ－ＳＢＩインシュ,,臨時株主総会開催及び付議議案の決定に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593217.pdf,
+7717,Ｖテク,"V Technology Co.,Ltd.",反訴提起のお知らせ,Notice Regarding the Filing of a Counterclaim,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593202.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593237.pdf
+7888,三光合成,SANKO GOSEI LTD.,剰余金の配当（中間配当）に関するお知らせ,Notice Concerning (Interim)Dividends of Surplus,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261125585534.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592912.pdf
+7983,ミロク,,2026年10月期通期連結業績予想の修正に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592692.pdf,
+7983,ミロク,,剰余金の配当に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592763.pdf,
+7997,くろがね工作所,,一時会計監査人の選任に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208592955.pdf,
+8273,イズミ,"IZUMI CO.,LTD.",「令和８年熊本地震」に伴う休業店舗の復旧計画及び営業再開見通し、並びに復旧支出額及び災害関連損失に関するお知らせ,"Notice Regarding Store Recovery and Reopening Plans, Restoration Costs, and Disaster-Related Losses from the 2026 Kumamoto Earthquake",2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261204591945.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593176.pdf
+9143,ＳＧホールディングス,"SG HOLDINGS CO.,LTD.",自己株式の取得状況に関するお知らせ,Notice Regarding Status of Acquisition of Treasury Shares,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593215.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593231.pdf
+9254,Ｇ－ラバブルマーケ,,代表取締役の異動（追加選定）に関するお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593115.pdf,
+9284,Ｉ－カナディアンソラ,"Canadian Solar Infrastructure Fund,Inc.",太陽光発電所月次発電電力量実績及び出力制御による本投資法人の運用資産への影響（2026年11月）に関するお知らせ,The Solar Power Generation and the Impact of the Temporary Output Curtailment (November 2026),2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593011.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593024.pdf
+9759,ＮＳＤ,"NSD CO.,LTD.",2026年11月の月次売上高(速報)に関するお知らせ,Monthly Report of Net Sales (Preliminary Figures),2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593189.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593192.pdf
+9823,マミーマートＨＤ,,2026年11月 月次業績開示のお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593128.pdf,
+9882,イエローハット,YELLOW HAT LTD.,自己株式の取得状況に関するお知らせ,Notice Concerning the Status of the Acquisition of Treasury Shares,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261207592338.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592362.pdf
+9890,マキヤ,,株式の立会外分売についてのお知らせ,,2026-12-08 15:30,https://www.release.tdnet.info/inbs/140120261208593119.pdf,
+1967,ヤマト,,主要株主および主要株主である筆頭株主の異動に関するお知らせ,,2026-12-08 15:00,https://www.release.tdnet.info/inbs/140120261208593229.pdf,
+3071,ストリーム,,2027年１月期第３四半期決算短信〔日本基準〕(連結),,2026-12-08 15:00,https://www.release.tdnet.info/inbs/140120261204592178.pdf,
+8101,ＧＳＩクレオス,,2027年3月期 第2四半期（中間期）決算説明会,,2026-12-08 15:00,https://www.release.tdnet.info/inbs/140120261208593239.pdf,
+2168,パソナグループ,Pasona Group Inc.,公開買付けへの応募結果及び特別利益の計上に関するお知らせ,Notice Regarding the Results of the Tender Offer and the Recording of Extraordinary Income,2026-12-08 14:30,https://www.release.tdnet.info/inbs/140120261208593056.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593066.pdf
+4238,ミライアル,"Miraial Co.,Ltd.",2027年１月期  第３四半期決算短信〔日本基準〕（連結）,"[Summary] Financial Results for the Nine Months Ended October 31, 2026",2026-12-08 14:30,https://www.release.tdnet.info/inbs/140120261208593109.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593240.pdf
+4238,ミライアル,"Miraial Co.,Ltd.",2027年１月期 第3四半期 決算説明資料,,2026-12-08 14:30,https://www.release.tdnet.info/inbs/140120261208593120.pdf,
+1305,Ｅ－ダイワＥＴＦ,,上場ETF（管理会社：大和アセットマネジメント）に関する日々の開示事項,,2026-12-08 14:20,https://www.release.tdnet.info/inbs/140120261208593254.pdf,
+1815,鉄建建設,TEKKEN CORPORATION,投資有価証券の売却についてのお知らせ,Notice Regarding the Sale of Investment Securities,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208592973.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592979.pdf
+2698,キャンドゥ,,2026年11月度　月次売上高前年比速報,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208592954.pdf,
+4234,サンエー化研,,第118期（2027年3月期）中間決算説明会資料,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593147.pdf,
+4507,塩野義薬,"Shionogi & Co.,Ltd.",抗新型コロナウイルス薬 エンシトレルビル フマル酸のCOVID-19の曝露後発症予防における台湾での承認取得について,Shionogi Announces Taiwan Food and Drug Administration Approval of XOCOVA (ensitrelvir) for Post-Exposure Prophylaxis of COVID-19,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593218.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593222.pdf
+7441,Ｍｉｓｕｍｉ,,自己株式の取得状況に関するお知らせ,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261207592664.pdf,
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",2026年10月期 決算短信〔日本基準〕（連結）,"[Summary]Consolidated Financial Results for the Fiscal Year Ended October 31, 2026(Under Japanese GAAP)",2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208592995.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593124.pdf
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",剰余金の配当（増配）に関するお知らせ,Notice Concerning Dividends of Surplus (Dividend Increase),2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593026.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593089.pdf
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",通期個別業績と前期実績値との差異に関するお知らせ,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593059.pdf,
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",「中期経営計画」の策定に関するお知らせ,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593070.pdf,
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",資本コストや株価を意識した経営の実現に向けた対応について（アップデート）,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593075.pdf,
+9824,泉州電業,"SENSHU ELECTRIC CO.,LTD.",投資単位の引下げに関する考え方及び方針等について,,2026-12-08 14:00,https://www.release.tdnet.info/inbs/140120261208593083.pdf,
+3083,スターシーズ,,第９回新株予約権（行使価額固定型）に係る行使停止指定の通知に関するお知らせ,,2026-12-08 13:00,https://www.release.tdnet.info/inbs/140120261208593085.pdf,
+5029,Ｇ－サークレイス,,ＨＨＨ１合同会社による当社株券等に対する公開買付けの結果並びに親会社、主要株主、主要株主である筆頭株主及びその他の関係会社の異動に関するお知らせ,,2026-12-08 13:00,https://www.release.tdnet.info/inbs/140120261204591832.pdf,
+8281,ゼビオＨＤ,"XEBIO holdings CO.,LTD.",豪州 Drummond Golf Pty Ltd の株式取得（子会社化）に係る株式譲渡契約締結及び取得価額に関するお知らせ,Notice Concerning the Execution of the Share Purchase Agreement and the Share Acquisition Price for the Acquisition of Shares of Drummond Golf Pty Ltd,2026-12-08 13:00,https://www.release.tdnet.info/inbs/140120261208593093.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593139.pdf
+9973,ＫＯＺＯＨＤ,,2026年12月期　11月度月次前年比データ（速報値）についてのお知らせ,,2026-12-08 13:00,https://www.release.tdnet.info/inbs/140120261208593122.pdf,
+1557,Ｅ－ＳＳＧＡＴＣ,,State Street SPDR S&P500 ETFに関する日々の開示事項,,2026-12-08 12:30,https://www.release.tdnet.info/inbs/140120261208593162.pdf,
+6073,アサンテ,ASANTE INCORPORATED,2027年３月期　11月度月次売上高のお知らせ,November Monthly Sales Report for FY Ending March 2027,2026-12-08 12:30,https://www.release.tdnet.info/inbs/140120261112577354.pdf,https://www.release.tdnet.info/inbs/ek/140120261112577356.pdf
+8198,ＭＶ東海,,2027年２月期　11月度月次売上高前年比速報,,2026-12-08 12:30,https://www.release.tdnet.info/inbs/140120261208593010.pdf,
+1326,Ｅ－ワールド,,SPDRゴールド・シェアに関する日々の開示事項,,2026-12-08 12:25,https://www.release.tdnet.info/inbs/140120261208593156.pdf,
+1349,Ｅ－ＳＳＧＡ－ＳＩＮ,,アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項,,2026-12-08 12:20,https://www.release.tdnet.info/inbs/140120261208593154.pdf,
+2656,ベクターＨＤ,,合弁会社（子会社）の設立を伴う業務提携に関するお知らせ,,2026-12-08 12:00,https://www.release.tdnet.info/inbs/140120261208593081.pdf,
+2726,パルグループＨＤ,"PAL GROUP Holdings CO.,LTD",当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ,Notice and Apology Regarding Leakage of Personal Information Due to Unauthorized Access to Consolidated Subsidiary's System,2026-12-08 12:00,https://www.release.tdnet.info/inbs/140120261208593063.pdf,https://www.release.tdnet.info/inbs/ek/140120261208593082.pdf
+3662,エイチームＨＤ,,2027年7月期 第1四半期決算説明会 書き起こし,,2026-12-08 12:00,https://www.release.tdnet.info/inbs/140120261208593084.pdf,
+5216,倉元,,（開示事項の経過）当社に対する訴訟の控訴に関するお知らせ,,2026-12-08 12:00,https://www.release.tdnet.info/inbs/140120261208592918.pdf,
+9213,セイファート,,連結子会社からの配当金受領に関するお知らせ,,2026-12-08 11:50,https://www.release.tdnet.info/inbs/140120261207592811.pdf,
+2070,Ｎ－三菱ＵＦＪ証ＨＤ,,上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項,,2026-12-08 11:30,https://www.release.tdnet.info/inbs/140120261208592974.pdf,
+2096,ＧＸオフィスＪリート,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593054.pdf,
+2097,ＧＸ住宅Ｊリート,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593064.pdf,
+2098,ＧＸホテリテＪリート,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593068.pdf,
+2644,ＧＸ半導体日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208592989.pdf,
+2645,ＧＸレジ＆エンタ日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593001.pdf,
+2646,ＧＸメタルビジ日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593005.pdf,
+2847,ＧＸ成長インフラ日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593015.pdf,
+2848,ＧＸ気候変動日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593020.pdf,
+2854,ＧＸテック２０日株,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593036.pdf,
+2858,ＧＸ日経カバコ,,2026年10月期（2026年4月25日～2026年10月24日）決算短信,,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208593048.pdf,
+8766,東京海上,"Tokio Marine Holdings,Inc.",自己株式の取得状況に関するお知らせ,Announcement regarding progress of the share repurchases,2026-12-08 11:00,https://www.release.tdnet.info/inbs/140120261208592975.pdf,https://www.release.tdnet.info/inbs/ek/140120261208592977.pdf
+1329,Ｅ－ブラックロック,,上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項,,2026-12-08 10:00,https://www.release.tdnet.info/inbs/140120261208592923.pdf,
+1671,Ｅ－シンプレクス,,上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項,,2026-12-08 10:00,https://www.release.tdnet.info/inbs/140120261208592946.pdf,
+3001,片倉,,自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ,,2026-12-08 10:00,https://www.release.tdnet.info/inbs/140120261208592956.pdf,
+1479,ｉＦＭＳＣＩ人材設備,,「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ,,2026-12-08 09:30,https://www.release.tdnet.info/inbs/140120261208592921.pdf,
+1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項,,2026-12-08 09:00,https://www.release.tdnet.info/inbs/140120261208592906.pdf,
+1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項,,2026-12-08 09:00,https://www.release.tdnet.info/inbs/140120261208592907.pdf,
+1677,上場外債,,ＥＴＦの収益分配金見込額のお知らせ,,2026-12-08 08:55,https://www.release.tdnet.info/inbs/140120261208592903.pdf,
+2528,ｉＦＪリートコア,,iFreeETFの収益分配金見込額のお知らせ,,2026-12-08 08:50,https://www.release.tdnet.info/inbs/140120261207592834.pdf,
+2865,ＧＸＮＤＸカバコ,,ETFの収益分配金見込額のお知らせ,,2026-12-08 08:50,https://www.release.tdnet.info/inbs/140120261207592843.pdf,
+2866,ＧＸ優先証券,,ETFの収益分配金見込額のお知らせ,,2026-12-08 08:50,https://www.release.tdnet.info/inbs/140120261207592844.pdf,
+2868,ＧＸＳＰＸカバコ,,ETFの収益分配金見込額のお知らせ,,2026-12-08 08:50,https://www.release.tdnet.info/inbs/140120261207592845.pdf,
+2612,かどや製油,,（変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ,,2026-12-07 19:30,https://www.release.tdnet.info/inbs/140120261207592832.pdf,
+3839,ＯＤＫ,,当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ,,2026-12-07 19:30,https://www.release.tdnet.info/inbs/140120261207592730.pdf,
+1950,日本電設,"NIPPON DENSETSU KOGYO CO.,LTD.",株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ,"Notice Concerning Stock Split, Partial Amendment to Articles of Incorporation, Revision of Dividend Forecast, and New Shareholder Benefit Program",2026-12-07 18:00,https://www.release.tdnet.info/inbs/140120261201590019.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592140.pdf
+1950,日本電設,"NIPPON DENSETSU KOGYO CO.,LTD.",完全子会社の吸収合併（簡易合併・略式合併）に関するお知らせ,Notice Concerning Absorption-Type Merger of Wholly Owned Subsidiary(Simplified Merger / Short-Form Merger),2026-12-07 18:00,https://www.release.tdnet.info/inbs/140120261201590001.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592181.pdf
+3848,データアプリ,,投資有価証券売却益（特別利益）の計上に関するお知らせ,,2026-12-07 17:45,https://www.release.tdnet.info/inbs/140120261204592148.pdf,
+3848,データアプリ,,業績予想の修正に関するお知らせ,,2026-12-07 17:45,https://www.release.tdnet.info/inbs/140120261204592077.pdf,
+7504,高速,KOHSOKU CORPORATION,（開示事項の経過）投資有価証券売却益（特別利益）の計上に関するお知らせ,(Update on Previously Disclosed Matter) Notice Regarding Recording of Gain on Sale of Investment Securities (Extraordinary Income),2026-12-07 17:45,https://www.release.tdnet.info/inbs/140120261206592306.pdf,https://www.release.tdnet.info/inbs/ek/140120261206592307.pdf
+2245,独債７－１０ヘッジ有,,ETFの収益分配のお知らせ,,2026-12-07 17:40,https://www.release.tdnet.info/inbs/140120261207592812.pdf,
+2515,ＮＦ外ＲＥＩＴヘ無,,ETFの収益分配のお知らせ,,2026-12-07 17:40,https://www.release.tdnet.info/inbs/140120261207592813.pdf,
+2554,ＮＦ米社債ヘ有,,ETFの収益分配のお知らせ,,2026-12-07 17:40,https://www.release.tdnet.info/inbs/140120261207592814.pdf,
+2647,米債７－１０ヘッジ無,,ETFの収益分配のお知らせ,,2026-12-07 17:40,https://www.release.tdnet.info/inbs/140120261207592815.pdf,
+2648,米債７－１０ヘッジ有,,ETFの収益分配のお知らせ,,2026-12-07 17:40,https://www.release.tdnet.info/inbs/140120261207592816.pdf,
+2982,ＡＤワークスグループ,"A.D.Works Group Co.,Ltd.",2026年12月期第３四半期 決算説明会動画公開のお知らせ,,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261204592269.pdf,
+2982,ＡＤワークスグループ,"A.D.Works Group Co.,Ltd.",「2026年12月期 第３四半期 決算説明会（機関投資家・アナリスト向け）」書き起こし,,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261204592268.pdf,
+3001,片倉,,自己株式の取得及び自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ,,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261207592738.pdf,
+3279,Ｒ－ＡＰＩ,Activia Properties Inc.,資金の借入れに関するお知らせ,Notice Concerning Borrowing of Funds,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261207592423.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592424.pdf
+8897,ミラースＨＤ,"MIRARTH HOLDINGS,Inc.",カシューナッツ事業からの撤退方針の決定に関するお知らせ,Notice Regarding the Decision on the Policy to Withdraw from the Cashew Nut Business,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261207592382.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592386.pdf
+9889,ＪＢＣＣ　ＨＤ,JBCC Holdings Inc.,売出価格等の決定に関するお知らせ,,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261207592388.pdf,
+9889,ＪＢＣＣ　ＨＤ,JBCC Holdings Inc.,（開示事項の経過）自己株式取得に係る事項の決定に関するお知らせ,(Update on Disclosed Matter) Notice Concerning Determination of Matters Related to Acquisition of Own Shares,2026-12-07 17:00,https://www.release.tdnet.info/inbs/140120261207592395.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592400.pdf
+1305,Ｅ－ダイワＥＴＦ,,上場ETF（管理会社：大和アセットマネジメント）に関する日々の開示事項,,2026-12-07 16:50,https://www.release.tdnet.info/inbs/140120261207592752.pdf,
+1762,高松Ｇ,"TAKAMATSU CONSTRUCTION GROUP CO.,LTD.",売出価格等の決定に関するお知らせ,Notice Concerning Determination of Selling Price and Other Matters,2026-12-07 16:45,https://www.release.tdnet.info/inbs/140120261207592767.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592769.pdf
+3800,ユニリタ,,不正アクセスの発生および情報漏えいに関するお知らせ（続報）,,2026-12-07 16:40,https://www.release.tdnet.info/inbs/140120261207592745.pdf,
+3113,ＵＮＩＶＡ・Ｏａｋ,,（開示事項の経過）当社子会社（孫会社）の清算結了並びにこれに伴う特別利益（関係会社清算益）計上に関するお知らせ,,2026-12-07 16:30,https://www.release.tdnet.info/inbs/140120261207592413.pdf,
+3547,ユニシアＨＤ,,月次速報（2026年11月度）,,2026-12-07 16:30,https://www.release.tdnet.info/inbs/140120261207592727.pdf,
+7273,イクヨ,,（開示事項の中止）「事業譲受に関するお知らせ」の見送りに関するお知らせ,,2026-12-07 16:30,https://www.release.tdnet.info/inbs/140120261207592584.pdf,
+8006,ユアサフナ,,売出価格等の決定に関するお知らせ,,2026-12-07 16:20,https://www.release.tdnet.info/inbs/140120261203591266.pdf,
+1992,神田通機,,株主優待制度の変更・拡充に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592719.pdf,
+2464,Ａｏｂａ‐ＢＢＴ,,自己株式の取得状況に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592312.pdf,
+2928,Ａ－ＲＩＺＡＰ　Ｇ,,自己株式の取得状況に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261204591895.pdf,
+3121,マーチャント,,自己株式の取得状況及び取得終了に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592672.pdf,
+3435,サンコーテクノ,,（訂正）2027年3月期第２四半期 決算説明会資料,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592717.pdf,
+3967,Ｇ－エルテス,,当社役職員による当社株式取得に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592642.pdf,
+4071,プラスアルファ,"Plus Alpha Consulting Co.,LTD.",連結子会社からの配当金受領、連結子会社の異動（株式譲渡）及び特別利益の計上に関するお知らせ,"Notice Regarding Receipt of Dividends from a Consolidated Subsidiary, Change in Consolidated Subsidiary (Share Transfer) and Recording of Extraordinar",2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261204592218.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592219.pdf
+4071,プラスアルファ,"Plus Alpha Consulting Co.,LTD.",2027年9月期連結業績予想の修正および 配当予想の修正（特別配当）に関するお知らせ,"Notice of Revisions to Consolidated Earnings Forecast and Dividend Forecast (Special Dividend) for the Fiscal Year Ending September 30, 2027",2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261203591595.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592267.pdf
+4404,ミヨシ油脂,,自己株式の消却に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592498.pdf,
+5892,Ｇ－ｙｕｔｏｒｉ,,連結子会社（完全子会社）の吸収合併（簡易合併・略式合併）、特定子会社の異動及び特別利益（抱合せ株式消滅差益）の計上見込み（個別）に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261204592143.pdf,
+6294,オカダアイヨン,OKADA AIYON CORPORATION,自己株式の取得状況に関するお知らせ,Notice Concerning the Status of Share Repurchase,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592714.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592715.pdf
+6466,ＴＶＥ,,支配株主等に関する事項について,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592590.pdf,
+6537,Ｇ－ＷＡＳＨハウス,,第三者割当による第15回新株予約権の発行に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592620.pdf,
+6537,Ｇ－ＷＡＳＨハウス,,資金調達に関する補足説明資料,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592667.pdf,
+6977,日抵抗器,,株式併合並びに単元株式の定めの廃止及び定款の一部変更に関する臨時株主総会開催のお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261202590545.pdf,
+6977,日抵抗器,,自己株式の消却に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261202590553.pdf,
+7610,テイツー,,2026年11月の月次売上概況のお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592709.pdf,
+7678,あさくま,,2027年1月期 11月度売上高前年対比等のお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592554.pdf,
+7984,コクヨ,"KOKUYO CO.,LTD.",（開示事項の経過）Thien Long Group Corporationの連結子会社化 （特定子会社の異動）の確定に関するお知らせ,Follow-up to Previous Press:  Thien Long Group Corporation to Become Consolidated Subsidiary (Specified  Subsidiary) of Kokuyo,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592493.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592547.pdf
+8739,スパークス,"SPARX Group Co.,Ltd.",2026年11月度（速報値）月末運用資産残高のお知らせ,SPARX Group Announces Assets Under Management for November 2026,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592446.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592448.pdf
+8783,ａｂｃ,,（開示事項の変更）テレンス・クロフォード氏との合弁に向けた子会社（クロフォード・プロダクション・ジャパン株式会社）の設立に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592731.pdf,
+8921,Ｐ－シーズクリエイト,,当座勘定貸越契約（更新）の締結に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592346.pdf,
+9982,タキヒヨー,,自己株式の取得状況に関するお知らせ,,2026-12-07 16:00,https://www.release.tdnet.info/inbs/140120261207592708.pdf,
+3174,ハピネス＆Ｄ,,月次売上高前年比等（速報）に関するお知らせ,,2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261207592540.pdf,
+3854,アイル,I'LL INC.,2027年７月期　第１四半期決算短信〔日本基準〕（連結）,"Consolidated Financial Results for the Three Months Ended October 31,2026",2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261204592151.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592153.pdf
+3983,オロ,"ORO Co.,Ltd.",当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ,Notice and Apology Regarding a Data Leak Caused by Unauthorized Access to Our Service “applog”,2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261207592698.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592725.pdf
+5971,共和工業,,2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）,,2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261204592029.pdf,
+5971,共和工業,,2027年４月期第２四半期累計期間の業績予想値と実績値との差異に関するお知らせ,,2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261204592081.pdf,
+7927,ムトー精工,,自己株式の取得状況に関するお知らせ,,2026-12-07 15:40,https://www.release.tdnet.info/inbs/140120261207592530.pdf,
+1724,シンクレイヤ,,取締役の職務委嘱変更に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592663.pdf,
+2502,アサヒ,"Asahi Group Holdings,Ltd.",業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ,Notice Regarding Disposition of Treasury Shares Under the Performance-Linked Stock Compensation System,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592523.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592542.pdf
+2502,アサヒ,"Asahi Group Holdings,Ltd.",株式報酬制度における株式取得に係る事項の決定に関するお知らせ,Notice Regarding Share Acquisition Under the Stock Compensation System,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592529.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592543.pdf
+2669,カネ美食品,,2026年11月度の売上高のお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592376.pdf,
+2735,ワッツ,,2027年８月期11月度 月次売上高対前年同月比及び店舗数推移に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592392.pdf,
+2782,セリア,,2026年11月度の月次売上高前年比及び店舗数,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592340.pdf,
+3002,グンゼ,GUNZE LIMITED,自己株式の取得状況に関するお知らせ,Notice Concerning the Status of Purchase of Treasury Shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204592083.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592086.pdf
+3093,トレファク,"Treasure Factory Co.,LTD.",2026年11月 月次売上概況（単体）,Monthly Sales Summary (November 2026) [Non-Consolidated],2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592689.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592691.pdf
+3133,Ｇ－海帆,,連結子会社における運営店舗の事業譲渡及び特別利益の計上見込みに関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592582.pdf,
+3160,大光,,月次売上高及び前年比についてのお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204592191.pdf,
+3193,エターナルホスピＧ,"Eternal Hospitality Group Co.,Ltd.",月次報告（2026年11月度）,Monthly Report (November 2026),2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592559.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592603.pdf
+3197,すかいらーくＨＤ,"SKYLARK HOLDINGS CO.,LTD.",2026年11月度　すかいらーくグループIRレポート,November 2026 Skylark Group Monthly IR Report,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592627.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592628.pdf
+3204,トーア紡,,投資有価証券売却益（特別利益）の計上に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592599.pdf,
+3371,ソフトクリエＨＤ,SOFTCREATE HOLDINGS CORP.,配当方針の変更（累進配当の導入）及び配当予想の修正（増配）に関するお知らせ,Notice Regarding Change in Dividend Policy (Introduction of Progressive　Dividends) and Revision of Dividend Forecast (Dividend Increase),2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261201589682.pdf,https://www.release.tdnet.info/inbs/ek/140120261201589994.pdf
+3371,ソフトクリエＨＤ,SOFTCREATE HOLDINGS CORP.,株式分割及び株式分割に伴う定款の一部変更並びに株主優待制度の一部変更（拡充）に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261201589707.pdf,
+3466,Ｒ－ラサールロジ,LaSalle LOGIPORT REIT,国内資産の取得（LPC1合同会社 B号匿名組合出資持分）に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592624.pdf,
+3466,Ｒ－ラサールロジ,LaSalle LOGIPORT REIT,国内不動産信託受益権の譲渡に係る譲渡先変更に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592600.pdf,
+3484,イノベーションＨＤ,"Innovation Holdings CO.,LTD.",（開示事項の経過）第３回新株予約権（行使価額修正条項及び停止要請条項付）の取得及び消却に関するお知らせ,(Progress of Disclosed Matter) Notice Regarding Acquisition and Cancellation of the 3rd Series of Stock Acquisition Rights (with Exercise Price Adjust,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592580.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592583.pdf
+3542,Ｇ－ＶＥＧＡ,,自己株式の取得状況及び取得終了に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204592019.pdf,
+3549,クスリのアオキＨＤ,"KUSURI NO AOKI HOLDINGS CO.,LTD.",2026年11月度 月次営業速報に関するお知らせ,"Monthly Sales Report November, 2026",2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592514.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592569.pdf
+3608,ＴＳＩ　ＨＤ,"TSI HOLDINGS CO.,LTD.",月次売上情報（前年比）のお知らせ,Monthly Sales Report (Year-on-Year Comparison),2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204592205.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592206.pdf
+3817,ＳＲＡＨＤ,"SRA Holdings,Inc.",自己株式の取得状況に関するお知らせ,Notice Regarding the Status of Aquisition of Treasury Shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592611.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592670.pdf
+4251,恵和,KEIWA Incorporated,自己株式の取得状況に関するお知らせ,Notice Regarding the Status of Acquisition of Own Shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592471.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592480.pdf
+4320,ＣＥＨＤ,,資本金及び資本準備金の額の減少に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592407.pdf,
+4444,Ｇ－インフォネットＧ,,第三者割当による第3回新株予約権及び第4回新株予約権（固定行使価額型）の払込完了に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592341.pdf,
+4922,コーセーＨＤ,KOSE Holdings Corporation,株主優待制度の変更に関するお知らせ,Notice of Change in the Shareholder Benefit Program,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592347.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592348.pdf
+6050,Ｅガーディアン,E-Guardian Inc.,2026年９月期 決算説明動画公開のお知らせ,Notice of Release of the Earnings Presentation Video for the Fiscal Year Ended September 2026,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592419.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592420.pdf
+6182,Ｇ－メタリアル,,（開示事項の経過）連結子会社である株式会社ロゼッタにおける重要な新機能開発に関するお知らせ-「最高精度翻訳」及び「レイアウト精密再現」が統合利用可能へ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592693.pdf,
+6310,井関農,"ISEKI & CO.,LTD.",自己株式の取得状況に関するお知らせ,Notice on Status of Repurchase of Own Shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592588.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592597.pdf
+6724,エプソン,SEIKO EPSON CORPORATION,自己株式の取得状況に関するお知らせ,Notification about Share Repurchase,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592324.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592327.pdf
+7064,ハウテレビジョン,,譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261020553320.pdf,
+7127,一家ホールディングス,,（株）一家ダイニングプロジェクト　飲食事業部　月次報告（2026年11月度）,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592426.pdf,
+7134,アップガレージＧ,,2027年３月期 11月度月次売上状況（速報）等について,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592412.pdf,
+7164,全国保証,"ZENKOKU HOSHO Co.,Ltd.",自己株式の取得状況に関するお知らせ,Notice concerning the status of acquisition of treasury shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592495.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592521.pdf
+7282,豊田合,"TOYODA GOSEI CO.,LTD.",自己株式の取得状況に関するお知らせ,Notice Concerning the Status of Stock Repurchases,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204591664.pdf,https://www.release.tdnet.info/inbs/ek/140120261204591667.pdf
+7603,ジーイエット,"Gyet Co.,Ltd.",新株予約権の行使価額の調整に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592589.pdf,
+7603,ジーイエット,"Gyet Co.,Ltd.",第三者割当による第13回新株予約権及び第14回新株予約権（行使価額修正条項付）の発行価額の払込完了に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592519.pdf,
+9221,フルハシＥＰＯ,,第三者割当による新株式発行に係る払込完了に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261204591744.pdf,
+9245,Ｇ－リベロ,,株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592431.pdf,
+9285,Ｉ－東京インフラＦ,,保有資産に係る月次発電量実績及び出力制御の実施状況に関するお知らせ（2026年11月),,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592660.pdf,
+9621,建設技研,"CTI Engineering Co.,Ltd.",自己株式の消却に関するお知らせ,Notice Concerning Cancellation of Own Shares,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592504.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592506.pdf
+9621,建設技研,"CTI Engineering Co.,Ltd.",株式の売出しに関するお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592508.pdf,
+9876,コックス,,2027年２月期 11月度 月次売上高前年比速報のお知らせ,,2026-12-07 15:30,https://www.release.tdnet.info/inbs/140120261207592401.pdf,
+3066,ＪＢイレブン,,2027年３月期 11月度 店舗月次売上・店舗数のお知らせ,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261204592097.pdf,
+3988,ＳＹＳＨＤ,,株式会社高橋技建の株式取得（子会社化）完了及び当該子会社役員人事に関するお知らせ,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261207592618.pdf,
+4345,シーティーエス,"CTS Co.,Ltd.",自己株式の取得状況及び取得終了に関するお知らせ,Notice Regarding the Status and Completion of Share Repurchases,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261207592668.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592671.pdf
+6143,ソディック,"Sodick Co.,Ltd.",自己株式の取得状況及び取得終了に関するお知らせ,Notice Regarding Status and Completion of Acquisition of Treasury Shares,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261207592481.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592483.pdf
+7670,オーウエル,,2027年３月期第２四半期（中間期）決算説明資料,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261207592639.pdf,
+8203,ＭｒＭａｘＨＤ,MrMax Holdings Ltd.,2026年11月度　ＭｒＭａｘ月次の売上状況について,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261207592609.pdf,
+9428,クロップス,,海外連結子会社の異動を伴う株式譲渡及び特別利益の計上見込みに関するお知らせ,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261203591143.pdf,
+9428,クロップス,,通期業績予想の修正に関するお知らせ,,2026-12-07 15:00,https://www.release.tdnet.info/inbs/140120261203591158.pdf,
+3181,買取王国,,２０２６年１１月月次売上概況,,2026-12-07 14:30,https://www.release.tdnet.info/inbs/140120261207592333.pdf,
+8200,リンガーハット,"RINGER HUT CO.,LTD.",2026年11月度　月次情報,Monthly Sales Report for November 2026,2026-12-07 14:30,https://www.release.tdnet.info/inbs/140120261207592440.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592462.pdf
+2998,Ｇ－クリアル,,当社主要ＫＰＩ（2026年11月度）に関するお知らせ,,2026-12-07 14:00,https://www.release.tdnet.info/inbs/140120261207592486.pdf,
+6981,村田製,"Murata Manufacturing Co.,Ltd.",自己株式の取得状況に関するお知らせ,Notice regarding Status of Acquisition of Treasury Shares,2026-12-07 14:00,https://www.release.tdnet.info/inbs/140120261207592351.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592353.pdf
+7506,ハウスローゼ,,2027年3月期11月度売上高に関するお知らせ(単体),,2026-12-07 14:00,https://www.release.tdnet.info/inbs/140120261202590596.pdf,
+4212,積水樹脂,Sekisui Jushi Corporation,自己株式の取得状況に関するお知らせ,Notice Regarding the Status of Repurchase of Treasury Stock,2026-12-07 13:00,https://www.release.tdnet.info/inbs/140120261202590433.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592363.pdf
+5283,高見澤,,中国子会社の設立に関するお知らせ,,2026-12-07 13:00,https://www.release.tdnet.info/inbs/140120261204592158.pdf,
+5902,ホッカン,HOKKAN LIMITED,2027年３月期 第２四半期 決算説明会資料,"HOKKAN LIMITED 2Q FYE Mar. 31, 2027 Financial Results Briefing Material",2026-12-07 13:00,https://www.release.tdnet.info/inbs/140120261207592563.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592570.pdf
+9904,ベリテ,"Verite Co.,Ltd.",2026年11月度 前年比速報,November 2026 Flash Report vs. LY,2026-12-07 13:00,https://www.release.tdnet.info/inbs/140120261207592402.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592403.pdf
+4884,Ｇ－クリングル,,第三者割当による株式、第19回新株予約権及び第20回新株予約権（行使価額修正条項選択権付）の発行に係る払込完了に関するお知らせ,,2026-12-07 12:50,https://www.release.tdnet.info/inbs/140120261207592553.pdf,
+7856,萩原工業,HAGIHARA INDUSTRIES INC.,代表取締役及び役員の異動に関するお知らせ,Notice Concerning Change of Representative Directors and Officers,2026-12-07 12:40,https://www.release.tdnet.info/inbs/140120261204591770.pdf,https://www.release.tdnet.info/inbs/ek/140120261204591821.pdf
+7856,萩原工業,HAGIHARA INDUSTRIES INC.,2026年10月期 決算短信〔日本基準〕（連結）,"[Summary]Consolidated Financial Results for the Fiscal Year Ended October 31, 2026 (Under Japanese GAAP)",2026-12-07 12:40,https://www.release.tdnet.info/inbs/140120261207592556.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592558.pdf
+2437,シンワワイズ,,オークションの落札結果に関するお知らせ,,2026-12-07 12:30,https://www.release.tdnet.info/inbs/140120261207592503.pdf,
+3287,Ｒ－星野,,ポートフォリオの運営実績に関するお知らせ（2026年10月度）,,2026-12-07 12:30,https://www.release.tdnet.info/inbs/140120261106566843.pdf,
+8255,アクシアル,Axial Retailing Inc.,11月度月次業績推移（前年比）,Monthly Sales Report for November (YoY),2026-12-07 12:30,https://www.release.tdnet.info/inbs/140120261204591696.pdf,https://www.release.tdnet.info/inbs/ek/140120261204591698.pdf
+1417,ミライト・ワン,MIRAIT ONE Corporation,自己株式の取得状況に関するお知らせ,Notice Regarding the Status of Stock Repurchases,2026-12-07 12:00,https://www.release.tdnet.info/inbs/140120261202590945.pdf,https://www.release.tdnet.info/inbs/ek/140120261202590946.pdf
+1557,Ｅ－ＳＳＧＡＴＣ,,State Street SPDR S&P500 ETFに関する日々の開示事項,,2026-12-07 11:40,https://www.release.tdnet.info/inbs/140120261207592455.pdf,
+1326,Ｅ－ワールド,,SPDRゴールド・シェアに関する日々の開示事項,,2026-12-07 11:35,https://www.release.tdnet.info/inbs/140120261207592452.pdf,
+1349,Ｅ－ＳＳＧＡ－ＳＩＮ,,アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項,,2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592450.pdf,
+2070,Ｎ－三菱ＵＦＪ証ＨＤ,,上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項,,2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592377.pdf,
+7636,ハンズマン,,2026年11月度 売上高の状況（2026年7月1日～2026年11月30日）,,2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592398.pdf,
 9832,オートバックス,"AUTOBACS SEVEN CO.,LTD.",2027年3月期　11月度 月次売上概況（速報）についてのお知らせ,Monthly Retail Sales Report（November 2026）,2026-12-07 11:30,https://www.release.tdnet.info/inbs/140120261207592447.pdf,https://www.release.tdnet.info/inbs/ek/140120261207592451.pdf
-7502,プラザＨＤ,,株式会社ハヤテの株式の取得（子会社化）に関するお知らせ,"Notice regarding acquisition of shares of Hayate Co., Ltd. (making it a subsidiary)",2026-12-07 11:00,https://www.release.tdnet.info/inbs/140120261204592115.pdf,
-7502,プラザＨＤ,,株式会社ハヤテの簡易株式交換による完全子会社化に関するお知らせ,"Notice regarding Hayate Co., Ltd. becoming a wholly owned subsidiary through a simple stock exchange",2026-12-07 11:00,https://www.release.tdnet.info/inbs/140120261204592117.pdf,
+7502,プラザＨＤ,,株式会社ハヤテの株式の取得（子会社化）に関するお知らせ,,2026-12-07 11:00,https://www.release.tdnet.info/inbs/140120261204592115.pdf,
+7502,プラザＨＤ,,株式会社ハヤテの簡易株式交換による完全子会社化に関するお知らせ,,2026-12-07 11:00,https://www.release.tdnet.info/inbs/140120261204592117.pdf,
 9532,大瓦斯,"OSAKA GAS CO.,LTD.",自己株式の取得状況に関するお知らせ,Announcement Regarding Status of Share Repurchase,2026-12-07 11:00,https://www.release.tdnet.info/inbs/140120261202590779.pdf,https://www.release.tdnet.info/inbs/ek/140120261202590780.pdf
-7809,壽屋,,(訂正)「主要株主の異動に関するお知らせ」の一部訂正について,(Correction) Regarding partial corrections to “Notice regarding changes in major shareholders”,2026-12-07 10:55,https://www.release.tdnet.info/inbs/140120261207592367.pdf,
-1679,ＮＹダウ,,ＥＴＦの収益分配金のお知らせ,Notice of ETF profit distribution,2026-12-07 10:35,https://www.release.tdnet.info/inbs/140120261207592379.pdf,
+7809,壽屋,,(訂正)「主要株主の異動に関するお知らせ」の一部訂正について,,2026-12-07 10:55,https://www.release.tdnet.info/inbs/140120261207592367.pdf,
+1679,ＮＹダウ,,ＥＴＦの収益分配金のお知らせ,,2026-12-07 10:35,https://www.release.tdnet.info/inbs/140120261207592379.pdf,
 8219,青山商,"AOYAMA TRADING Co.,Ltd.",2026年11月　月次売上高前年比（速報）に関するお知らせ,Notice Concerning Monthly Sales Year-on-Year for November 2026 ＜Preliminary Report＞,2026-12-07 10:30,https://www.release.tdnet.info/inbs/140120261204592244.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592246.pdf
-9036,東部ネット,,配当支払開始予定日の変更に関するお知らせ,Notice regarding change in scheduled dividend payment start date,2026-12-07 10:30,https://www.release.tdnet.info/inbs/140120261207592381.pdf,
-1671,Ｅ－シンプレクス,,上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項,Daily disclosures regarding listed ETFs (management company: Simplex Asset Management),2026-12-07 10:10,https://www.release.tdnet.info/inbs/140120261207592389.pdf,
-1329,Ｅ－ブラックロック,,上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項,Daily disclosures regarding listed ETFs (management company: BlackRock Japan),2026-12-07 10:00,https://www.release.tdnet.info/inbs/140120261207592334.pdf,
+9036,東部ネット,,配当支払開始予定日の変更に関するお知らせ,,2026-12-07 10:30,https://www.release.tdnet.info/inbs/140120261207592381.pdf,
+1671,Ｅ－シンプレクス,,上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項,,2026-12-07 10:10,https://www.release.tdnet.info/inbs/140120261207592389.pdf,
+1329,Ｅ－ブラックロック,,上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項,,2026-12-07 10:00,https://www.release.tdnet.info/inbs/140120261207592334.pdf,
 6859,エスペック,ESPEC CORP.,自己株式の取得状況に関するお知らせ,Notice Concerning the Status of Acquisition of Own Shares,2026-12-07 10:00,https://www.release.tdnet.info/inbs/140120261204592110.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592120.pdf
 7327,第四北越ＦＧ,"Daishi Hokuetsu Financial Group,Inc.",米国証券取引委員会あてForm F-4の提出および効力発生について,Notice Concerning the Declaration of Effectiveness of the Registration Statement Filed on Form F-4 with the U.S. Securities and Exchange Commission,2026-12-07 10:00,https://www.release.tdnet.info/inbs/140120261202590904.pdf,https://www.release.tdnet.info/inbs/ek/140120261204591930.pdf
 8334,群馬銀,"The Gunma Bank,Ltd.",米国証券取引委員会あてForm F-4の提出および効力発生について,Notice Concerning the Declaration of Effectiveness of the Registration Statement Filed on Form F-4 with the U.S. Securities and Exchange Commission,2026-12-07 10:00,https://www.release.tdnet.info/inbs/140120261204592235.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592240.pdf
 3825,ＲＥＭＩＸ,"Remixpoint,inc.",暗号資産（ビットコイン）の追加購入に関するお知らせ,Notice Concerning the Acquisition of Additional Cryptoassets (Bitcoin),2026-12-07 09:30,https://www.release.tdnet.info/inbs/140120261204592234.pdf,https://www.release.tdnet.info/inbs/ek/140120261204592236.pdf
-7173,東京きらぼしＦＧ,"Tokyo Kiraboshi Financial Group,Inc.",主要株主及び主要株主である筆頭株主の異動に関するお知らせ,Notice regarding changes in major shareholders and the largest shareholder who is a major shareholder,2026-12-07 09:30,https://www.release.tdnet.info/inbs/140120261204592254.pdf,
-4888,Ｇ－ステラファーマ,,中国・海南島医療特区におけるBNCTの再発髄膜腫への適応追加に関する承認取得のお知らせ,"Announcement of approval for additional indication of BNCT for recurrent meningioma in Hainan Island Medical Special Zone, China",2026-12-07 09:00,https://www.release.tdnet.info/inbs/140120261207592297.pdf,
-7809,壽屋,,主要株主の異動に関するお知らせ,Notice regarding changes in major shareholders,2026-12-07 08:53,https://www.release.tdnet.info/inbs/140120261207592290.pdf,
-6522,Ｇ－アスタリスク,,（開示事項の変更）第９回及び第10回新株予約権に係る資金使途の変更に関するお知らせ,(Changes in disclosure matters) Notice regarding changes in the use of funds related to the 9th and 10th stock acquisition rights,2026-12-07 08:50,https://www.release.tdnet.info/inbs/140120261204591883.pdf,
-6522,Ｇ－アスタリスク,,自社株価予約取引契約の締結及び第１回自社株価予約取引の申込に関するお知らせ,Notice regarding conclusion of company stock price subscription transaction contract and application for first company stock price subscription transaction,2026-12-07 08:50,https://www.release.tdnet.info/inbs/140120261204591860.pdf,
-1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項,"Daily disclosures regarding listed ETFs (management company: WisdomTree, foreign investment corporation: MSL)",2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261207592310.pdf,
-1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項,"Daily disclosure regarding listed ETFs (management company: WisdomTree, foreign investment corporation: CSL)",2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261207592311.pdf,
+7173,東京きらぼしＦＧ,"Tokyo Kiraboshi Financial Group,Inc.",主要株主及び主要株主である筆頭株主の異動に関するお知らせ,,2026-12-07 09:30,https://www.release.tdnet.info/inbs/140120261204592254.pdf,
+4888,Ｇ－ステラファーマ,,中国・海南島医療特区におけるBNCTの再発髄膜腫への適応追加に関する承認取得のお知らせ,,2026-12-07 09:00,https://www.release.tdnet.info/inbs/140120261207592297.pdf,
+7809,壽屋,,主要株主の異動に関するお知らせ,,2026-12-07 08:53,https://www.release.tdnet.info/inbs/140120261207592290.pdf,
+6522,Ｇ－アスタリスク,,（開示事項の変更）第９回及び第10回新株予約権に係る資金使途の変更に関するお知らせ,,2026-12-07 08:50,https://www.release.tdnet.info/inbs/140120261204591883.pdf,
+6522,Ｇ－アスタリスク,,自社株価予約取引契約の締結及び第１回自社株価予約取引の申込に関するお知らせ,,2026-12-07 08:50,https://www.release.tdnet.info/inbs/140120261204591860.pdf,
+1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項,,2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261207592310.pdf,
+1672,Ｅ－ＷｉｓｄｏｍＴｒ,,上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項,,2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261207592311.pdf,
 4578,大塚ＨＤ,"Otsuka Holdings Co.,Ltd.",IgA腎症治療薬「VOYXACT」米国FDAが生物製剤承認一部変更申請（sBLA）を受理し、優先審査に指定,U.S. FDA Grants Priority Review to Otsuka’s sBLA for Traditional Approval of VOYXACT in IgAN with an Autoinjector to Expand Patient Choice,2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261206592282.pdf,https://www.release.tdnet.info/inbs/ek/140120261206592283.pdf
 8331,千葉銀,"The Chiba Bank,Ltd.",米国証券取引委員会あて「Form F-4」の提出について,Filing of Registration Statement on Form F-4 with the U.S. Securities and Exchange Commission,2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261202590764.pdf,https://www.release.tdnet.info/inbs/ek/140120261202590772.pdf
 8337,千葉興銀,"The Chiba Kogyo Bank,Ltd.",米国証券取引委員会あて「Form F-4」の提出について,Filing of Registration Statement on Form F-4 with the U.S. Securities and Exchange Commission,2026-12-07 08:30,https://www.release.tdnet.info/inbs/140120261201589730.pdf,https://www.release.tdnet.info/inbs/ek/140120261202590715.pdf
