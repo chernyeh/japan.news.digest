@@ -97,6 +97,14 @@ DEFAULT_SUMMARY_EFFORT = "medium"
 # and does not move this one.
 FAST_EFFORT = "low"
 
+# Thinking off, for the two jobs whose answer is read straight off the input:
+# translation and headline classification. Translation is a faithful
+# rewording; classification picks fixed labels that the prompt's rules spell
+# out, a headline at a time. Neither has anything to weigh up, so thinking
+# only adds output tokens (billed) and latency. Haiku 5.5 accepts "disabled"
+# at effort "high" or below, so it goes with FAST_EFFORT ("low").
+NO_THINKING = {"type": "disabled"}
+
 # Statuses that mean the request shape is wrong for this deployment rather
 # than something being wrong with the account or the service: an unknown
 # parameter (400), an endpoint or model this key cannot route to (404), a
