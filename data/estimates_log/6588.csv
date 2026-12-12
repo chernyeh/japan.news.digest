@@ -22,10 +22,12 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-08-27,eps,FY2027,consensus,232.8,yfinance,backfill,2026-08-27
 2026-10-24,eps,FY2027,consensus,186.7,yfinance,backfill,2026-10-24
 2026-11-14,eps,FY2027,consensus,133.7,yfinance,collect,2026-11-14
+2026-12-12,eps,FY2027,consensus,239.7,yfinance,collect,2026-12-12
 2026-11-19,eps,FY2027,consensus_q3,57.8,typed:Koyfin,typed,2026-11-18
 2026-08-07,eps,FY2027,ytd_1q,37.94,jquants,filing,2026-11-01
 2026-08-27,eps,FY2028,consensus,233.5,yfinance,backfill,2026-08-27
 2026-11-14,eps,FY2028,consensus,233.4,yfinance,collect,2026-11-14
+2026-12-12,eps,FY2028,consensus,230.0,yfinance,collect,2026-12-12
 2026-11-19,eps,FY2029,consensus,254.9,typed:Koyfin,typed,2026-11-18
 2025-05-12,net_profit,FY2025,actual,29937000000.0,jquants,filing,2026-11-01
 2024-11-08,net_profit,FY2025,company,24000000000.0,jquants,backfill,2024-11-08
@@ -62,11 +64,13 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-11-19,net_sales,FY2027,company,620000000000.0,typed:Company data,typed,2026-11-18
 2026-11-18,net_sales,FY2027,company_h1,301991000000.0,typed:Company data,typed,2026-11-18
 2026-08-27,net_sales,FY2027,consensus,598450000000.0,yfinance,backfill,2026-08-27
+2026-12-12,net_sales,FY2027,consensus,609900000000.0,yfinance,collect,2026-12-12
 2026-11-19,net_sales,FY2027,consensus_q3,148350000000.0,typed:Koyfin,typed,2026-11-18
 2026-11-19,net_sales,FY2027,consensus_q4,171400000000.0,typed:Koyfin,typed,2026-11-18
 2026-08-07,net_sales,FY2027,ytd_1q,148894000000.0,jquants,filing,2026-11-01
 2026-11-19,net_sales,FY2027,ytd_2q,302000000000.0,typed:Company data,typed,2026-11-19
 2026-08-27,net_sales,FY2028,consensus,598450000000.0,yfinance,backfill,2026-08-27
+2026-12-12,net_sales,FY2028,consensus,603900000000.0,yfinance,collect,2026-12-12
 2026-11-19,net_sales,FY2029,consensus,582550000000.0,typed:Koyfin,typed,2026-11-18
 2025-05-12,operating_profit,FY2025,actual,20251000000.0,jquants,filing,2026-11-01
 2024-11-08,operating_profit,FY2025,company,18000000000.0,jquants,backfill,2024-11-08
