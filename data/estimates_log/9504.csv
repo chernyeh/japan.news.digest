@@ -28,11 +28,13 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-10-31,eps,FY2027,consensus,106.505,yfinance,backfill,2026-10-31
 2026-11-06,eps,FY2027,consensus,112.9775,yfinance,collect,2026-11-06
 2026-11-22,eps,FY2027,consensus,109.5025,yfinance,collect,2026-11-22
+2026-12-13,eps,FY2027,consensus,110.4725,yfinance,collect,2026-12-13
 2026-07-31,eps,FY2027,ytd_1q,-10.49,jquants,filing,2026-11-01
 2026-08-27,eps,FY2028,consensus,167.8075,yfinance,backfill,2026-08-27
 2026-09-12,eps,FY2028,consensus,170.1325,yfinance,backfill,2026-09-12
 2026-10-17,eps,FY2028,consensus,186.8325,yfinance,backfill,2026-10-17
 2026-11-22,eps,FY2028,consensus,186.8075,yfinance,collect,2026-11-22
+2026-12-13,eps,FY2028,consensus,191.6675,yfinance,collect,2026-12-13
 2025-04-30,net_profit,FY2025,actual,98474000000.0,jquants,filing,2026-11-01
 2024-10-31,net_profit,FY2025,company,54000000000.0,jquants,backfill,2024-10-31
 2025-01-31,net_profit,FY2025,company,70000000000.0,jquants,filing,2026-11-01
@@ -63,10 +65,12 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-08-27,net_sales,FY2027,consensus,1529000000000.0,yfinance,backfill,2026-08-27
 2026-09-12,net_sales,FY2027,consensus,1534625000000.0,yfinance,backfill,2026-09-12
 2026-10-17,net_sales,FY2027,consensus,1535125000000.0,yfinance,backfill,2026-10-17
+2026-12-13,net_sales,FY2027,consensus,1570125000000.0,yfinance,collect,2026-12-13
 2026-07-31,net_sales,FY2027,ytd_1q,343944000000.0,jquants,filing,2026-11-01
 2026-08-27,net_sales,FY2028,consensus,1526333333330.0,yfinance,backfill,2026-08-27
 2026-09-12,net_sales,FY2028,consensus,1527100000000.0,yfinance,backfill,2026-09-12
 2026-10-17,net_sales,FY2028,consensus,1534600000000.0,yfinance,backfill,2026-10-17
+2026-12-13,net_sales,FY2028,consensus,1583100000000.0,yfinance,collect,2026-12-13
 2025-04-30,operating_profit,FY2025,actual,129148000000.0,jquants,filing,2026-11-01
 2024-10-31,operating_profit,FY2025,company,80000000000.0,jquants,backfill,2024-10-31
 2025-01-31,operating_profit,FY2025,company,93000000000.0,jquants,filing,2026-11-01

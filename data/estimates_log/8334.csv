@@ -31,11 +31,13 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-09-05,eps,FY2027,consensus,181.3127,yfinance,backfill,2026-09-05
 2026-09-19,eps,FY2027,consensus,184.4418,yfinance,backfill,2026-09-19
 2026-09-26,eps,FY2027,consensus,187.31512,yfinance,backfill,2026-09-26
+2026-12-13,eps,FY2027,consensus,179.507,yfinance,collect,2026-12-13
 2026-08-03,eps,FY2027,ytd_1q,46.46,jquants,filing,2026-11-01
 2026-08-27,eps,FY2028,consensus,197.575,yfinance,backfill,2026-08-27
 2026-09-05,eps,FY2028,consensus,208.60918,yfinance,backfill,2026-09-05
 2026-09-19,eps,FY2028,consensus,223.87582,yfinance,backfill,2026-09-19
 2026-09-26,eps,FY2028,consensus,226.4525,yfinance,backfill,2026-09-26
+2026-12-13,eps,FY2028,consensus,221.51427,yfinance,collect,2026-12-13
 2025-05-08,net_profit,FY2025,actual,43900000000.0,jquants,filing,2026-11-01
 2024-11-01,net_profit,FY2025,company,40000000000.0,jquants,backfill,2024-11-01
 2024-11-01,net_profit,FY2025,company_h1,22900000000.0,jquants,filing,2026-11-01
@@ -64,10 +66,12 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-08-27,net_sales,FY2027,consensus,256600000000.0,yfinance,backfill,2026-08-27
 2026-08-27,net_sales,FY2027,consensus,122800000000.0,yfinance,backfill,2026-08-27
 2026-09-05,net_sales,FY2027,consensus,159300000000.0,yfinance,backfill,2026-09-05
+2026-12-13,net_sales,FY2027,consensus,161100000000.0,yfinance,collect,2026-12-13
 2026-08-03,net_sales,FY2027,ytd_1q,72962000000.0,jquants,filing,2026-11-01
 2026-08-27,net_sales,FY2028,consensus,256600000000.0,yfinance,backfill,2026-08-27
 2026-09-05,net_sales,FY2028,consensus,282050000000.0,yfinance,backfill,2026-09-05
 2026-09-19,net_sales,FY2028,consensus,307500000000.0,yfinance,backfill,2026-09-19
+2026-12-13,net_sales,FY2028,consensus,308200000000.0,yfinance,collect,2026-12-13
 2025-05-08,ordinary_profit,FY2025,actual,62029000000.0,jquants,filing,2026-11-01
 2024-11-01,ordinary_profit,FY2025,company,57500000000.0,jquants,backfill,2024-11-01
 2024-11-01,ordinary_profit,FY2025,company_h1,32200000000.0,jquants,filing,2026-11-01
