@@ -8357,8 +8357,8 @@ with tab_research:
                    f'<div class="fv-v">{_mlabel} guidance {_bn(_g, _mm) if _g is not None else "—"}</div>']
             if _s is not None and _g:
                 _c2.append(f'<li class="fv-s">Street {_bn(_s, _mm)} · {_chip(_s / _g - 1)} vs guidance</li>')
-            if _frev:
-                _c2.append(_rev_li(_frev, _mm))
+                if _frev:
+                    _c2.append(_rev_li(_frev, _mm))
             else:
                 _eg, _es = _get("eps", _live, "company"), _get("eps", _live, "consensus")
                 if _eg and _es is not None:
