@@ -105,3 +105,23 @@ def test_short_flag_text_style():
     f = [x for x in G.decision_flags(r, TODAY) if x["kind"] == "beat_fell"][0]
     assert f["text"] == ("2Q FY27 (6 Nov): beat cons. +237.9% on OP, but stock -12.3% vs TOPIX"
                          " · priced in / over-owned? (rule 10)")
+
+
+def test_last_revision_within_one_source_family():
+    import consensus_revisions as CR
+    rows = [
+        {"date": "2026-10-01", "metric": "operating_profit", "fy": "FY2027", "basis": "consensus", "value": "50e9", "source": "yfinance"},
+        {"date": "2026-11-14", "metric": "operating_profit", "fy": "FY2027", "basis": "consensus", "value": "51.1e9", "source": "typed:Koyfin"},
+        {"date": "2026-12-14", "metric": "operating_profit", "fy": "FY2027", "basis": "consensus", "value": "53e9", "source": "typed:Koyfin"},
+        {"date": "2026-11-01", "metric": "operating_profit", "fy": "FY2027", "basis": "consensus_q3", "value": "16e9", "source": "typed:Koyfin"},
+        {"date": "2026-12-14", "metric": "operating_profit", "fy": "FY2027", "basis": "consensus_q3", "value": "16.9e9", "source": "typed:Koyfin"},
+        {"date": "2026-12-10", "metric": "eps", "fy": "FY2027", "basis": "consensus", "value": "100", "source": "yfinance"},
+        {"date": "2026-12-12", "metric": "eps", "fy": "FY2027", "basis": "consensus", "value": "104", "source": "typed:Koyfin"},
+    ]
+    r = CR.last_revision(rows, "operating_profit", "FY2027")
+    assert r["old"] == 51.1e9 and r["new"] == 53e9 and r["date"] == "2026-12-14"
+    assert r["prev_date"] == "2026-11-14" and r["source"] == "Koyfin" and abs(r["chg"] - (53 / 51.1 - 1)) < 1e-12
+    q = CR.last_revision(rows, "operating_profit", "FY2027", "consensus_q3")
+    assert q["old"] == 16e9 and q["new"] == 16.9e9
+    # Yahoo then the first typed figure is a source switch, not a revision.
+    assert CR.last_revision(rows, "eps", "FY2027") is None

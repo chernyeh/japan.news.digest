@@ -7747,13 +7747,23 @@ with tab_research:
 
             _g = EL.revisions(_log, _m, "company")
             _s = EL.revisions(_log, _m, "consensus")
-            _fys = sorted(set(_g) | set(_s), reverse=True)[:4]
+            # The street's quarter estimates, per quarter, each with its steps.
+            _sq = {_n: EL.revisions(_log, _m, f"consensus_q{_n}") for _n in (1, 2, 3, 4)}
+            _fys = sorted(set(_g) | set(_s) | {y for v in _sq.values() for y in v},
+                          reverse=True)[:4]
+
+            def _q_html(_y):
+                return "<br>".join(f'<b>{_n}Q</b> {_steps_html(_sq[_n][_y])}'
+                                   for _n in (1, 2, 3, 4) if _sq[_n].get(_y))
+
             if _fys:
-                _h = '<table class="tr-table tr-steps"><tr><th>FY</th><th>Company guidance</th><th>Street</th></tr>'
+                _h = ('<table class="tr-table tr-steps"><tr><th>FY</th><th>Company guidance</th>'
+                      '<th>Street (full year)</th><th>Street (quarter)</th></tr>')
                 for _y in _fys:
                     _h += (f'<tr><td><b>{_safe_text(_y)}</b></td>'
                            f'<td>{_steps_html(_g.get(_y, [])) or "—"}</td>'
-                           f'<td>{_steps_html(_s.get(_y, [])) or "—"}</td></tr>')
+                           f'<td>{_steps_html(_s.get(_y, [])) or "—"}</td>'
+                           f'<td>{_q_html(_y) or "—"}</td></tr>')
                 st.markdown(_h + '</table>', unsafe_allow_html=True)
             else:
                 st.markdown('<div class="fc-note">No guidance or street figures logged for this '
@@ -8265,6 +8275,15 @@ with tab_research:
                 else f"Applied for this session ({_what}), but not saved to GitHub: {_msg}" + _skip)
             st.rerun()
 
+        def _rev_li(_rv, _metric):
+            """'Street revised ▲3.7% on 14 Dec (51.1 → 53.0, Koyfin)' — the
+            latest step the street's figure took."""
+            return (f'<li class="fv-s">Street revised {_chip(_rv["chg"])} on '
+                    f'{_safe_text(CR.short_date(_rv["date"]))} '
+                    f'<span class="fv-muted">({_bn(_rv["old"], _metric)} → {_bn(_rv["new"], _metric)}, '
+                    f'{_safe_text(_rv["source"])}; previous {_safe_text(CR.short_date(_rv["prev_date"]))})'
+                    f'</span></li>')
+
         def _fc_forward(_rcode, _rname, _fc_map, _vi, _fundrow):
             _get, _years = _vi["get"], sorted({k[1] for k in _fc_map if len(k) == 3 and k[1]})
             _vals = _vi["vals"]
@@ -8303,6 +8322,9 @@ with tab_research:
                 _yoy_adj = (_chg(_st_n, _nq["last_year"] - _ly_imp)
                             if (_ly_imp and _nq.get("last_year") is not None) else None)
                 _c1.append(f'<li class="fv-s">Street {_mlabel} <b>{_bn(_st_n)}</b></li>')
+                _qrev = CR.last_revision(_log, _mm, _live, f'consensus_q{_nq["period"][0]}')
+                if _qrev:
+                    _c1.append(_rev_li(_qrev, _mm))
                 _c1.append('<li class="fv-s">Needs '
                            + (f'{_chip(_nq["yoy"])} YoY' if _nq.get("yoy") is not None else 'YoY n/a')
                            + (f' <span class="fv-muted">(ex one-offs {_chip(_yoy_adj)})</span>'
@@ -8328,12 +8350,15 @@ with tab_research:
                            + '</li>')
 
             # Column 2 — this year against guidance and the street.
+            _frev = CR.last_revision(_log, _mm, _live, "consensus")
             _g = _get(_mm, _live, "company")
             _s = _get(_mm, _live, "consensus")
             _c2 = [f'<div class="fv-k">This year · {_safe_text(_live)}</div>',
                    f'<div class="fv-v">{_mlabel} guidance {_bn(_g, _mm) if _g is not None else "—"}</div>']
             if _s is not None and _g:
                 _c2.append(f'<li class="fv-s">Street {_bn(_s, _mm)} · {_chip(_s / _g - 1)} vs guidance</li>')
+                if _frev:
+                    _c2.append(_rev_li(_frev, _mm))
             else:
                 _eg, _es = _get("eps", _live, "company"), _get("eps", _live, "consensus")
                 if _eg and _es is not None:
