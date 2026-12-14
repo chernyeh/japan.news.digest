@@ -87,13 +87,14 @@ def short_date(iso) -> str:
     return f"{d.day} {d:%b}" if d else ""
 
 
-def clean_series(rows: list, metric: str, fy: str, fam: str) -> list:
+def clean_series(rows: list, metric: str, fy: str, fam: str, basis: str = "consensus") -> list:
     """[(iso date, value, source)] for one consensus figure from one source
     family, oldest first: one point per date, ambiguous dates dropped,
-    repeats dropped."""
+    repeats dropped. `basis` is "consensus" (full year) or a quarter's
+    "consensus_q1".."consensus_q4"."""
     by_date = {}
     for r in rows or ():
-        if (r.get("basis") != "consensus" or r.get("metric") != metric
+        if (r.get("basis") != basis or r.get("metric") != metric
                 or r.get("fy") != fy or family(r.get("source")) != fam):
             continue
         v = EL._num(r.get("value"))
@@ -111,6 +112,25 @@ def clean_series(rows: list, metric: str, fy: str, fam: str) -> list:
             continue
         out.append((d, first, vals[-1][1]))
     return out
+
+
+def last_revision(rows: list, metric: str, fy: str, basis: str = "consensus"):
+    """The street's latest revision of one figure: {old, new, chg, date,
+    prev_date, source}, or None. Read from the source family that holds the
+    newest value (your typed figures or Yahoo's), compared only within that
+    family, so a switch from Yahoo to a typed figure is not a revision."""
+    best = None
+    for fam in ("typed", "yfinance"):
+        ser = clean_series(rows, metric, fy, fam, basis)
+        if ser and (best is None or ser[-1][0] > best[-1][0]):
+            best = ser
+    if not best or len(best) < 2:
+        return None
+    (d0, o, _), (d1, n, src) = best[-2], best[-1]
+    if not o or o <= 0:
+        return None
+    return {"old": o, "new": n, "chg": n / o - 1, "date": d1, "prev_date": d0,
+            "source": source_label(src)}
 
 
 def move(series: list, anchor: str):
