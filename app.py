@@ -78,6 +78,14 @@ import fx_store
 import qa_extract
 import yuho_extract as YX
 import holders_extract as HX
+import shashi as SX
+
+
+@st.cache_data(ttl=86400, show_spinner=False, max_entries=300)
+def _shashi_bundle(code: str) -> dict:
+    """The社史 files for one company, in memory for a day. Never written to
+    disk: their licence prohibits redistribution and this repo is public."""
+    return SX.bundle(code)
 
 # Batch ZIP downloads are fetched server-side and held in memory, so cap how
 # many documents one ZIP can contain; the UI tells the user what was skipped.
@@ -9950,10 +9958,366 @@ with tab_research:
                             + (f' after {_safe_text(_pe_for_agm)}' if _pe_for_agm else '') + '</div>',
                             unsafe_allow_html=True)
 
+        def _fc_shashi(_rcode, _which):
+            """One of the three The社史 sections. Fetched on first open, held in
+            memory for a day (st.cache_data), never stored. A section that
+            cannot be read says so and leaves the rest of the tab alone."""
+            try:
+                with st.spinner("Fetching from The社史…"):
+                    _b = _shashi_bundle(_rcode)
+            except Exception as _e:
+                print(f"the-shashi {_rcode}: {_e}")
+                st.markdown('<div class="fc-note fc-warn">The社史 could not be reached just now. '
+                            'Close and reopen this section to try again.</div>', unsafe_allow_html=True)
+                return
+            if not _b:
+                st.markdown('<div class="fc-note">The社史 has not published this company.</div>',
+                            unsafe_allow_html=True)
+                return
+            try:
+                {"research_shashi_gov_open": _sx_governance,
+                 "research_shashi_own_open": _sx_ownership,
+                 "research_shashi_seg_open": _sx_segments}[_which](_rcode, _b)
+            except Exception as _e:
+                # The API's schema "may change without notice"; a section that
+                # no longer parses must not take the Research tab down with it.
+                print(f"the-shashi {_rcode} {_which}: {type(_e).__name__}: {_e}")
+                st.markdown('<div class="fc-note fc-warn">This section could not be read from '
+                            'The社史 — its format may have changed. '
+                            f'<a href="{_safe_text(SX.page_url(_b, "top"))}" target="_blank">'
+                            'Open the page ↗</a></div>', unsafe_allow_html=True)
+
+        def _sx_source(_b, _page, _extra=""):
+            _comp = _b.get("company") or {}
+            st.markdown(
+                f'<div class="fc-note">Source: The社史 (the-shashi.com), read from annual securities '
+                f'reports and EDINET filings · updated {_safe_text(_comp.get("updated", ""))} · '
+                f'fetched live, not stored · <a href="{_safe_text(SX.page_url(_b, _page))}" '
+                f'target="_blank">open on The社史 ↗</a>{_extra}</div>', unsafe_allow_html=True)
+
+        def _sx_en(_texts):
+            """A function giving the English for each of `_texts`: the fixed
+            names in shashi.EN first, then one batched translate.py call
+            (cached by text for the process). Untranslated text stays as is."""
+            import translate as _tr
+            _todo = list(dict.fromkeys(t for t in _texts if t and SX.en(t) == t
+                                       and _tr.needs_translation(t)))
+            _out = {}
+            if _todo:
+                try:
+                    _out = {t: e for t, e in zip(_todo, _tr.translate_many(_todo)) if e}
+                except Exception as _e:
+                    print(f"the-shashi translate: {_e}")
+            return lambda t: SX.en(t) if SX.en(t) != t else (_out.get(t) or t)
+
+        def _sx_jp(_jp, _en):
+            """English, with the Japanese as filed beneath it when they differ."""
+            return (_safe_text(_en) + (f'<br><span class="yx-sub">{_safe_text(_jp)}</span>'
+                                       if _jp and _jp != _en else ''))
+
+        def _sx_pct(_v, _dp=1):
+            return "—" if _v is None else f"{_v:.{_dp}f}%"
+
+        def _sx_bullets(_items):
+            _items = [i for i in _items if i]
+            if _items:
+                st.markdown('<ul class="yx-list">' + "".join(f"<li>{i}</li>" for i in _items)
+                            + "</ul>", unsafe_allow_html=True)
+
+        _SX_AX = dict(labelFontSize=9)
+        _SX_LEG = dict(orient="bottom", title=None, labelFontSize=9, symbolSize=60)
+
+        def _sx_governance(_rcode, _b):
+            import altair as alt
+            _g = SX.board_rows(_b)
+            if not _g["rows"]:
+                st.markdown('<div class="fc-note">No board in The社史 for this company.</div>',
+                            unsafe_allow_html=True)
+                return
+            _tr = _sx_en([r["specialty"] for r in _g["rows"]] + [r["first_career"] for r in _g["rows"]])
+            _price = (st.session_state.get("research_prices_map") or {}).get(_rcode)
+
+            _pts = [_safe_text(p) for p in SX.governance_points(_g)]
+            _under = [(r["romaji"] or r["name"], m[:4], v) for r in _g["rows"]
+                      for m, v in zip(_g["meetings"], r["votes"]) if v is not None and v < SX.LOW_APPROVAL]
+            if _under:
+                _pts.append(f'<span class="fc-neg">Under {SX.LOW_APPROVAL:.0f}% in an AGM on file: '
+                            + " · ".join(f"{_safe_text(n)} {v:.1f}% ({y})" for n, y, v in _under)
+                            + "</span>")
+            _sx_bullets(_pts)
+
+            _yrs = [m[:4] for m in _g["meetings"]]
+            _h = ('<table class="tr-table tr-steps"><tr><th>Name</th><th>Role</th><th>Background</th>'
+                  '<th>First employer</th><th>Shares</th>' + "".join(f'<th>AGM {y}</th>' for y in _yrs)
+                  + (f'<th>Pay {_safe_text(_g["pay_fy"])}</th>' if _g["pay_fy"] else '') + '</tr>')
+            for r in _g["rows"]:
+                _sh = "—"
+                if r["shares"]:
+                    _sh = (f'{r["shares"]:,}' + (f'<br><span class="yx-sub">¥{r["shares"] * _price / 1e6:,.0f}m'
+                                                  f'</span>' if _price else ''))
+                _vt = "".join(
+                    f'<td style="text-align:right" class="{"fc-neg" if v is not None and v < SX.LOW_APPROVAL else ""}">'
+                    f'{_sx_pct(v)}</td>' for v in r["votes"])
+                _bg = (_safe_text(", ".join(r["tags"])) or "—") + (
+                    f'<br><span class="yx-sub">{_safe_text(_tr(r["specialty"]))}</span>' if r["specialty"] else '')
+                _h += (f'<tr><td><b>{_safe_text(r["name"])}</b>'
+                       + (f' <span class="yx-sub">{_safe_text(r["romaji"])}</span>' if r["romaji"] else '')
+                       + f'<br><span class="{"fc-pastest" if r["exec"] else "fc-na"}">'
+                         f'{"executive" if r["exec"] else "non-executive"}</span></td>'
+                       f'<td>{_safe_text(r["role"])}</td><td>{_bg}</td>'
+                       f'<td>{_sx_jp(r["first_career"], _tr(r["first_career"])) or "—"}</td>'
+                       f'<td style="text-align:right">{_sh}</td>{_vt}'
+                       + (f'<td style="text-align:right">{"—" if not r["pay"] else "¥{:,}m".format(r["pay"])}</td>'
+                          if _g["pay_fy"] else '') + '</tr>')
+            st.markdown(_h + '</table>', unsafe_allow_html=True)
+
+            _c1, _c2 = st.columns(2)
+            with _c1:
+                st.markdown(f'<div class="fv-ch">AGM approval by director, % for — one dot each; '
+                            f'line at {SX.LOW_APPROVAL:.0f}%</div>', unsafe_allow_html=True)
+                _vr = [{"agm": m[:4], "name": r["romaji"] or r["name"], "for": v}
+                       for r in _g["rows"] for m, v in zip(_g["meetings"], r["votes"]) if v is not None]
+                if _vr:
+                    _df = pd.DataFrame(_vr)
+                    _lo = min(70.0, float(_df["for"].min()) - 2)
+                    _ys = alt.Scale(domain=[_lo, 100], zero=False, nice=False)
+                    _dots = alt.Chart(_df).mark_circle(size=46, opacity=0.8).encode(
+                        x=alt.X("agm:N", title=None, axis=alt.Axis(labelAngle=0, **_SX_AX)),
+                        xOffset=alt.XOffset("name:N"),
+                        y=alt.Y("for:Q", title=None, scale=_ys, axis=alt.Axis(**_SX_AX)),
+                        color=alt.condition(alt.datum["for"] < SX.LOW_APPROVAL,
+                                            alt.value("#C62828"), alt.value("#8B5E3C")),
+                        tooltip=[alt.Tooltip("name:N", title="Director"), alt.Tooltip("agm:N", title="AGM"),
+                                 alt.Tooltip("for:Q", title="% for", format=".1f")])
+                    _rule = alt.Chart(pd.DataFrame({"y": [SX.LOW_APPROVAL]})).mark_rule(
+                        color="#C62828", strokeDash=[3, 3], strokeWidth=1).encode(y=alt.Y("y:Q", scale=_ys))
+                    st.altair_chart(alt.layer(_rule, _dots).properties(height=190), use_container_width=True)
+                else:
+                    st.markdown('<div class="fv-muted">No AGM votes on file.</div>', unsafe_allow_html=True)
+            with _c2:
+                _ps = SX.pay_series(_b)
+                st.markdown(f'<div class="fv-ch">{_safe_text(_ps["label"])}</div>', unsafe_allow_html=True)
+                if _ps["rows"]:
+                    _df = pd.DataFrame(_ps["rows"])
+                    _parts = ["fixed", "bonus", "share awards", "retirement", "other"]
+                    st.altair_chart(alt.Chart(_df).mark_bar(
+                        cornerRadiusTopLeft=2, cornerRadiusTopRight=2, size=18).encode(
+                        x=alt.X("fy:N", title=None, sort=sorted(_df["fy"].unique(), key=SX.fy_num),
+                                axis=alt.Axis(labelAngle=0, **_SX_AX)),
+                        y=alt.Y("sum(value):Q", title=None, axis=alt.Axis(**_SX_AX)),
+                        color=alt.Color("part:N", scale=alt.Scale(
+                            domain=_parts, range=["#8B5E3C", "#D9B98F", "#9DB3C8", "#1B4F72", "#B0A798"]),
+                            legend=alt.Legend(**_SX_LEG)),
+                        order=alt.Order("po:Q"),
+                        tooltip=[alt.Tooltip("fy:N"), alt.Tooltip("part:N", title=""),
+                                 alt.Tooltip("value:Q", title="¥m", format=",.0f")]).transform_calculate(
+                        po=f"indexof({_parts}, datum.part)").properties(height=190), use_container_width=True)
+                else:
+                    st.markdown('<div class="fv-muted">No pay disclosed.</div>', unsafe_allow_html=True)
+            _sx_source(_b, "executives", " · backgrounds are The社史's summaries; tags are the Digest's, "
+                                         "the same labels as the yuho read above")
+
+        def _sx_ownership(_rcode, _b):
+            import altair as alt
+            from datetime import date as _date, timedelta as _td
+            _mix = SX.ownership_mix(_b)
+            _th = SX.top_holders(_b)
+            _lh = SX.large_holdings(_b, (_date.today() - _td(days=730)).isoformat())
+            _tr = _sx_en([r["name"] for r in _th["rows"]] + [r["filer"] for r in _lh])
+            _fys = sorted({r["fy"] for r in _mix}, key=SX.fy_num)
+            _by = {(r["fy"], r["group"]): r["pct"] for r in _mix}
+            _order = ["Foreign", "Financial inst.", "Other corporates", "Individuals"]
+            _pts = []
+            if len(_fys) > 1:
+                _ln = []
+                for _grp in _order:
+                    _a, _z = _by.get((_fys[0], _grp)), _by.get((_fys[-1], _grp))
+                    if _a is not None and _z is not None:
+                        _d = _z - _a
+                        _ln.append(f'{_grp} {_a:.1f}% → {_z:.1f}% <span class="'
+                                   f'{"fc-pos" if _d > 0 else "fc-neg" if _d < 0 else ""}">({_d:+.1f}pt)</span>')
+                _pts.append(f'{_fys[0]} → {_fys[-1]}: ' + " · ".join(_ln))
+            for r in _lh:
+                _f = _safe_text(SX.short_filer(r["filer"]) if r["activist"] else _tr(r["filer"]))
+                if r["activist"]:
+                    _pts.append(f'<span class="fc-neg">Activist on the register: {_f} '
+                                f'{_sx_pct(r["pct"], 2)} (filed {r["date"]})</span>')
+                elif r["prev"] is not None and r["pct"] is not None and abs(r["pct"] - r["prev"]) >= 5:
+                    _pts.append(f'Large move: {_f} {_sx_pct(r["prev"], 2)} → {_sx_pct(r["pct"], 2)} '
+                                f'(filed {r["date"]})')
+                elif r["prev"] is None and (r["pct"] or 0) >= 15:
+                    _pts.append(f'New holder of {_sx_pct(r["pct"], 2)}: {_f} (filed {r["date"]})')
+            for _n, _p, _then in SX.left_top10(_b):
+                _pts.append(f'Left the top ten since {_then}: {_safe_text(_tr(_n))} ({_sx_pct(_p, 2)} then)')
+            for _fy, _grp, _x, _y, _z in SX.mix_anomalies(_mix):
+                _pts.append(f'<span class="fc-neg">Check {_fy} against the yuho: {_grp} {_x:.1f}% → '
+                            f'{_y:.1f}% → {_z:.1f}% — a one-year swing that reverses looks like a '
+                            f'mis-read register</span>')
+            _sx_bullets(_pts)
+
+            _c1, _c2 = st.columns([1, 1.25])
+            with _c1:
+                st.markdown('<div class="fv-ch">Ownership by holder type, % of shares, by fiscal year</div>',
+                            unsafe_allow_html=True)
+                _rows = [r for r in _mix if r["group"] in _order]
+                if _rows:
+                    _df = pd.DataFrame(_rows)
+                    st.altair_chart(alt.Chart(_df).mark_bar(size=16).encode(
+                        x=alt.X("fy:N", title=None, sort=_fys, axis=alt.Axis(labelAngle=0, **_SX_AX)),
+                        y=alt.Y("pct:Q", title=None, stack="zero", scale=alt.Scale(domain=[0, 100]),
+                                axis=alt.Axis(**_SX_AX)),
+                        color=alt.Color("group:N", sort=_order, scale=alt.Scale(
+                            domain=_order, range=["#1B4F72", "#8B5E3C", "#D9B98F", "#9DB3C8"]),
+                            legend=alt.Legend(**_SX_LEG)),
+                        order=alt.Order("go:Q"),
+                        tooltip=[alt.Tooltip("fy:N"), alt.Tooltip("group:N", title=""),
+                                 alt.Tooltip("pct:Q", title="%", format=".1f")]).transform_calculate(
+                        go=f"indexof({_order}, datum.group)").properties(height=230), use_container_width=True)
+                else:
+                    st.markdown('<div class="fv-muted">No register breakdown on file.</div>',
+                                unsafe_allow_html=True)
+            with _c2:
+                if _th["rows"]:
+                    st.markdown(f'<div class="fv-ch">Top ten holders, {_th["fy"]} register, change on '
+                                f'{_th["then"]}</div>', unsafe_allow_html=True)
+                    _h = ('<table class="tr-table tr-steps"><tr><th>#</th><th>Holder</th><th>Type</th>'
+                          '<th>%</th><th>Δ</th></tr>')
+                    for r in _th["rows"]:
+                        _d = None if (r["then"] is None or r["pct"] is None) else r["pct"] - r["then"]
+                        _cls = "" if _d is None else "fc-pos" if _d > 0.05 else "fc-neg" if _d < -0.05 else ""
+                        _h += (f'<tr><td>{r["rank"]}</td><td>{_sx_jp(r["name"], _tr(r["name"]))}</td>'
+                               f'<td><span class="yx-sub">{_safe_text(r["type"])}</span></td>'
+                               f'<td style="text-align:right">{_sx_pct(r["pct"], 2)}</td>'
+                               f'<td style="text-align:right" class="{_cls}">'
+                               f'{"new" if _d is None else f"{_d:+.2f}"}</td></tr>')
+                    st.markdown(_h + '</table>', unsafe_allow_html=True)
+
+            st.markdown('<div class="fc-qhead">5%-rule filings, last 24 months — latest per filer'
+                        + (f' — {len(_lh)}' if _lh else '') + '</div>', unsafe_allow_html=True)
+            if _lh:
+                _h = ('<table class="tr-table tr-steps"><tr><th>Filed</th><th>Filer</th><th>Holding</th>'
+                      '<th>Prior</th><th>Change</th><th></th></tr>')
+                for r in _lh:
+                    _ch = None if (r["prev"] is None or r["pct"] is None) else r["pct"] - r["prev"]
+                    _h += (f'<tr><td>{r["date"]}</td><td>{_sx_jp(r["filer"], _tr(r["filer"]))}</td>'
+                           f'<td style="text-align:right">{_sx_pct(r["pct"], 2)}</td>'
+                           f'<td style="text-align:right">{_sx_pct(r["prev"], 2)}</td>'
+                           f'<td style="text-align:right" class="{"" if _ch is None else "fc-pos" if _ch > 0 else "fc-neg"}">'
+                           f'{"new" if _ch is None else f"{_ch:+.2f}pt"}</td>'
+                           f'<td>{"<span class=fc-neg>known activist</span>" if r["activist"] else ""}</td></tr>')
+                st.markdown(_h + '</table>', unsafe_allow_html=True)
+            else:
+                st.markdown('<div class="fc-note">No 5%-rule filings in the last 24 months.</div>',
+                            unsafe_allow_html=True)
+            _sx_source(_b, "shareholders", " · “known activist” is the Digest's own list (shashi.ACTIVISTS): "
+                                           "The社史 leaves each filing's stated purpose blank")
+
+        def _sx_segments(_rcode, _b):
+            import altair as alt
+            _sg = SX.segment_table(_b)
+            if not _sg["rows"]:
+                st.markdown('<div class="fc-note">No segment results in The社史 for this company.</div>',
+                            unsafe_allow_html=True)
+                return
+            _rm = SX.region_mix(_b)
+            _tr = _sx_en([r["segment"] for r in _sg["rows"]] + [r["region"] for r in _rm["rows"]])
+            _u = _sg.get("unit")
+            _bn = lambda v: SX.to_bn(v, _u)      # noqa: E731
+            _f1 = lambda v: "—" if v is None else f"{v:,.1f}"      # noqa: E731
+            _h = (f'<table class="tr-table"><tr><th>Segment, {_safe_text(_sg["fy"])}</th><th>Sales ¥bn</th>'
+                  f'<th>% of sales</th><th>OP ¥bn</th><th>% of OP</th><th>OP margin</th>'
+                  f'<th>Margin {_safe_text(_sg["base"] or "")}</th><th>Sales CAGR 5y</th></tr>')
+            for r in _sg["rows"]:
+                _m, _m5 = r["margin"], r["margin5"]
+                _mc = ("" if _m is None or _m5 is None else
+                       "fc-pos" if _m > _m5 + 0.5 else "fc-neg" if _m < _m5 - 0.5 else "")
+                _h += (f'<tr><td><b>{_safe_text(_tr(r["segment"]))}</b>'
+                       + (f' <span class="yx-sub">{_safe_text(r["segment"])}</span>'
+                          if _tr(r["segment"]) != r["segment"] else '')
+                       + f'</td><td>{_f1(_bn(r["sales"]))}</td><td>{_sx_pct(r["s_share"])}</td>'
+                       f'<td>{_f1(_bn(r["profit"]))}</td><td>{_sx_pct(r["p_share"])}</td>'
+                       f'<td class="{_mc}">{_sx_pct(_m)}</td><td>{_sx_pct(_m5)}</td>'
+                       f'<td>{"—" if r["cagr5"] is None else "{:+.1f}%".format(r["cagr5"])}</td></tr>')
+            _ts = sum(r["sales"] or 0 for r in _sg["rows"])
+            _tp = sum(r["profit"] or 0 for r in _sg["rows"]) + (_sg["adj"] or 0)
+            _h += (f'<tr><td><span class="yx-sub">Eliminations / corporate</span></td><td></td><td></td>'
+                   f'<td>{_f1(_bn(_sg["adj"]))}</td><td></td><td></td><td></td><td></td></tr>'
+                   f'<tr><td><b>Group</b></td><td><b>{_f1(_bn(_ts))}</b></td><td></td>'
+                   f'<td><b>{_f1(_bn(_tp))}</b></td><td></td>'
+                   f'<td><b>{_sx_pct(_tp / _ts * 100 if _ts else None)}</b></td><td></td><td></td></tr>')
+            st.markdown(_h + '</table>', unsafe_allow_html=True)
+
+            _c1, _c2 = st.columns(2)
+            _pal = ["#8B5E3C", "#1B4F72", "#D9B98F", "#9DB3C8", "#B0A798", "#C77C2E", "#5C4033", "#3D5266"]
+            with _c1:
+                st.markdown('<div class="fv-ch">Operating profit by segment, ¥bn, by fiscal year</div>',
+                            unsafe_allow_html=True)
+                _ops = SX.segment_op_series(_b)
+                if _ops:
+                    _df = pd.DataFrame(_ops)
+                    _df["seg"] = _df["segment"].map(_tr)
+                    _segs = list(dict.fromkeys([_tr(r["segment"]) for r in _sg["rows"]] + list(_df["seg"])))
+                    st.altair_chart(alt.Chart(_df).mark_bar(size=16).encode(
+                        x=alt.X("fy:N", title=None, sort=sorted(_df["fy"].unique(), key=SX.fy_num),
+                                axis=alt.Axis(labelAngle=0, **_SX_AX)),
+                        y=alt.Y("sum(op):Q", title=None, axis=alt.Axis(**_SX_AX)),
+                        color=alt.Color("seg:N", sort=_segs, scale=alt.Scale(
+                            domain=_segs, range=(_pal * 3)[:len(_segs)]), legend=alt.Legend(**_SX_LEG)),
+                        tooltip=[alt.Tooltip("fy:N"), alt.Tooltip("seg:N", title=""),
+                                 alt.Tooltip("op:Q", title="OP ¥bn", format=",.1f")]).properties(height=190),
+                        use_container_width=True)
+            with _c2:
+                st.markdown('<div class="fv-ch">Sales by region, % of total, by fiscal year</div>',
+                            unsafe_allow_html=True)
+                if _rm["rows"]:
+                    _df = pd.DataFrame(_rm["rows"])
+                    _rest = {"その他": "Rest of world"} if _rm["note"] else {}
+                    _df["rg"] = _df["region"].map(lambda x: _rest.get(x) or _tr(x))
+                    _ro = [x for x in dict.fromkeys(["Japan", "North America", "US", "Asia", "Europe", "Other",
+                                                     "Rest of world"] + list(_df["rg"])) if x in set(_df["rg"])]
+                    st.altair_chart(alt.Chart(_df).mark_bar(size=16).encode(
+                        x=alt.X("fy:N", title=None, sort=sorted(_df["fy"].unique(), key=SX.fy_num),
+                                axis=alt.Axis(labelAngle=0, **_SX_AX)),
+                        y=alt.Y("pct:Q", title=None, stack="zero", scale=alt.Scale(domain=[0, 100]),
+                                axis=alt.Axis(**_SX_AX)),
+                        color=alt.Color("rg:N", sort=_ro, scale=alt.Scale(
+                            domain=_ro, range=(_pal * 3)[:len(_ro)]), legend=alt.Legend(**_SX_LEG)),
+                        order=alt.Order("ro:Q"),
+                        tooltip=[alt.Tooltip("fy:N"), alt.Tooltip("rg:N", title=""),
+                                 alt.Tooltip("pct:Q", title="%", format=".1f")]).transform_calculate(
+                        ro=f"indexof({_ro}, datum.rg)").properties(height=190), use_container_width=True)
+                else:
+                    st.markdown('<div class="fv-muted">No regional breakdown on file.</div>',
+                                unsafe_allow_html=True)
+            _std = _sg["standards"]
+            _notes = [n for n in (
+                ("Accounting basis: " + ", ".join(f"{s} from {f}" for f, s in _std)
+                 + " — years either side of a change are not like-for-like") if len(_std) > 1 else "",
+                _rm["note"]) if n]
+            _sx_source(_b, "segment", "".join(f" · {_safe_text(n)}" for n in _notes))
+
         _n_yx = len(_yuho_for(_rcode))
         _yx_tail = f" ({_n_yx} yuho{'s' if _n_yx != 1 else ''} read)" if _n_yx else ""
         if _toggle_section("🏛️ Management, board & ownership" + _yx_tail, "research_people_open"):
             _fc_people(_rcode, _rname, _fc_map or {}, _fundrow or {})
+
+        # ── The社史: governance history, ownership register, segments ─────
+        # Ten years of what the section above reads one yuho at a time, from
+        # the-shashi.com's free API (shashi.py). Its files say "redistribution
+        # is prohibited" and this repository is public, so they are fetched
+        # only when one of these sections is opened, held in memory for a day,
+        # and never written anywhere; every section names the source and links
+        # to the page. The section above stays the reference for the capex
+        # plan, the cross-holdings and the newest yuho.
+        for _sx_key, _sx_label in (
+                ("research_shashi_gov_open",
+                 "🏛️ Governance history — backgrounds, AGM votes & pay, 10 years (The社史)"),
+                ("research_shashi_own_open",
+                 "🧾 Ownership register — holder mix, top ten & 5% filings (The社史)"),
+                ("research_shashi_seg_open",
+                 "📊 Segment snapshot — sales & profit by segment and region (The社史)")):
+            if _toggle_section(_sx_label, _sx_key):
+                _fc_shashi(_rcode, _sx_key)
 
         # ── Assemble the unified item list ──────────────────────────────
         _items = []
