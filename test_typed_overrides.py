@@ -15,6 +15,25 @@ import sys
 import types
 
 import fundamentals as F
+import watchlist as _watchlist
+
+# Several tests below swap in a fake `requests` (sys.modules) and point the
+# watchlist module at a scratch file. Both are process-wide, so left in place
+# they leak into whichever test file runs next: test_watchlist.py relies on
+# WATCHLIST_FILE staying relative to the working directory, and with it pinned
+# to one absolute temp file its "fresh scratch dir" tests all share a store.
+# teardown_function (pytest's per-test hook, and called by the __main__ runner
+# below) puts both back after every test.
+_REAL_REQUESTS = sys.modules.get("requests")
+_REAL_WATCHLIST_FILE = _watchlist.WATCHLIST_FILE
+
+
+def teardown_function(function=None):
+    if _REAL_REQUESTS is not None:
+        sys.modules["requests"] = _REAL_REQUESTS
+    else:
+        sys.modules.pop("requests", None)
+    _watchlist.WATCHLIST_FILE = _REAL_WATCHLIST_FILE
 
 TODAY = "2026-08-27"
 
@@ -1816,5 +1835,7 @@ if __name__ == "__main__":
         except AssertionError as exc:
             failed += 1
             print(f"  FAIL {name}: {exc or '(assertion)'}")
+        finally:
+            teardown_function(fn)
     print(f"\n{len(tests) - failed}/{len(tests)} passed")
     sys.exit(1 if failed else 0)
