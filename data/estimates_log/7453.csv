@@ -39,6 +39,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-12-08,eps,FY2026,consensus,146.45595,yfinance,collect,2026-12-08
 2026-12-15,eps,FY2026,consensus,147.85715,yfinance,collect,2026-12-15
 2026-12-16,eps,FY2026,consensus,147.95027,yfinance,collect,2026-12-16
+2026-12-18,eps,FY2026,consensus,147.97339,yfinance,collect,2026-12-18
 2026-01-14,eps,FY2026,ytd_1q,41.56,jquants,filing,2026-11-01
 2026-04-10,eps,FY2026,ytd_2q,64.57,jquants,filing,2026-11-01
 2026-07-10,eps,FY2026,ytd_3q,110.33,jquants,filing,2026-11-01
@@ -58,6 +59,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-12-08,eps,FY2027,consensus,168.96056,yfinance,collect,2026-12-08
 2026-12-15,eps,FY2027,consensus,169.48694,yfinance,collect,2026-12-15
 2026-12-16,eps,FY2027,consensus,169.3207,yfinance,collect,2026-12-16
+2026-12-18,eps,FY2027,consensus,169.34506,yfinance,collect,2026-12-18
 2024-10-11,net_profit,FY2024,actual,41566000000.0,jquants,filing,2026-11-01
 2024-07-12,net_profit,FY2024,company,36000000000.0,jquants,backfill,2024-07-12
 2025-10-10,net_profit,FY2025,actual,50846000000.0,jquants,filing,2026-11-01
