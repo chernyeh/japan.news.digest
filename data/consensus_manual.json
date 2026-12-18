@@ -534,6 +534,12 @@
       "unit": "jpy_abs",
       "value": 2160000000.0
     },
+    "operating_profit|FY2026|consensus": {
+      "as_of": "2026-12-18",
+      "source": "typed:Koyfin",
+      "unit": "jpy_abs",
+      "value": 6940000000.0
+    },
     "operating_profit|FY2026|consensus_q4": {
       "as_of": "2026-11-17",
       "source": "typed:Koyfin",
