@@ -1,4 +1,7 @@
 SecCode,EdinetCode,FilerName,DocTypeCode,DocDescription,DocDescriptionEN,SubmitDateTime,PeriodStart,PeriodEnd,DocID,EnglishDocFlag,PdfFlag
+6877,E02040,ＯＢＡＲＡ　ＧＲＯＵＰ株式会社,235,内部統制報告書－第68期(2025/10/01－2026/09/30),Internal Control Report - 68th term (2025/10/01 - 2026/09/30),2026-12-21 09:01,,,S100ZOU5,0,1
+6877,E02040,ＯＢＡＲＡ　ＧＲＯＵＰ株式会社,135,確認書,confirmation letter,2026-12-21 09:01,,,S100ZOLC,0,1
+6877,E02040,ＯＢＡＲＡ　ＧＲＯＵＰ株式会社,120,有価証券報告書－第68期(2025/10/01－2026/09/30),Securities report - 68th term (2025/10/01 - 2026/09/30),2026-12-21 09:00,2025-10-01,2026-09-30,S100ZOUH,0,1
 7359,E36173,株式会社東京通信グループ,180,臨時報告書,extraordinary report,2026-12-18 17:08,,,S100ZOZQ,0,1
 2334,E33595,株式会社イオレ,180,臨時報告書,extraordinary report,2026-12-18 17:06,,,S100ZOWU,0,1
 9556,E37779,ＩＮＴＬＯＯＰ株式会社,180,臨時報告書,extraordinary report,2026-12-18 17:02,,,S100ZP6K,0,1
@@ -76974,37 +76977,3 @@ SecCode,EdinetCode,FilerName,DocTypeCode,DocDescription,DocDescriptionEN,SubmitD
 8370,E03581,株式会社紀陽銀行,160,半期報告書－第215期(2024/04/01－2025/03/31),Semi-annual report - 215th period (2024/04/01 - 2025/03/31),2024-11-21 09:07,2024-04-01,2025-03-31,S100UT4H,0,1
 8383,E03582,株式会社　鳥取銀行,135,確認書,confirmation letter,2024-11-21 09:07,,,S100UTCR,0,1
 8383,E03582,株式会社　鳥取銀行,160,半期報告書－第161期(2024/04/01－2025/03/31),Semi-annual report - 161st term (2024/04/01 - 2025/03/31),2024-11-21 09:06,2024-04-01,2025-03-31,S100UTCH,0,1
-9749,E04810,富士ソフト株式会社,290,意見表明報告書,Opinion statement report,2024-11-20 17:04,,,S100UTI4,0,1
-6721,E02083,ウインテスト株式会社,040,訂正有価証券届出書（組込方式）,Amended securities registration statement (incorporated method),2024-11-20 16:11,,,S100UTHG,0,1
-6254,E01735,野村マイクロ・サイエンス株式会社,190,訂正臨時報告書,Correction extraordinary report,2024-11-20 15:53,,,S100UTCF,0,1
-3668,E27062,株式会社コロプラ,135,確認書,confirmation letter,2024-11-20 15:48,,,S100UTH7,0,1
-3668,E27062,株式会社コロプラ,135,確認書,confirmation letter,2024-11-20 15:46,,,S100UTH5,0,1
-6835,E01867,アライドテレシスホールディングス株式会社,180,臨時報告書,extraordinary report,2024-11-20 15:43,,,S100UT6R,0,1
-3668,E27062,株式会社コロプラ,135,確認書,confirmation letter,2024-11-20 15:43,,,S100UTH2,0,1
-6986,E01841,双葉電子工業株式会社,180,臨時報告書,extraordinary report,2024-11-20 15:39,,,S100UTG9,0,1
-3668,E27062,株式会社コロプラ,150,訂正四半期報告書－第16期第2四半期(2024/01/01－2024/03/31),Revised quarterly report - 2nd quarter of the 16th period (2024/01/01 - 2024/03/31),2024-11-20 15:33,,,S100UTFB,0,1
-3668,E27062,株式会社コロプラ,180,臨時報告書,extraordinary report,2024-11-20 15:33,,,S100UTET,0,1
-3668,E27062,株式会社コロプラ,150,訂正四半期報告書－第16期第1四半期(2023/10/01－2023/12/31),Revised quarterly report - 1st quarter of the 16th term (2023/10/01 - 2023/12/31),2024-11-20 15:32,,,S100UTEO,0,1
-3668,E27062,株式会社コロプラ,130,訂正有価証券報告書－第15期(2022/10/01－2023/09/30),Amended Securities Report - 15th period (2022/10/01 - 2023/09/30),2024-11-20 15:31,,,S100UTEG,0,1
-4480,E33586,株式会社メドレー,180,臨時報告書,extraordinary report,2024-11-20 15:30,,,S100UTAY,0,1
-5241,E38373,株式会社日本オーエー研究所,030,有価証券届出書（新規公開時）,Securities registration statement (at the time of initial public offering),2024-11-20 15:21,,,S100UTGH,0,1
-2467,E05544,株式会社バルクホールディングス,180,臨時報告書,extraordinary report,2024-11-20 14:23,,,S100UTFO,0,1
-6361,E01542,株式会社荏原製作所,080,発行登録書（株券､社債券等）,"Shelf registration statement (stock certificates, corporate bonds, etc.)",2024-11-20 14:17,,,S100UT1P,0,1
-2768,E02958,双日株式会社,080,発行登録書（株券､社債券等）,"Shelf registration statement (stock certificates, corporate bonds, etc.)",2024-11-20 14:13,,,S100UTC6,0,1
-8337,E03557,株式会社千葉興業銀行,135,確認書,confirmation letter,2024-11-20 14:01,,,S100UT79,0,1
-8337,E03557,株式会社千葉興業銀行,160,半期報告書－第103期(2024/04/01－2025/03/31),Semi-annual report - 103rd term (2024/04/01 - 2025/03/31),2024-11-20 14:00,2024-04-01,2025-03-31,S100UT9X,0,1
-6501,E01737,株式会社日立製作所,350,変更報告書,change report,2024-11-20 13:37,,,S100UR27,0,1
-9399,E05951,ビート・ホールディングス・リミテッド　（貝德控股有限公司、Ｂｅａｔ　Ｈｏｌｄｉｎｇｓ　Ｌｉｍｉｔｅｄ）,180,臨時報告書,extraordinary report,2024-11-20 13:31,,,S100UT7Z,0,1
-9161,E38017,ＩＤ＆Ｅホールディングス株式会社,290,意見表明報告書,Opinion statement report,2024-11-20 13:12,,,S100UTEQ,0,1
-8766,E03847,東京海上ホールディングス株式会社,240,公開買付届出書,Tender offer notification form,2024-11-20 12:56,,,S100UTEH,0,1
-2767,E03407,円谷フィールズホールディングス株式会社,135,確認書,confirmation letter,2024-11-20 11:16,,,S100UTDB,0,1
-2767,E03407,円谷フィールズホールディングス株式会社,170,訂正半期報告書－第37期(2024/04/01－2025/03/31),Revised Semi-Annual Report - 37th Period (2024/04/01 - 2025/03/31),2024-11-20 11:12,,,S100UTD4,0,1
-5333,E01137,日本碍子株式会社,100,発行登録追補書類（株券､社債券等）,"Shelf registration supplementary documents (stock certificates, corporate bonds, etc.)",2024-11-20 10:07,,,S100UT86,0,1
-3395,E05556,株式会社サンマルクホールディングス,180,臨時報告書,extraordinary report,2024-11-20 10:04,,,S100UT7B,0,1
-8544,E03641,株式会社　京葉銀行,135,確認書,confirmation letter,2024-11-20 10:00,,,S100UT7T,0,1
-8544,E03641,株式会社　京葉銀行,160,半期報告書－第119期(2024/04/01－2025/03/31),Semi-annual report - 119th term (2024/04/01 - 2025/03/31),2024-11-20 09:56,2024-04-01,2025-03-31,S100UT71,0,1
-7494,E03259,株式会社コナカ,180,臨時報告書,extraordinary report,2024-11-20 09:30,,,S100UTC5,0,1
-8537,E03645,株式会社大光銀行,135,確認書,confirmation letter,2024-11-20 09:21,,,S100UT1B,0,1
-8537,E03645,株式会社大光銀行,160,半期報告書－第123期(2024/04/01－2025/03/31),Semi-annual report - 123rd term (2024/04/01 - 2025/03/31),2024-11-20 09:19,2024-04-01,2025-03-31,S100UT1L,0,1
-8366,E03575,株式会社滋賀銀行,160,半期報告書－第138期(2024/04/01－2025/03/31),Semi-annual report - 138th term (2024/04/01 - 2025/03/31),2024-11-20 09:00,2024-04-01,2025-03-31,S100USZM,0,1
-8366,E03575,株式会社滋賀銀行,135,確認書,confirmation letter,2024-11-20 09:00,,,S100USP9,0,1
