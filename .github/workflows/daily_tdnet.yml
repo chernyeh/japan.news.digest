@@ -1,7 +1,7 @@
 # .github/workflows/daily_tdnet.yml
 # Fetches TDnet timely disclosures for the last 3 days (in small chunks —
 # Yanoshin's JP list endpoint isn't documented to paginate) and merges them
-# into the rolling data/tdnet_filings.csv index that the Research tab reads.
+# into the data/tdnet_filings/ index (one file per year) that the Research tab reads.
 # No API key needed — both TDnet sources used here are public.
 
 name: Daily TDnet Filings
@@ -68,6 +68,7 @@ jobs:
           python collect_consensus.py \
             --only "${{ steps.pick.outputs.codes }}" \
             --out-manifest /dev/null
+          python guidance_screen.py
 
       - name: Commit and push
         run: |
@@ -75,12 +76,15 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Stage only what exists — `git add` on a missing pathspec is fatal
           # under `bash -e`, and would throw away the collection above.
-          for f in data/tdnet_filings.csv data/consensus.csv \
+          for f in data/tdnet_filings data/consensus.csv \
                    data/fundamentals.csv data/guidance_history.csv \
                    data/financials_history.csv data/estimates_log \
-                   data/filing_fields.csv data/analyst_coverage.csv; do
+                   data/filing_fields.csv data/analyst_coverage.csv \
+                   data/guidance_screen.json; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
+          # The old single file, which the first run splits into years.
+          [ -e data/tdnet_filings.csv ] || git rm -q --cached --ignore-unmatch data/tdnet_filings.csv
           if git diff --staged --quiet; then
             echo "No changes"
           else

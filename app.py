@@ -53,11 +53,13 @@ from watchlist import (load_watchlist, add_to_watchlist, remove_from_watchlist,
                        load_watchlist_codes, load_watchlist_entries)
 import watchlist as WL
 import watchlist_grid as WG
+import guidance_screen as GS
 from edinet import (load_edinet_filings_from_github, doc_type_label,
                     index_by_company as edinet_index_by_company,
-                    holding_note, subjects_since,
+                    holding_note, load_older_edinet_filings, subjects_since,
                     fetch_edinet_document_bytes, DocumentNotAvailable)
-from tdnet import load_tdnet_filings_from_github, classify_title as classify_tdnet_title
+from tdnet import (load_older_tdnet_filings, load_tdnet_filings_from_github,
+                   classify_title as classify_tdnet_title)
 from research_links import load_links_from_github, save_link, delete_link, DOC_TYPES as RESEARCH_DOC_TYPES
 from ir_scanner import ScanResults, scan_page_for_documents, build_zip, fetch_document_bytes
 import fundamentals as fund
@@ -3605,11 +3607,11 @@ if _digest_trigger in ("premarket", "close"):
 # they belong next to each other rather than nine tabs apart. The order here
 # is the only thing that sets tab position; the variables are matched by name.
 (tab_market, tab_bytime, tab_breaking, tab_signals, tab_filings, tab_research,
- tab_watchlist, tab_earnings, tab_screener, tab_valscreen, tab_bysource, tab_news,
+ tab_watchlist, tab_earnings, tab_screener, tab_valscreen, tab_guidance, tab_bysource, tab_news,
  tab_sentiment, tab_subscribe, tab_sources) = st.tabs([
     "📊 Markets", "📰 News Feed", "📡 Nikkei Live",
     "🚦 Signals", "📋 Reg Filings", "🔎 Research", "⭐ Watchlist",
-    "📅 Earnings", "🔬 Screener", "🧮 Valuation Screen",
+    "📅 Earnings", "🔬 Screener", "🧮 Valuation Screen", "🎯 Guidance Screen",
     "📰 By Publication", "🏭 By Sector",
     "🌡️ Sentiment", "📬 Subscribe", "🔗 Sources",
 ])
@@ -5537,10 +5539,10 @@ with tab_research:
             '<div class="empty-state">Search for a company above to see its filing &amp; link '
             'library.</div>'
             '<div class="info-box">Every company here comes with its statutory <strong>EDINET</strong> '
-            'filings (a rolling ~2-year index covering every filing type — annual and quarterly '
+            'filings (the last two years, older ones on request, covering every filing type — annual and quarterly '
             'reports, extraordinary reports, large-shareholding and tender-offer filings), its '
             '<strong>TDnet</strong> timely disclosures (earnings summaries/tanshin, dividends, '
-            'guidance revisions — also ~2 years), forecasts and consensus where they have been '
+            'guidance revisions), forecasts and consensus where they have been '
             'collected, and your own curated links: IR pages, presentations, transcripts, '
             'shareholder-meeting materials. <strong>JP PDF</strong> / <strong>EN Doc</strong> each '
             'attempt a fetch — EDINET doesn\'t reliably flag in advance which filings have an '
@@ -10326,7 +10328,17 @@ with tab_research:
 
         # ── Assemble the unified item list ──────────────────────────────
         _items = []
-        for _f in _edinet_idx.get(_rcode, []):
+        # Filings from before the window held in memory, fetched when ticked.
+        _older = {"edinet": [], "tdnet": []}
+        if st.session_state.get(f"research_older_{_rcode}"):
+            try:
+                with st.spinner("Fetching older filings…"):
+                    _older = _shared(f"older_filings_{_rcode}", lambda: {
+                        "edinet": load_older_edinet_filings(_ec_repo, _rcode, _gh_token),
+                        "tdnet": load_older_tdnet_filings(_ec_repo, _rcode, _gh_token)})
+            except Exception as _oe:
+                st.warning(f"Couldn't fetch the older filings: {_oe}")
+        for _f in _edinet_idx.get(_rcode, []) + _older["edinet"]:
             _items.append({
                 "date":       (_f.get("SubmitDateTime") or "")[:10],
                 "type_label": doc_type_label(_f.get("DocTypeCode", "")),
@@ -10341,7 +10353,7 @@ with tab_research:
         # in it yet (fresher than the last daily collector run), deduped by
         # (doc url or title) so the same disclosure isn't listed twice.
         _tdnet_seen_keys = set()
-        for _f in _tdnet_idx.get(_rcode, []):
+        for _f in _tdnet_idx.get(_rcode, []) + _older["tdnet"]:
             _tkey = _f.get("DocUrl") or _f.get("Title", "")
             _tdnet_seen_keys.add(_tkey)
             _items.append({
@@ -10412,6 +10424,10 @@ with tab_research:
                 with _fc3:
                     _show_opts = ["20", "30", "50", "80", "All"]
                     _show_choice = st.selectbox("Show:", options=_show_opts, index=2, key=f"research_show_{_rcode}")
+
+            st.checkbox("Include filings more than two years old", key=f"research_older_{_rcode}",
+                        help="Every filing collected is kept. The app holds the last two years "
+                             "in memory and fetches older ones when this is ticked.")
 
             # A company can rack up hundreds of EDINET filings alone, so "show
             # the N most recent" is applied on a date-descending view regardless
@@ -11726,6 +11742,150 @@ with tab_valscreen:
                 'uses the latest filed balance sheet, so a large buyback or deal since then is '
                 'not reflected. A company with a stock split between its filing and today has '
                 'its P/E suppressed rather than shown wrong.</div>', unsafe_allow_html=True)
+
+# ════════════════════════════════════════════════════════════
+# TAB — GUIDANCE SCREEN
+# Companies that habitually beat their own guidance and are ahead of plan
+# this year. Worked out by guidance_screen.py in the daily and weekly jobs;
+# this tab only reads the result.
+# ════════════════════════════════════════════════════════════
+def _build_guidance_screen():
+    _by_code = lambda rows, col: {r[col]: r for r in rows}
+    return {"store": gh_read.raw_json(_ec_repo, GS.PATH, _gh_token),
+            "liquidity": _by_code(gh_read.raw_csv(_ec_repo, "data/liquidity.csv", _gh_token), "code"),
+            "perf": _by_code(gh_read.raw_csv(_ec_repo, "data/jquants_3m_perf.csv", _gh_token), "Code")}
+
+with tab_guidance:
+    st.markdown('<div class="section-title">🎯 Guidance Screen</div>', unsafe_allow_html=True)
+    st.markdown(
+        '<div style="font-size:0.72rem;color:#9B8B7A;margin-bottom:0.5rem;">'
+        'Companies likely to beat their own operating profit guidance. '
+        f'<strong>Habit</strong>: last year\'s profit came in more than {GS.HABIT:.0%} above the '
+        f'first guidance. <strong>Ahead</strong>: more than {GS.AHEAD * 100:.0f} points further '
+        'through this year\'s guidance than through last year\'s result at the same quarter. '
+        'Companies that guide no operating profit (most banks and insurers) are left out.</div>',
+        unsafe_allow_html=True)
+    try:
+        _gs = _shared("guidance_screen", lambda: (
+            lambda d: d if d["store"].get("rows") else {})(_build_guidance_screen()))
+    except Exception as _ge:
+        print(f"Guidance screen load error: {_ge}")
+        _gs = {}
+    if not _gs:
+        st.markdown('<div class="empty-state">Nothing to screen yet. The list is built by the '
+                    'daily TDnet and weekly consensus GitHub Actions.</div>', unsafe_allow_html=True)
+    else:
+        _gs_store = _gs["store"]
+        _gs_rows = GS.table_rows(
+            _gs_store, NAMES_LOOKUP, {r["code"]: _company_sector(r["code"]) for r in _gs_store["rows"]},
+            _gs["liquidity"], _gs["perf"], st.session_state.get("tdnet_filings_idx") or {})
+
+        # ── Track record ──────────────────────────────────────────────────
+        _gs_q = ["1Q", "2Q", "3Q"]
+        _h = ('<table class="tr-table"><tr><th></th>'
+              + "".join(f"<th>At {q}: beat by &gt;10%</th><th>Missed</th><th>Companies</th>" for q in _gs_q)
+              + "</tr>")
+        for _gl, _gc in GS.record_table(_gs_store.get("record")):
+            _h += f"<tr><td>{_gl}</td>" + "".join(
+                f'<td>{_gc[q]["beat"]:.0%}</td><td>{_gc[q]["missed"]:.0%}</td><td>{_gc[q]["companies"]}</td>'
+                if q in _gc else "<td>—</td><td>—</td><td>—</td>" for q in _gs_q) + "</tr>"
+        st.markdown(
+            f'<div class="research-scan-group">How it did in {_safe_text(_gs_store.get("test_year"))}, '
+            'against the guidance standing at each quarter</div>'
+            f'<div style="overflow-x:auto;">{_h}</table></div>'
+            '<div style="font-size:0.66rem;color:#9B8B7A;margin:0.2rem 0 0.4rem;">'
+            'One year only, on companies in today\'s index. It says who beats guidance, not whose '
+            'shares rise: in a December 2026 test the companies furthest ahead did not outperform '
+            'over the next 4 to 12 weeks, so look for names where the street has not moved.</div>',
+            unsafe_allow_html=True)
+
+        # ── Filters ───────────────────────────────────────────────────────
+        st.markdown('<div class="research-scan-group">Filters</div>', unsafe_allow_html=True)
+        _gs_show = st.radio("Show", ["Both signals", "Both, and beat two years running", "All companies"],
+                            horizontal=True, key="gs_show")
+        _gf1, _gf2, _gf3 = st.columns(3)
+        with _gf1:
+            _gs_street = st.number_input(
+                "Street EPS above guidance by at most (%)", value=None, step=5.0, placeholder="any",
+                key="gs_street", help="A small or negative number means the street has not yet "
+                                      "priced in a beat. Companies with no street EPS drop out.")
+        with _gf2:
+            _gs_mcap = st.number_input("Market cap at least (¥bn)", min_value=0.0, value=None,
+                                       step=100.0, placeholder="any", key="gs_mcap")
+        with _gf3:
+            _gs_exit = st.number_input("Days to exit ¥100m at most", min_value=0.0, value=None,
+                                       step=0.5, placeholder="any", key="gs_exit",
+                                       help="At 20% of average daily turnover.")
+        _gs_secs = st.multiselect("Only these sectors", sorted({r["sector"] for r in _gs_rows}),
+                                  key="gs_sectors", placeholder="All sectors")
+
+        _gs_out = [r for r in _gs_rows
+                   if (_gs_show == "All companies" or r["both"])
+                   and (_gs_show != "Both, and beat two years running"
+                        or (r["beat_before"] or 0) > GS.HABIT)
+                   and (_gs_street is None or (r["street_gap"] is not None
+                                               and r["street_gap"] <= _gs_street / 100))
+                   and (_gs_mcap is None or (r["mcap_bn"] or 0) >= _gs_mcap)
+                   and (_gs_exit is None or (r["days_to_exit"] is not None
+                                             and r["days_to_exit"] <= _gs_exit))
+                   and (not _gs_secs or r["sector"] in _gs_secs)]
+        _gs_new = sum(1 for r in _gs_out if r["results_since"])
+        st.markdown(
+            f'<div class="info-box"><strong>{len(_gs_out):,}</strong> of {len(_gs_rows):,} companies pass. '
+            f'Figures are from filings to <strong>{_safe_text(_gs_store.get("data_to"))}</strong>'
+            + (f'; <strong>{_gs_new:,}</strong> of these have reported since, so check the newer '
+               'results before relying on the line' if _gs_new else '') + '.</div>',
+            unsafe_allow_html=True)
+        if _gs_out:
+            _p1 = lambda v: None if v is None else round(v * 100, 1)
+            _gdf = pd.DataFrame([{
+                "Research": f"?research={r['code']}",
+                "Code": r["code"], "Company": r["name"], "Sector": r["sector"],
+                "Quarter": f'{r["fy"]} {r["quarter"]}',
+                "Ahead pts": _p1(r["gap"]), "Progress %": _p1(r["progress"]),
+                "Last year %": _p1(r["last_year"]),
+                "Beat last yr %": _p1(r["beat"]), "Beat yr before %": _p1(r["beat_before"]),
+                "Street vs guidance %": _p1(r["street_gap"]),
+                "Guidance revised %": _p1(r["revised"]),
+                "vs TOPIX 3M %": r["vs_topix_3m"],
+                "Reported since": r["results_since"] or None,
+                "Revised since": r["revision_since"] or None,
+                "Mkt cap ¥bn": r["mcap_bn"], "Days to exit ¥100m": r["days_to_exit"],
+                "Liquidity": r["tier"],
+            } for r in _gs_out]).sort_values("Ahead pts", ascending=False)
+            _gs_pc = lambda help=None: st.column_config.NumberColumn(format="%+.1f%%", help=help)
+            st.dataframe(
+                _gdf, hide_index=True, use_container_width=True,
+                column_config={
+                    "Research": st.column_config.LinkColumn(
+                        "🔎", display_text="🔎", width="small",
+                        help="Open this company in the Research tab"),
+                    "Ahead pts": st.column_config.NumberColumn(
+                        format="%+.1f", help="Progress this year less progress last year, in points"),
+                    "Progress %": st.column_config.NumberColumn(
+                        format="%.1f%%", help="Operating profit to date as a share of the guidance "
+                                              "standing on the day it was reported"),
+                    "Last year %": st.column_config.NumberColumn(
+                        format="%.1f%%", help="The same quarter's share of last year's result"),
+                    "Beat last yr %": _gs_pc("Last year's reported profit against the first guidance on record"),
+                    "Beat yr before %": _gs_pc(),
+                    "Street vs guidance %": _gs_pc("Street EPS over the company's own for this year. "
+                                                   "Blank across a share split."),
+                    "Guidance revised %": _gs_pc("How far this year's guidance has already moved"),
+                    "vs TOPIX 3M %": _gs_pc(),
+                    "Reported since": st.column_config.TextColumn(
+                        help="Results filed on TDnet after the quarter shown here"),
+                    "Revised since": st.column_config.TextColumn(
+                        help="Forecast revision notice on TDnet since then, up or down"),
+                    "Mkt cap ¥bn": st.column_config.NumberColumn(format="%,.0f"),
+                    "Days to exit ¥100m": st.column_config.NumberColumn(format="%.2f"),
+                },
+            )
+            st.download_button(
+                "⬇ Export results as CSV",
+                data=_gdf.drop(columns=["Research"]).to_csv(index=False).encode("utf-8-sig"),
+                file_name=f"guidance_screen_{now_local():%Y%m%d}.csv", mime="text/csv",
+                key="gs_export")
 
 with tab_signals:
     st.markdown('<div class="section-title">🚦 Corporate Action Signal Feed</div>', unsafe_allow_html=True)

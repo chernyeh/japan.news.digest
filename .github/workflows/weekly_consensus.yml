@@ -108,6 +108,11 @@ jobs:
             python collect_consensus.py --limit "$LIMIT"
           fi
 
+      # From the revision log just written; the Guidance Screen tab reads it.
+      - name: Rebuild the guidance screen
+        if: ${{ github.event.inputs.probe == '' }}
+        run: python guidance_screen.py
+
       - name: Commit and push
         if: ${{ github.event.inputs.probe == '' }}
         run: |
@@ -121,7 +126,7 @@ jobs:
                    data/consensus_run.json data/universe.csv \
                    data/guidance_history.csv data/financials_history.csv \
                    data/estimates_log data/filing_fields.csv \
-                   data/analyst_coverage.csv; do
+                   data/analyst_coverage.csv data/guidance_screen.json; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           if git diff --staged --quiet; then
