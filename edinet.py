@@ -22,6 +22,7 @@ collect_edinet.py), which the Research tab reads via load_edinet_filings_from_gi
 import csv
 import io
 import os
+import re
 import time
 from datetime import datetime, date, timedelta
 
@@ -83,7 +84,14 @@ EDINET_DOC_TYPES = {
 CSV_FIELDS = [
     "SecCode", "EdinetCode", "FilerName", "DocTypeCode", "DocDescription", "DocDescriptionEN",
     "SubmitDateTime", "PeriodStart", "PeriodEnd", "DocID", "EnglishDocFlag", "PdfFlag",
+    "SubjectEdinetCode", "SubjectCode",
 ]
+
+# 5%-rule filings (大量保有報告書 / 変更報告書, and their corrections). These are
+# the filings where the filer is not the company the filing is about: SecCode is
+# the *holder's* own TSE code, blank for a fund. The company whose shares are
+# held is in SubjectEdinetCode / SubjectCode.
+LARGE_HOLDING_TYPES = ("350", "360")
 
 # Kept to ~2 years + a small buffer so the index doesn't grow unbounded.
 RETENTION_DAYS = 760
@@ -92,20 +100,16 @@ RETENTION_DAYS = 760
 def _normalize_sec_code(raw: str) -> str:
     """EDINET secCode is often 5 digits (4-digit TSE code + trailing check digit,
     e.g. "72030" for Toyota's 7203). Normalize to the 4-digit code used
-    everywhere else in this app; return "" for unlisted filers (no secCode)."""
-    raw = (raw or "").strip()
-    if not raw or not raw.isdigit():
-        return ""
-    if len(raw) == 5:
-        return raw[:4]
-    if len(raw) == 4:
-        return raw
-    return ""
+    everywhere else in this app; return "" for unlisted filers (no secCode).
+    Codes issued since 2024 can carry letters ("285A0" for 285A)."""
+    raw = (raw or "").strip().upper()
+    return raw[:4] if re.fullmatch(r"\d[0-9A-Z]\d[0-9A-Z][0-9]?", raw) else ""
 
 
 def fetch_edinet_day(target_date, api_key: str, session=None, timeout: int = 20, retries: int = 3):
     """Fetch EDINET's filing list for one date, filtered to listed companies
-    (secCode present) and non-withdrawn filings — every docTypeCode is kept,
+    (secCode present, or a 5%-rule filing about one, whoever filed it) and
+    non-withdrawn filings — every docTypeCode is kept,
     not just the ones in EDINET_DOC_TYPES, so a filing type this app doesn't
     have a friendly label for yet still shows up (with a generic fallback
     label) instead of silently vanishing. `target_date` is a date object or
@@ -147,7 +151,11 @@ def fetch_edinet_day(target_date, api_key: str, session=None, timeout: int = 20,
         if str(doc.get("withdrawalStatus") or "0") == "1":
             continue
         sec_code = _normalize_sec_code(doc.get("secCode") or "")
-        if not sec_code:
+        # Whose shares a 5%-rule filing is about (発行会社). An EDINET code, not
+        # a TSE one; resolve_subjects() turns it into SubjectCode.
+        subject = ((doc.get("issuerEdinetCode") or "").strip()
+                   if doc_type in LARGE_HOLDING_TYPES else "")
+        if not sec_code and not subject:
             continue  # unlisted filer — not useful for per-company equity research
         out.append({
             "SecCode":        sec_code,
@@ -161,8 +169,55 @@ def fetch_edinet_day(target_date, api_key: str, session=None, timeout: int = 20,
             "DocID":          doc.get("docID") or "",
             "EnglishDocFlag": "1" if str(doc.get("englishDocFlag") or "0") == "1" else "0",
             "PdfFlag":        "1" if str(doc.get("pdfFlag") or "0") == "1" else "0",
+            "SubjectEdinetCode": subject,
         })
     return out
+
+
+def resolve_subjects(rows: list) -> tuple:
+    """Fill SubjectCode on 5%-rule filings from SubjectEdinetCode, using the
+    EDINET code <-> TSE code pairs every listed company's own filings carry.
+    A company not in the index yet (a new listing) stays blank and is tried
+    again on the next run. Returns (filings with a subject, resolved)."""
+    code_of = {}
+    for r in sorted(rows, key=lambda r: r.get("SubmitDateTime") or ""):
+        if r.get("EdinetCode") and r.get("SecCode"):
+            code_of[r["EdinetCode"]] = r["SecCode"]
+    total = done = 0
+    for r in rows:
+        subject = r.get("SubjectEdinetCode")
+        if subject:
+            total += 1
+            r["SubjectCode"] = code_of.get(subject) or r.get("SubjectCode") or ""
+            done += bool(r["SubjectCode"])
+    return total, done
+
+
+def holding_note(row: dict, code: str) -> str:
+    """Who a 5%-rule filing in `code`'s list is by or about, for its title —
+    '' for every other filing."""
+    if str(row.get("DocTypeCode") or "") not in LARGE_HOLDING_TYPES:
+        return ""
+    if row.get("SubjectCode") == code:
+        return f"holder: {row.get('FilerName', '')}"
+    return "this company's stake in " + (row.get("SubjectCode") or "another company")
+
+
+def subjects_since(rows: list) -> str:
+    """The date the index's record of who holds whom starts, '' if it has none:
+    rows collected before SubjectCode existed say nothing about the holder."""
+    return min(((r.get("SubmitDateTime") or "")[:10] for r in rows
+                if r.get("SubjectCode") and r.get("SubmitDateTime")), default="")
+
+
+def index_by_company(rows: list) -> dict:
+    """{TSE code: [rows]} — a company's own filings plus the 5%-rule filings
+    about it."""
+    idx = {}
+    for r in rows:
+        for code in {r.get("SecCode"), r.get("SubjectCode")} - {None, ""}:
+            idx.setdefault(code, []).append(r)
+    return idx
 
 
 class DocumentNotAvailable(Exception):
@@ -203,10 +258,9 @@ def load_edinet_filings_from_github(repo: str, token: str = None) -> list:
 
     out = []
     for row in gh_read.raw_csv(repo, "data/edinet_filings.csv", token):
-        code = _normalize_sec_code(row.get("SecCode", ""))
-        if not code:
+        row["SecCode"] = _normalize_sec_code(row.get("SecCode", ""))
+        if not row["SecCode"] and not row.get("SubjectCode"):
             continue
-        row["SecCode"] = code
         out.append(row)
     print(f"EDINET filings loaded: {len(out)} rows")
     return out

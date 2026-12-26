@@ -6,7 +6,10 @@ same button press as the yuho:
 
   大量保有報告書 / 変更報告書 (docTypeCode 350; corrections 360)
       Filed by whoever crosses 5% of a listed company, and again on every
-      1% move. The index alone says who and when: the filer *is* the holder.
+      1% move. The index alone says who and when: the filer *is* the holder,
+      and SubjectCode is the company held (SecCode is the holder's own code,
+      if it has one — matching on that listed Toyota's stakes in others as
+      "Toyota's 5% holders").
       A "（特例対象株券等）" filing is a passive institution reporting on the
       relaxed schedule (trust banks, asset managers); the ones without it are
       the general filers, which is where activists, strategic buyers and
@@ -73,13 +76,13 @@ def activist_label(filer: str) -> str:
 
 
 def large_holding_rows(edinet_rows: list, code: str) -> list:
-    """Every 5%-rule filing for `code` in the index, newest first, with what
+    """Every 5%-rule filing about `code` in the index, newest first, with what
     the index alone can say. No fetch."""
     out = []
     for r in edinet_rows or ():
         if str(r.get("DocTypeCode") or "") not in LARGE_HOLDING:
             continue
-        if str(r.get("SecCode") or "")[:4] != str(code)[:4]:
+        if str(r.get("SubjectCode") or "")[:4] != str(code)[:4]:
             continue
         desc = r.get("DocDescription") or ""
         out.append({

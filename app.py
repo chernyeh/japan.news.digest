@@ -54,7 +54,9 @@ from watchlist import (load_watchlist, add_to_watchlist, remove_from_watchlist,
 import watchlist as WL
 import watchlist_grid as WG
 from edinet import (load_edinet_filings_from_github, doc_type_label,
-                     fetch_edinet_document_bytes, DocumentNotAvailable)
+                    index_by_company as edinet_index_by_company,
+                    holding_note, subjects_since,
+                    fetch_edinet_document_bytes, DocumentNotAvailable)
 from tdnet import load_tdnet_filings_from_github, classify_title as classify_tdnet_title
 from research_links import load_links_from_github, save_link, delete_link, DOC_TYPES as RESEARCH_DOC_TYPES
 from ir_scanner import ScanResults, scan_page_for_documents, build_zip, fetch_document_bytes
@@ -5452,10 +5454,7 @@ with tab_research:
     # _shared() rather than st.session_state -- see the note on _shared().
     def _build_edinet_idx():
         try:
-            _idx = {}
-            for _r in load_edinet_filings_from_github(_ec_repo, _gh_token):
-                _idx.setdefault(_r.get("SecCode", ""), []).append(_r)
-            return _idx
+            return edinet_index_by_company(load_edinet_filings_from_github(_ec_repo, _gh_token))
         except Exception as _e:
             print(f"EDINET index load error: {_e}")
             return {}
@@ -9856,8 +9855,14 @@ with tab_research:
                     st.markdown('<div class="fc-note">Percentages need the filings themselves '
                                 '(EDINET_API_KEY).</div>', unsafe_allow_html=True)
             else:
-                st.markdown('<div class="fc-qhead">5% holders — none in the index (about two years)</div>',
-                            unsafe_allow_html=True)
+                # Rows collected before the index recorded whose shares a filing
+                # is about cannot answer this, so say from when it can.
+                _since = _shared("edinet_subjects_since", lambda: subjects_since(
+                    r for rows in _edinet_idx.values() for r in rows))
+                st.markdown('<div class="fc-qhead">5% holders — '
+                            + (f'no filing about this company since {_safe_text(_since)}' if _since else
+                               'not collected yet: run the "Backfill EDINET Filings" GitHub Action once')
+                            + '</div>', unsafe_allow_html=True)
 
             # ── The AGM vote ──────────────────────────────────────────
             _agms = sorted([e for e in _holders_for(_rcode) if e["id"].startswith("agm_")],
@@ -10329,6 +10334,7 @@ with tab_research:
                 "title":      _f.get("DocDescriptionEN") or _f.get("DocDescription") or doc_type_label(_f.get("DocTypeCode", "")),
                 "filer":      _f.get("FilerName", ""),
                 "doc_id":     _f.get("DocID", ""),
+                "holding":    holding_note(_f, _rcode),
             })
         # TDnet: the persisted ~2-year index is the primary source; merge in
         # anything from this session's live Reg Filings tab fetch that isn't
@@ -10370,6 +10376,10 @@ with tab_research:
             for _it, _en in zip(_ja_items, _tr.translate_many([_it["title"] for _it in _ja_items])):
                 if _en:
                     _it["title"] = _en
+        # After the translation, so a holder's name is not sent through it.
+        for _it in _items:
+            if _it.get("holding"):
+                _it["title"] = f'{_it["title"]} — {_it["holding"]}'
         for _li, _lk in enumerate(_links_map.get(_rcode, [])):
             _lk_title = _lk.get("title") or _lk.get("url", "")
             _lk_period = _lk.get("period_label") or ""

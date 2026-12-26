@@ -16,7 +16,8 @@ import sys
 import time
 from datetime import date, timedelta
 
-from edinet import fetch_edinet_day, prune_and_dedupe, write_filings_csv, read_filings_csv
+from edinet import (fetch_edinet_day, prune_and_dedupe, read_filings_csv, resolve_subjects,
+                    write_filings_csv)
 from translate import fill_translations
 
 DEFAULT_OUT = os.path.join("data", "edinet_filings.csv")
@@ -49,8 +50,14 @@ def main():
             day_rows = fetch_edinet_day(d, api_key)
             fetched_days += 1
             for row in day_rows:
-                if row["DocID"] not in by_doc_id:
+                old = by_doc_id.get(row["DocID"])
+                if old is None:
                     new_rows += 1
+                elif old.get("DocDescription") == row["DocDescription"]:
+                    # Keep the English already paid for: a two-year backfill
+                    # would otherwise send every description to be translated
+                    # again.
+                    row["DocDescriptionEN"] = old.get("DocDescriptionEN", "")
                 by_doc_id[row["DocID"]] = row
             print(f"  {d}: {len(day_rows)} relevant filings")
         except Exception as exc:
@@ -60,6 +67,8 @@ def main():
             time.sleep(args.sleep)
 
     merged = prune_and_dedupe(list(by_doc_id.values()))
+    about, resolved = resolve_subjects(merged)
+    print(f"5%-rule filings: {resolved} of {about} matched to the listed company they are about")
 
     # Translate rows with no English description — and rows whose "English" is
     # just the Japanese again, which the old Google-only helper stored whenever

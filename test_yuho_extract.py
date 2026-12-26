@@ -222,17 +222,17 @@ def test_yoy_series_and_build_entry():
 # ── holders_extract ──────────────────────────────────────────────────────
 
 IDX = [
-    {"SecCode": "8050", "DocTypeCode": "350", "FilerName": "株式会社三菱ＵＦＪフィナンシャル・グループ",
+    {"SecCode": "8306", "SubjectCode": "8050", "DocTypeCode": "350", "FilerName": "株式会社三菱ＵＦＪフィナンシャル・グループ",
      "DocDescription": "変更報告書（特例対象株券等）", "SubmitDateTime": "2026-10-15 09:00", "DocID": "L1"},
-    {"SecCode": "8050", "DocTypeCode": "350", "FilerName": "エフィッシモ キャピタル マネージメント ピーティーイー エルティーディー",
+    {"SecCode": "", "SubjectCode": "8050", "DocTypeCode": "350", "FilerName": "エフィッシモ キャピタル マネージメント ピーティーイー エルティーディー",
      "DocDescription": "大量保有報告書", "SubmitDateTime": "2026-09-01 15:00", "DocID": "L2"},
-    {"SecCode": "8050", "DocTypeCode": "350", "FilerName": "株式会社三菱ＵＦＪフィナンシャル・グループ",
+    {"SecCode": "8306", "SubjectCode": "8050", "DocTypeCode": "350", "FilerName": "株式会社三菱ＵＦＪフィナンシャル・グループ",
      "DocDescription": "大量保有報告書（特例対象株券等）", "SubmitDateTime": "2025-04-01 09:00", "DocID": "L0"},
     {"SecCode": "8050", "DocTypeCode": "180", "FilerName": "セイコーグループ株式会社", "DocDescription": "臨時報告書",
      "SubmitDateTime": "2026-06-30 16:51", "DocID": "X1"},
     {"SecCode": "8050", "DocTypeCode": "180", "FilerName": "セイコーグループ株式会社", "DocDescription": "臨時報告書",
      "SubmitDateTime": "2026-02-10 16:51", "DocID": "X0"},
-    {"SecCode": "7203", "DocTypeCode": "350", "FilerName": "x", "DocDescription": "大量保有報告書",
+    {"SecCode": "8050", "SubjectCode": "7203", "DocTypeCode": "350", "FilerName": "セイコーグループ株式会社", "DocDescription": "大量保有報告書",
      "SubmitDateTime": "2026-09-01", "DocID": "Z"},
 ]
 
