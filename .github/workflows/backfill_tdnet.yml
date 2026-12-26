@@ -2,7 +2,7 @@
 #
 # One-time manual trigger — walks back `days` calendar days (default ~2 years)
 # in small chunks, fetching TDnet's timely disclosures for each one, and
-# builds the initial data/tdnet_filings.csv index that the Research tab
+# builds the initial data/tdnet_filings/ index (one file per year) that the Research tab
 # reads. Run this once; daily_tdnet.yml keeps it current afterwards.
 #
 # No API key needed. ~250 chunks (3 days each) for a 2-year backfill, plus a
@@ -45,7 +45,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/tdnet_filings.csv
+          git add -A data/tdnet_filings
+          # The old single file, which the first run splits into years.
+          [ -e data/tdnet_filings.csv ] || git rm -q --cached --ignore-unmatch data/tdnet_filings.csv
           if git diff --staged --quiet; then
             echo "No new filings to commit"
           else

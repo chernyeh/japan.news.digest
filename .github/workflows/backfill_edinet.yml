@@ -1,8 +1,8 @@
 # .github/workflows/backfill_edinet.yml
 #
-# One-time manual trigger — walks back `days` calendar days (default ~2 years)
+# One-time manual trigger — walks back `days` calendar days (default 900)
 # fetching EDINET's daily filing list for each one and builds the initial
-# data/edinet_filings.csv index that the Research tab reads. Run this once
+# data/edinet_filings/ index (one file per year) that the Research tab reads. Run this once
 # after adding the EDINET_API_KEY secret; daily_edinet.yml keeps it current
 # afterwards.
 #
@@ -15,9 +15,9 @@ on:
   workflow_dispatch:
     inputs:
       days:
-        description: 'How many days back to fetch (default ~2 years)'
+        description: 'How many days back to fetch (900 reaches July 2024, the start of the index)'
         required: false
-        default: '730'
+        default: '900'
 
 jobs:
   backfill-edinet:
@@ -46,7 +46,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/edinet_filings.csv
+          git add -A data/edinet_filings
+          # The old single file, which the first run splits into years.
+          [ -e data/edinet_filings.csv ] || git rm -q --cached --ignore-unmatch data/edinet_filings.csv
           if git diff --staged --quiet; then
             echo "No changes"
           else

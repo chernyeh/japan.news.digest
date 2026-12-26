@@ -36,6 +36,8 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 
+import filing_store
+
 SCHEMA_VERSION = 1
 FILING_DAYS = 30          # filings older than this are left out
 MAX_FILINGS = 8           # per company, newest first
@@ -150,7 +152,7 @@ def load_estimates(data_dir):
 def load_filings(data_dir, today):
     cutoff = (today - timedelta(days=FILING_DAYS)).strftime("%Y-%m-%d")
     out = {}
-    for r in _read_csv(os.path.join(data_dir, "tdnet_filings.csv")):
+    for r in filing_store.read_local(os.path.join(data_dir, "tdnet_filings.csv")):
         c, when = _code(r.get("Code")), (r.get("PubDateTime") or "").strip()
         if not c or when[:10] < cutoff:
             continue

@@ -1,10 +1,10 @@
 """
-collect_edinet.py — builds/updates the rolling EDINET filing index
-(data/edinet_filings.csv) used by the Research tab.
+collect_edinet.py — builds/updates the EDINET filing index (one file per year
+in data/edinet_filings/, see filing_store.py) used by the Research tab.
 
 Run modes (both used by .github/workflows/*_edinet.yml):
   python collect_edinet.py --days 3     # daily incremental (trailing window, self-healing)
-  python collect_edinet.py --days 730   # one-time ~2-year backfill
+  python collect_edinet.py --days 900   # one-time backfill; nothing collected is dropped later
 
 Requires EDINET_API_KEY in the environment (free registration at
 https://disclosure2.edinet-fsa.go.jp/ — see edinet.py's module docstring).
@@ -16,7 +16,7 @@ import sys
 import time
 from datetime import date, timedelta
 
-from edinet import (fetch_edinet_day, prune_and_dedupe, read_filings_csv, resolve_subjects,
+from edinet import (fetch_edinet_day, dedupe, read_filings_csv, resolve_subjects,
                     write_filings_csv)
 from translate import fill_translations
 
@@ -66,7 +66,7 @@ def main():
         if i < len(dates) - 1:
             time.sleep(args.sleep)
 
-    merged = prune_and_dedupe(list(by_doc_id.values()))
+    merged = dedupe(list(by_doc_id.values()))
     about, resolved = resolve_subjects(merged)
     print(f"5%-rule filings: {resolved} of {about} matched to the listed company they are about")
 

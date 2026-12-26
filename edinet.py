@@ -15,16 +15,15 @@ workflows that build the rolling filing index).
 Key API limitation this module works around: EDINET only supports listing
 "what was filed on date D" — there is no "list filings for company X" endpoint.
 Two years of per-company history is therefore built by a scheduled job that
-walks each date and appends matches to data/edinet_filings.csv (see
+walks each date and adds matches to data/edinet_filings/<year>.csv (see
 collect_edinet.py), which the Research tab reads via load_edinet_filings_from_github().
 """
 
-import csv
-import io
-import os
 import re
 import time
-from datetime import datetime, date, timedelta
+from datetime import datetime, date
+
+import filing_store
 
 EDINET_API_BASE = "https://api.edinet-fsa.go.jp/api/v2"
 USER_AGENT = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -94,7 +93,7 @@ CSV_FIELDS = [
 LARGE_HOLDING_TYPES = ("350", "360")
 
 # Kept to ~2 years + a small buffer so the index doesn't grow unbounded.
-RETENTION_DAYS = 760
+INDEX_PATH = "data/edinet_filings.csv"      # one file per year: filing_store.py
 
 
 def _normalize_sec_code(raw: str) -> str:
@@ -250,58 +249,43 @@ def fetch_edinet_document_bytes(doc_id: str, doc_type: int, api_key: str, timeou
     return r.content
 
 
-def load_edinet_filings_from_github(repo: str, token: str = None) -> list:
-    """Load the pre-built rolling filing index from data/edinet_filings.csv
-    (maintained by daily_edinet.yml / backfill_edinet.yml). Mirrors the
-    raw.githubusercontent loader pattern used by jquants.py."""
-    import gh_read
-
+def _clean(rows: list) -> list:
+    """Rows with their codes normalised, less any that name no listed company."""
     out = []
-    for row in gh_read.raw_csv(repo, "data/edinet_filings.csv", token):
+    for row in rows:
         row["SecCode"] = _normalize_sec_code(row.get("SecCode", ""))
-        if not row["SecCode"] and not row.get("SubjectCode"):
-            continue
-        out.append(row)
+        if row["SecCode"] or row.get("SubjectCode"):
+            out.append(row)
+    return out
+
+
+def load_edinet_filings_from_github(repo: str, token: str = None) -> list:
+    """The last two years or so of the filing index (filing_store.py),
+    maintained by daily_edinet.yml / backfill_edinet.yml."""
+    out = _clean(filing_store.load_recent(repo, INDEX_PATH, "SubmitDateTime", token))
     print(f"EDINET filings loaded: {len(out)} rows")
     return out
+
+
+def load_older_edinet_filings(repo: str, code: str, token: str = None) -> list:
+    """One company's filings from before that."""
+    return _clean(filing_store.load_older(
+        repo, INDEX_PATH, "SubmitDateTime",
+        lambda r: code in (_normalize_sec_code(r.get("SecCode", "")), r.get("SubjectCode")), token))
 
 
 def doc_type_label(doc_type_code: str) -> str:
     return EDINET_DOC_TYPES.get(str(doc_type_code or ""), f"Filing ({doc_type_code})")
 
 
-def prune_and_dedupe(rows: list, retention_days: int = RETENTION_DAYS) -> list:
-    """Dedupe by DocID (keeping the row seen) and drop anything older than
-    retention_days based on SubmitDateTime."""
-    cutoff = datetime.now() - timedelta(days=retention_days)
-    seen = {}
-    for row in rows:
-        doc_id = row.get("DocID")
-        if not doc_id:
-            continue
-        submit = row.get("SubmitDateTime", "")
-        try:
-            submit_dt = datetime.strptime(submit[:16], "%Y-%m-%d %H:%M")
-        except Exception:
-            submit_dt = None
-        if submit_dt and submit_dt < cutoff:
-            continue
-        seen[doc_id] = row  # last write wins; harmless since content is stable per docID
-    return list(seen.values())
+def dedupe(rows: list) -> list:
+    """One row per DocID, the last one seen."""
+    return list({r["DocID"]: r for r in rows if r.get("DocID")}.values())
 
 
 def write_filings_csv(path: str, rows: list):
-    rows = sorted(rows, key=lambda r: r.get("SubmitDateTime", ""), reverse=True)
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS)
-        w.writeheader()
-        for row in rows:
-            w.writerow({k: row.get(k, "") for k in CSV_FIELDS})
+    filing_store.write_local(path, rows, CSV_FIELDS, "SubmitDateTime")
 
 
 def read_filings_csv(path: str) -> list:
-    if not os.path.exists(path):
-        return []
-    with open(path, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+    return filing_store.read_local(path)

@@ -16,18 +16,17 @@ proven to work for the live Reg Filings tab, repeated across history, rather
 than requesting one huge range that might silently truncate.
 """
 
-import csv
-import io
-import os
 import re
 import time
-from datetime import datetime, date, timedelta
+from datetime import datetime
+
+import filing_store
 
 USER_AGENT = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
               "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
 
 CSV_FIELDS = ["Code", "Name", "NameEN", "Title", "TitleEN", "PubDateTime", "DocUrl", "EngUrl"]
-RETENTION_DAYS = 760
+INDEX_PATH = "data/tdnet_filings.csv"       # one file per year: filing_store.py
 
 _TYPE_RULES = [
     (["決算短信"], "Tanshin"),
@@ -429,55 +428,47 @@ def fetch_tdnet_range(d_from: str, d_to: str, en_lookup: dict = None, session=No
     return out
 
 
-def load_tdnet_filings_from_github(repo: str, token: str = None) -> list:
-    """Load the pre-built rolling TDnet index from data/tdnet_filings.csv
-    (maintained by daily_tdnet.yml / backfill_tdnet.yml)."""
-    import gh_read
-
+def _clean(rows: list) -> list:
     out = []
-    for row in gh_read.raw_csv(repo, "data/tdnet_filings.csv", token):
-        code = _normalize_code(row.get("Code", ""))
-        if not code:
-            continue
-        row["Code"] = code
-        out.append(row)
+    for row in rows:
+        row["Code"] = _normalize_code(row.get("Code", ""))
+        if row["Code"]:
+            out.append(row)
+    return out
+
+
+def load_tdnet_filings_from_github(repo: str, token: str = None) -> list:
+    """The last two years or so of the TDnet index (filing_store.py),
+    maintained by daily_tdnet.yml / backfill_tdnet.yml."""
+    out = _clean(filing_store.load_recent(repo, INDEX_PATH, "PubDateTime", token))
     print(f"TDnet filings loaded: {len(out)} rows")
     return out
+
+
+def load_older_tdnet_filings(repo: str, code: str, token: str = None) -> list:
+    """One company's disclosures from before that."""
+    return _clean(filing_store.load_older(
+        repo, INDEX_PATH, "PubDateTime",
+        lambda r: _normalize_code(r.get("Code", "")) == code, token))
 
 
 def row_key(row: dict):
     return (row.get("Code", ""), row.get("DocUrl") or row.get("Title", ""), row.get("PubDateTime", ""))
 
 
-def prune_and_dedupe(rows: list, retention_days: int = RETENTION_DAYS) -> list:
-    cutoff = datetime.now() - timedelta(days=retention_days)
-    seen = {}
+def dedupe(rows: list) -> list:
+    """One row per row_key(), the last one seen."""
+    out = {}
     for row in rows:
         key = row_key(row)
-        if not key[0] or not key[1]:
-            continue
-        try:
-            pub_dt = datetime.strptime(row.get("PubDateTime", "")[:16], "%Y-%m-%d %H:%M")
-        except Exception:
-            pub_dt = None
-        if pub_dt and pub_dt < cutoff:
-            continue
-        seen[key] = row
-    return list(seen.values())
+        if key[0] and key[1]:
+            out[key] = row
+    return list(out.values())
 
 
 def write_filings_csv(path: str, rows: list):
-    rows = sorted(rows, key=lambda r: r.get("PubDateTime", ""), reverse=True)
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS)
-        w.writeheader()
-        for row in rows:
-            w.writerow({k: row.get(k, "") for k in CSV_FIELDS})
+    filing_store.write_local(path, rows, CSV_FIELDS, "PubDateTime")
 
 
 def read_filings_csv(path: str) -> list:
-    if not os.path.exists(path):
-        return []
-    with open(path, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+    return filing_store.read_local(path)

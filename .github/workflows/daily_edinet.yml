@@ -1,7 +1,7 @@
 # .github/workflows/daily_edinet.yml
 # Fetches EDINET's statutory filing list for the last 3 days (trailing window,
 # so a transient failure self-heals on the next run) and merges it into the
-# rolling data/edinet_filings.csv index that the Research tab reads.
+# data/edinet_filings/ index (one file per year) that the Research tab reads.
 #
 # Requires an EDINET_API_KEY repo secret (free registration at
 # https://disclosure2.edinet-fsa.go.jp/ — see edinet.py's module docstring).
@@ -42,7 +42,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/edinet_filings.csv
+          git add -A data/edinet_filings
+          # The old single file, which the first run splits into years.
+          [ -e data/edinet_filings.csv ] || git rm -q --cached --ignore-unmatch data/edinet_filings.csv
           if git diff --staged --quiet; then
             echo "No changes"
           else

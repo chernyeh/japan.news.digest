@@ -1,6 +1,6 @@
 """
-collect_tdnet.py — builds/updates the rolling TDnet filing index
-(data/tdnet_filings.csv) used by the Research tab.
+collect_tdnet.py — builds/updates the TDnet filing index (one file per year in
+data/tdnet_filings/, see filing_store.py) used by the Research tab.
 
 Run modes (both used by .github/workflows/*_tdnet.yml):
   python collect_tdnet.py --days 3     # daily incremental (trailing window, self-healing)
@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 import requests
 
-from tdnet import (fetch_tdnet_range, fetch_english_lookup, prune_and_dedupe,
+from tdnet import (fetch_tdnet_range, fetch_english_lookup, dedupe,
                     fetch_tdnet_official_day, _normalize_code, _title_key,
                     attach_english, CSV_EN_FIELDS,
                     write_filings_csv, read_filings_csv, row_key)
@@ -110,7 +110,7 @@ def main():
     print(f"English versions: {sum(len(v) for v in en_lookup.values()) - len(left)} paired, "
           f"{len(left)} left unpaired")
 
-    merged = prune_and_dedupe(list(by_key.values()))
+    merged = dedupe(list(by_key.values()))
 
     # Translate rows with no English title — and rows whose "English" is just
     # the Japanese again, which is what the old Google-only helper stored

@@ -22,9 +22,9 @@ flags on the Watchlist tab need a reading every day. A watchlist is a few
 dozen names at most, so this costs a minute.
 """
 import argparse
-import csv
 import sys
 
+import filing_store
 import watchlist
 
 # Matches the full-year tanshin (2026年3月期 決算短信) and every quarterly one
@@ -37,11 +37,7 @@ TDNET_PATH = "data/tdnet_filings.csv"
 
 
 def read_filings(path: str = TDNET_PATH) -> list:
-    try:
-        with open(path, newline="", encoding="utf-8") as fh:
-            return list(csv.DictReader(fh))
-    except FileNotFoundError:
-        return []
+    return filing_store.read_local(path)
 
 
 def newest_date(rows: list) -> str:

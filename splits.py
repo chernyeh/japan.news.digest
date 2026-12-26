@@ -58,6 +58,8 @@ import math
 import os
 from datetime import date, timedelta
 
+import filing_store
+
 EVENTS_PATH = "data/split_events.csv"
 EVENT_COLUMNS = ["Code", "ExDate", "Factor", "Status", "PrevDate", "PrevClose",
                  "Close", "Snapped", "TdnetNotice"]
@@ -234,18 +236,15 @@ def adjust_closes(closes: dict, events: list) -> dict:
 def tdnet_split_notices(path: str = "data/tdnet_filings.csv") -> dict:
     """{code: [date, ...]} of 株式分割 / 株式併合 notices in the TDnet index."""
     out = {}
-    if not os.path.exists(path):
-        return out
-    with open(path, newline="", encoding="utf-8") as fh:
-        for row in csv.DictReader(fh):
-            title = row.get("Title") or ""
-            if "株式分割" not in title and "株式併合" not in title:
-                continue
-            try:
-                d = date.fromisoformat((row.get("PubDateTime") or "")[:10])
-            except ValueError:
-                continue
-            out.setdefault((row.get("Code") or "").strip(), []).append(d)
+    for row in filing_store.read_local(path):
+        title = row.get("Title") or ""
+        if "株式分割" not in title and "株式併合" not in title:
+            continue
+        try:
+            d = date.fromisoformat((row.get("PubDateTime") or "")[:10])
+        except ValueError:
+            continue
+        out.setdefault((row.get("Code") or "").strip(), []).append(d)
     return out
 
 
