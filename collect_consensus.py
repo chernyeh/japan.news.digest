@@ -32,7 +32,9 @@ import sys
 import time
 from datetime import date, datetime, timezone
 
+import analyst_coverage as AC
 import estimates_log as EL
+import filing_fields as FF
 import financials as FIN
 import fundamentals as F
 
@@ -667,12 +669,16 @@ def fetch_yahoo(code: str, fy1: str, fy2: str) -> tuple:
             for period, label in slot.items():
                 if not label or period not in frame.index:
                     continue
-                val = F.to_num(frame.loc[period].get("avg"))
+                est = frame.loc[period]
+                val = F.to_num(est.get("avg"))
                 if val is not None:
                     cons[(metric, label, "consensus")] = val * scale
-                n = F.to_num(frame.loc[period].get("numberOfAnalysts"))
-                if n is not None:
-                    fund.setdefault("_analysts", {})[label] = int(n)
+                    n = F.to_num(est.get("numberOfAnalysts"))
+                    fund.setdefault("_coverage", []).append({
+                        "code": code, "metric": metric, "fy": label,
+                        "analysts": None if n is None else int(n),
+                        "low": F.to_num(est.get("low")), "high": F.to_num(est.get("high")),
+                        "as_of": as_of})
 
     for concept, keys in (("bps", ("bookValue",)),
                           ("debt", ("totalDebt",)),
@@ -885,6 +891,8 @@ def main() -> int:
     ap.add_argument("--out-consensus", default=F.CONSENSUS_PATH)
     ap.add_argument("--out-fundamentals", default=F.FUNDAMENTALS_PATH)
     ap.add_argument("--out-financials", default=FIN.FIN_HISTORY_PATH)
+    ap.add_argument("--out-filing-fields", default=FF.PATH)
+    ap.add_argument("--out-coverage", default=AC.PATH)
     ap.add_argument("--log-dir", default=EL.LOG_DIR,
                     help="Where the per-company estimates log lives.")
     ap.add_argument("--out-manifest", default=F.RUN_MANIFEST_PATH,
@@ -999,6 +1007,7 @@ def main() -> int:
 
     cons_rows, fund_rows, hist_all, failures = [], [], [], []
     fin_rows = []
+    filing_rows, coverage_rows, unknown = [], [], set()
     # Estimates-log rows per company, written after the CSVs below.
     log_rows = {}
     today = date.today().isoformat()
@@ -1017,6 +1026,8 @@ def main() -> int:
                 ytd, _nc_y = company_ytd(_records)
                 hist_rows = guidance_history(_records, code, name)
                 jq_fin = FIN.jq_rows(_records)
+                filing_rows.extend(FF.rows_from_records(code, _records))
+                unknown |= FF.unknown_fields(_records)
                 log_rows.setdefault(code, []).extend(filing_log_rows(_records, today))
                 nonconsolidated = _nc_g | _nc_a | _nc_y
             except JQuantsAuthError as exc:
@@ -1044,6 +1055,7 @@ def main() -> int:
         fund_rows.append(merge_fundamentals(code, name, jq_fund, y_fund,
                                             jq_as_of or y_as_of))
         hist_all.extend(hist_rows)
+        coverage_rows.extend(y_fund.get("_coverage") or [])
         fin_rows.extend(FIN.merge(code, jq_fin, y_fund.get("_fin") or [],
                                   jq_as_of or y_as_of))
         print(f"  [{i}/{len(universe)}] {code} {name[:36]:36} "
@@ -1053,6 +1065,9 @@ def main() -> int:
             time.sleep(args.sleep)
 
     print(coverage_report(cons_rows, fund_rows, len(universe)))
+    if unknown:
+        print(f"::warning title=J-Quants fields not kept::{', '.join(sorted(unknown))} — "
+              f"add them to filing_fields.FIELDS")
 
     # A manifest of what this run could and could not reach. Without it the
     # committed CSVs cannot distinguish "the key was missing" from "J-Quants
@@ -1117,6 +1132,8 @@ def main() -> int:
                         key=lambda r: (r["code"], r["fy"], r["metric"])))
 
     FIN.write_local(fin_rows, args.out_financials)
+    n_filings = FF.write_local(filing_rows, args.out_filing_fields)
+    n_coverage = AC.write_local(coverage_rows, args.out_coverage)
 
     import json
     os.makedirs(os.path.dirname(args.out_manifest) or ".", exist_ok=True)
@@ -1127,6 +1144,8 @@ def main() -> int:
     print(f"Wrote {len(by_code)} fundamentals rows -> {args.out_fundamentals}")
     print(f"Wrote {len(_hist)} guidance-history rows -> {F.GUIDANCE_HISTORY_PATH}")
     print(f"Wrote {len(fin_rows)} balance-sheet / cash-flow rows -> {args.out_financials}")
+    print(f"Filing fields: {n_filings} filings -> {args.out_filing_fields}")
+    print(f"Analyst coverage: {n_coverage} rows -> {args.out_coverage}")
     print(f"Wrote run manifest -> {args.out_manifest}")
     print(f"Estimates log: {_grew} new row(s) across {len(log_rows)} companies -> {args.log_dir}")
     return 0

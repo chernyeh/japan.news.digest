@@ -120,7 +120,8 @@ jobs:
           for f in data/consensus.csv data/fundamentals.csv \
                    data/consensus_run.json data/universe.csv \
                    data/guidance_history.csv data/financials_history.csv \
-                   data/estimates_log; do
+                   data/estimates_log data/filing_fields.csv \
+                   data/analyst_coverage.csv; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           if git diff --staged --quiet; then
