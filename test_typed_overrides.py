@@ -9,6 +9,7 @@ value-less key behind — so they are checked here rather than by clicking.
 """
 
 import base64
+import functools
 import json
 import os
 import sys
@@ -465,8 +466,24 @@ _NAMES = {"7203": "TOYOTA MOTOR CORPORATION", "8766": "Tokio Marine Holdings, In
           "6758": "SONY GROUP CORPORATION"}
 
 
+def _restores_watchlist_file(fn):
+    """Put W.WATCHLIST_FILE back after a test that calls _fresh_watchlist().
+    Left pointing at that test's scratch file, it sent every later test in the
+    process there too, including test_watchlist.py's. A decorator rather than
+    monkeypatch, so the __main__ runner below can still call the test."""
+    @functools.wraps(fn)
+    def wrapped():
+        old = W.WATCHLIST_FILE
+        try:
+            fn()
+        finally:
+            W.WATCHLIST_FILE = old
+    return wrapped
+
+
 def _fresh_watchlist(tmp_state=None):
-    """Point the module at a scratch cache file and seed it."""
+    """Point the module at a scratch cache file and seed it. Callers carry
+    @_restores_watchlist_file."""
     import tempfile
     W.WATCHLIST_FILE = os.path.join(tempfile.mkdtemp(), "watchlist.json")
     if tmp_state is not None:
@@ -490,6 +507,7 @@ def test_an_ambiguous_name_resolves_to_nothing_rather_than_a_coin_flip():
     assert W.resolve_code("tokio marine", _NAMES) == "8766"
 
 
+@_restores_watchlist_file
 def test_a_legacy_list_of_names_is_migrated_not_lost():
     _fresh_watchlist(["Toyota", "Sony", "My Unlisted Co"])
     entries = W.load_watchlist_entries()
@@ -502,6 +520,7 @@ def test_a_legacy_list_of_names_is_migrated_not_lost():
     assert sorted(W.load_watchlist_codes()) == ["6758", "7203"]
 
 
+@_restores_watchlist_file
 def test_add_and_remove_work_by_either_name_or_code():
     _fresh_watchlist({})
     W.add_to_watchlist("Toyota", "", "", _NAMES)
@@ -515,6 +534,7 @@ def test_add_and_remove_work_by_either_name_or_code():
     assert W.load_watchlist_codes() == []
 
 
+@_restores_watchlist_file
 def test_without_a_token_the_entry_still_works_but_says_it_is_not_durable():
     _fresh_watchlist({})
     ok, msg = W.add_to_watchlist("Toyota", "", "", _NAMES)
@@ -522,6 +542,7 @@ def test_without_a_token_the_entry_still_works_but_says_it_is_not_durable():
     assert W.load_watchlist_codes() == ["7203"], "the cache must still be usable"
 
 
+@_restores_watchlist_file
 def test_a_durable_write_commits_the_whole_store():
     _fresh_watchlist({})
     puts = _stub_github({})
@@ -531,6 +552,7 @@ def test_a_durable_write_commits_the_whole_store():
     assert puts[-1]["branch"] == "main" and "[skip ci]" in puts[-1]["message"]
 
 
+@_restores_watchlist_file
 def test_a_token_with_no_write_access_says_so_in_plain_english():
     # GitHub answers this exact 403 when a token authenticates fine but was
     # never granted write access to the repo -- the common case, and the one
@@ -555,6 +577,7 @@ def test_a_token_with_no_write_access_says_so_in_plain_english():
     assert W.load_watchlist_codes() == ["7203"]
 
 
+@_restores_watchlist_file
 def test_sync_unions_rather_than_overwriting_the_cache():
     # A company added while the token was missing exists only locally. A blind
     # overwrite from GitHub would throw it away.
@@ -569,6 +592,7 @@ def test_sync_unions_rather_than_overwriting_the_cache():
     assert sorted(W.load_watchlist_codes()) == ["7203", "8766"]
 
 
+@_restores_watchlist_file
 def test_sync_survives_a_repo_with_no_watchlist_yet():
     _fresh_watchlist({})
     module = types.ModuleType("requests")
@@ -1381,6 +1405,7 @@ def test_a_rate_limited_write_is_not_blamed_on_permissions():
     assert "Read and write" not in msg
 
 
+@_restores_watchlist_file
 def test_the_watchlist_passes_the_token_through_to_the_explanation():
     """End to end through add_to_watchlist: a fine-grained token refused on
     the PUT gets the fine-grained explanation, not the generic one."""
