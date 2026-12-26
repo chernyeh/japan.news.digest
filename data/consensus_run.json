@@ -1,14 +1,18 @@
 {
   "attempted": 976,
-  "companies_with_consensus": 974,
-  "companies_with_guidance": 923,
-  "consensus_rows": 3675,
-  "guidance_rows": 5034,
-  "jquants_failures": 0,
+  "companies_with_consensus": 975,
+  "companies_with_guidance": 914,
+  "consensus_rows": 3679,
+  "guidance_rows": 4982,
+  "jquants_failures": 3,
   "jquants_key_present": true,
   "jquants_key_rejected": false,
-  "ran_at": "2026-12-19",
-  "sample_errors": [],
+  "ran_at": "2026-12-26",
+  "sample_errors": [
+    "641A: jquants: not enough values to unpack (expected 5, got 4)",
+    "642A: jquants: not enough values to unpack (expected 5, got 4)",
+    "646A: jquants: not enough values to unpack (expected 5, got 4)"
+  ],
   "universe": 976,
   "yahoo_failures": 0
 }

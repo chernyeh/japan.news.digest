@@ -1,0 +1,5 @@
+date,metric,fy,basis,value,source,origin,logged_at
+2026-12-26,eps,FY2027,consensus,327.18427,yfinance,collect,2026-12-26
+2026-12-26,eps,FY2028,consensus,366.06284,yfinance,collect,2026-12-26
+2026-12-26,net_sales,FY2027,consensus,2564183333330.0,yfinance,collect,2026-12-26
+2026-12-26,net_sales,FY2028,consensus,2574028571430.0,yfinance,collect,2026-12-26

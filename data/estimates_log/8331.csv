@@ -45,6 +45,7 @@ date,metric,fy,basis,value,source,origin,logged_at
 2026-12-06,eps,FY2028,consensus,218.32545,yfinance,collect,2026-12-06
 2026-12-13,eps,FY2028,consensus,223.18907,yfinance,collect,2026-12-13
 2026-12-19,eps,FY2028,consensus,225.10577,yfinance,collect,2026-12-19
+2026-12-26,eps,FY2028,consensus,226.7772,yfinance,collect,2026-12-26
 2025-05-08,net_profit,FY2025,actual,74259000000.0,jquants,filing,2026-11-01
 2024-11-11,net_profit,FY2025,company,70000000000.0,jquants,backfill,2024-11-11
 2024-11-11,net_profit,FY2025,ytd_2q,37772000000.0,jquants,filing,2026-11-01
