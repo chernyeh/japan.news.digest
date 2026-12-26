@@ -1,7 +1,6 @@
 date,metric,fy,basis,value,source,origin,logged_at
 2025-05-15,dps,FY2025,actual,100.0,jquants,filing,2026-11-01
 2024-08-09,dps,FY2025,company,100.0,jquants,backfill,2024-08-09
-2026-05-15,dps,FY2026,actual,3658000000.0,jquants,filing,2026-11-01
 2025-05-15,dps,FY2026,company,100.0,jquants,backfill,2025-05-15
 2025-08-08,dps,FY2026,company,75.0,jquants,filing,2026-11-01
 2025-11-13,dps,FY2026,company,25.0,jquants,filing,2026-11-01

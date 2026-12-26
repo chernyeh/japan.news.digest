@@ -1429,6 +1429,27 @@ def test_a_company_paying_nothing_at_the_year_end_is_not_suppressed():
     assert F.dps_annual(_pick({"nx_div_q2": 107.0, "nx_div_fy": 0.0}), "nx_") == 107.0
 
 
+def test_total_yen_paid_is_never_a_per_share_dividend():
+    """A company that splits its shares inside the year files no annual
+    per-share total, only the yen paid out. That total was the fallback, and
+    put Sony's FY3/25 dividend at JPY 120 billion a share; nor can the
+    instalments be added, one being per old share and one per new."""
+    import collect_consensus as CC
+    rec = {"DiscDate": "2025-05-14", "CurPerType": "FY", "CurFYEn": "2025-03-31",
+           "NxtFYEn": "2026-03-31", "Sales": "1", "DivAnn": "", "DivTotalAnn": "120597000000",
+           "Div2Q": "50", "DivFY": "10"}
+    actual = CC.company_actuals([rec])[0]
+    assert ("net_sales", "FY2025", "actual") in actual
+    assert ("dps", "FY2025", "actual") not in actual
+    assert not [r for r in CC.filing_log_rows([rec], "2026-12-26")
+                if r["metric"] == "dps" and r["basis"] == "actual"]
+    # The normal case: both are filed, and the per-share one is used.
+    assert CC.company_actuals([{**rec, "DivAnn": "60"}])[0][("dps", "FY2025", "actual")] == 60.0
+    # And the current-year forecast, which preferred the total outright.
+    q = {"FDivAnn": "70", "FDivTotalAnn": "130000000000"}
+    assert F.dps_annual(lambda c: F.jq_pick(q, c), "f_") == 70.0
+
+
 def test_no_dividend_data_at_all_is_none_not_zero():
     assert F.dps_annual(_pick({}), "nx_") is None
 

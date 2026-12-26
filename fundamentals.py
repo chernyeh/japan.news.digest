@@ -95,10 +95,9 @@ METRICS = ("net_sales", "operating_profit", "ordinary_profit", "net_profit", "ep
 INTERIM_METRICS = ("net_sales", "operating_profit", "ordinary_profit",
                    "net_profit", "eps")
 
-# The four instalments an annual dividend forecast is filed as. There is a
-# FDivTotalAnn for the current year but *no* NxFDivTotalAnn, so a next-year
-# annual dividend only exists as the sum of these — which is why the DPS row
-# was empty for the companies that file no current-year total either.
+# The four instalments an annual dividend forecast is filed as. A next-year
+# annual dividend usually only exists as the sum of these — which is why the
+# DPS row was empty for the companies that file no current-year total either.
 DIV_QUARTERS = ("div_q1", "div_q2", "div_q3", "div_fy")
 # The last instalment to be declared, and so the one that says whether a
 # dividend schedule is complete. In the tanshin table these four are the
@@ -119,9 +118,15 @@ def dps_annual(pick, prefix: str = "f_"):
     filed after the results is still picked up.
 
     The filed annual total is used where there is one. Where there is not, the
-    four instalments are summed: /fins/summary has no next-year annual total at
-    all, only NxFDiv1Q…NxFDivFY, so a company's next-year dividend forecast is
-    invisible unless it is added up.
+    four instalments are summed: a next-year forecast is normally filed only as
+    NxFDiv1Q…NxFDivFY, so it is invisible unless it is added up.
+
+    **Not when the company filed the yen it paid out but no per-share total.**
+    That is what a share split inside the year looks like: the interim is per
+    old share and the year-end per new share, so the company prints "－" for the
+    year. Adding them up would mix the two, and the total paid out is not a
+    per-share figure at all (Sony's FY3/25 once read as ¥120 billion a share).
+    The honest answer is None.
 
     **The year-end instalment must be present for the sum to be an annual
     figure.** A Japanese issuer routinely declares the interim and leaves the
@@ -139,6 +144,8 @@ def dps_annual(pick, prefix: str = "f_"):
     total, _ = pick(f"{prefix}dps")
     if total is not None:
         return total
+    if pick(f"{prefix}div_total_paid")[0]:
+        return None
     parts = {q: pick(f"{prefix}{q}")[0] for q in DIV_QUARTERS}
     if parts.get(DIV_YEAR_END) is None:
         return None
@@ -488,7 +495,11 @@ _JQ_ALIASES = {
     "operating_profit": ("OP", "OperatingProfit"),
     "net_profit":       ("NP", "Profit", "NetProfit"),
     "eps":              ("EPS", "EarningsPerShare"),
-    "dps":              ("DivAnn", "DivTotalAnn", "ResultDividendPerShareAnnual"),
+    # DivTotalAnn is NOT here: despite the name it is the total paid out in yen
+    # (配当金総額), not an annual per-share figure. It used to be the fallback for
+    # a blank DivAnn and put ¥123,456m into a per-share column — see dps_annual.
+    "dps":              ("DivAnn", "ResultDividendPerShareAnnual"),
+    "div_total_paid":   ("DivTotalAnn", "ResultTotalDividendPaidAnnual"),
     # NCOdP — the *non-consolidated* (parent-only) figure — is the last resort
     # and is flagged where it is used, never substituted silently. For a
     # holding company the parent's ordinary profit is largely dividends
@@ -510,8 +521,8 @@ _JQ_ALIASES = {
     # treating it as the annual figure silently under-reports a company that
     # pays an interim dividend. Where no total is filed the instalments are
     # summed instead (see dps_annual).
-    "f_dps":              ("FDivTotalAnn", "FDivAnn",
-                           "ForecastDividendPerShareAnnual"),
+    "f_dps":              ("FDivAnn", "ForecastDividendPerShareAnnual"),
+    "f_div_total_paid":   ("FDivTotalAnn", "ForecastTotalDividendPaidAnnual"),
     "f_div_q1":           ("FDiv1Q",),
     "f_div_q2":           ("FDiv2Q",),
     "f_div_q3":           ("FDiv3Q",),
@@ -529,10 +540,9 @@ _JQ_ALIASES = {
     "nx_net_profit":       ("NxFNP", "NxFNp", "NextYearForecastProfit", "NxFNCNP"),
     "nx_eps":              ("NxFEPS", "NextYearForecastEarningsPerShare", "NxFNCEPS"),
     "nx_ordinary_profit":  ("NxFOdP", "NextYearForecastOrdinaryProfit", "NxFNCOdP"),
-    # No NxFDivTotalAnn exists in the response; the annual figure is only ever
-    # the sum of the four instalments below.
-    "nx_dps":              ("NxFDivAnn", "NxFDivTotalAnn",
-                           "NextYearForecastDividendPerShareAnnual"),
+    # Usually blank, in which case the annual figure is the sum of the four
+    # instalments below.
+    "nx_dps":              ("NxFDivAnn", "NextYearForecastDividendPerShareAnnual"),
     "nx_div_q1":           ("NxFDiv1Q",),
     "nx_div_q2":           ("NxFDiv2Q",),
     "nx_div_q3":           ("NxFDiv3Q",),

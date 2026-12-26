@@ -128,7 +128,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1333,Umios Corporation,ordinary_profit,FY2025,ytd_3q,31024000000.0,jpy_abs,jquants,2026-08-04
 1333,Umios Corporation,shares,FY2025,actual,50578837.0,count,jquants,2026-08-04
 1333,Umios Corporation,treasury,FY2025,actual,209805.0,count,jquants,2026-08-04
-1333,Umios Corporation,dps,FY2026,actual,6771000000.0,jpy,jquants,2026-08-04
 1333,Umios Corporation,eps,FY2026,actual,146.75,jpy,jquants,2026-08-04
 1333,Umios Corporation,eps,FY2026,ytd_1q,129.02,jpy,jquants,2026-08-04
 1333,Umios Corporation,eps,FY2026,ytd_2q,247.23,jpy,jquants,2026-08-04
@@ -250,7 +249,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1414,"SHO-BOND Holdings Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,16506000000.0,jpy_abs,jquants,2026-08-10
 1414,"SHO-BOND Holdings Co.,Ltd.",shares,FY2025,actual,54745180.0,count,jquants,2026-08-10
 1414,"SHO-BOND Holdings Co.,Ltd.",treasury,FY2025,actual,3676482.0,count,jquants,2026-08-10
-1414,"SHO-BOND Holdings Co.,Ltd.",dps,FY2026,actual,9226000000.0,jpy,jquants,2026-08-10
 1414,"SHO-BOND Holdings Co.,Ltd.",eps,FY2026,actual,76.08,jpy,jquants,2026-08-10
 1414,"SHO-BOND Holdings Co.,Ltd.",eps,FY2026,ytd_1q,66.26,jpy,jquants,2026-08-10
 1414,"SHO-BOND Holdings Co.,Ltd.",eps,FY2026,ytd_2q,35.71,jpy,jquants,2026-08-10
@@ -416,7 +414,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1515,"Nittetsu Mining Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,10363000000.0,jpy_abs,jquants,2026-08-06
 1515,"Nittetsu Mining Co.,Ltd.",shares,FY2025,actual,16704638.0,count,jquants,2026-08-06
 1515,"Nittetsu Mining Co.,Ltd.",treasury,FY2025,actual,969307.0,count,jquants,2026-08-06
-1515,"Nittetsu Mining Co.,Ltd.",dps,FY2026,actual,5623000000.0,jpy,jquants,2026-08-06
 1515,"Nittetsu Mining Co.,Ltd.",eps,FY2026,actual,178.37,jpy,jquants,2026-08-06
 1515,"Nittetsu Mining Co.,Ltd.",eps,FY2026,ytd_1q,209.57,jpy,jquants,2026-08-06
 1515,"Nittetsu Mining Co.,Ltd.",eps,FY2026,ytd_2q,84.19,jpy,jquants,2026-08-06
@@ -558,7 +555,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1605,INPEX CORPORATION,operating_profit,FY2026,ytd_2q,618713000000.0,jpy_abs,jquants,2026-08-07
 1605,INPEX CORPORATION,eps,FY2027,consensus,438.2561,jpy,yfinance,2026-12-19
 1605,INPEX CORPORATION,net_sales,FY2027,consensus,2190900700000.0,jpy_abs,yfinance,2026-12-19
-1662,"Japan Petroleum Exploration Co.,Ltd.",dps,FY2025,actual,14114000000.0,jpy,jquants,2026-08-06
 1662,"Japan Petroleum Exploration Co.,Ltd.",eps,FY2025,actual,314.91,jpy,jquants,2026-08-06
 1662,"Japan Petroleum Exploration Co.,Ltd.",eps,FY2025,ytd_2q,81.46,jpy,jquants,2026-08-06
 1662,"Japan Petroleum Exploration Co.,Ltd.",eps,FY2025,ytd_3q,288.14,jpy,jquants,2026-08-06
@@ -1547,7 +1543,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1861,"Kumagai Gumi Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,1575000000.0,jpy_abs,jquants,2026-08-07
 1861,"Kumagai Gumi Co.,Ltd.",shares,FY2025,actual,43285560.0,count,jquants,2026-08-07
 1861,"Kumagai Gumi Co.,Ltd.",treasury,FY2025,actual,363800.0,count,jquants,2026-08-07
-1861,"Kumagai Gumi Co.,Ltd.",dps,FY2026,actual,8071000000.0,jpy,jquants,2026-08-07
 1861,"Kumagai Gumi Co.,Ltd.",eps,FY2026,actual,116.94,jpy,jquants,2026-08-07
 1861,"Kumagai Gumi Co.,Ltd.",eps,FY2026,ytd_1q,27.03,jpy,jquants,2026-08-07
 1861,"Kumagai Gumi Co.,Ltd.",eps,FY2026,ytd_2q,28.84,jpy,jquants,2026-08-07
@@ -1666,7 +1661,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",ordinary_profit,FY2025,ytd_3q,108832000000.0,jpy_abs,jquants,2026-07-31
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",shares,FY2025,actual,68918979.0,count,jquants,2026-07-31
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",treasury,FY2025,actual,2644922.0,count,jquants,2026-07-31
-1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",dps,FY2026,actual,49548000000.0,jpy,jquants,2026-07-31
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",eps,FY2026,actual,299.01,jpy,jquants,2026-07-31
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",eps,FY2026,ytd_1q,363.61,jpy,jquants,2026-07-31
 1878,"DAITO TRUST CONSTRUCTION CO.,LTD.",eps,FY2026,ytd_2q,150.41,jpy,jquants,2026-07-31
@@ -1957,7 +1951,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1911,"Sumitomo Forestry Co.,Ltd.",ordinary_profit,FY2024,ytd_3q,142929000000.0,jpy_abs,jquants,2026-08-07
 1911,"Sumitomo Forestry Co.,Ltd.",shares,FY2024,actual,206067368.0,count,jquants,2026-08-07
 1911,"Sumitomo Forestry Co.,Ltd.",treasury,FY2024,actual,1416955.0,count,jquants,2026-08-07
-1911,"Sumitomo Forestry Co.,Ltd.",dps,FY2025,actual,32737000000.0,jpy,jquants,2026-08-07
 1911,"Sumitomo Forestry Co.,Ltd.",eps,FY2025,actual,174.13,jpy,jquants,2026-08-07
 1911,"Sumitomo Forestry Co.,Ltd.",eps,FY2025,ytd_1q,98.65,jpy,jquants,2026-08-07
 1911,"Sumitomo Forestry Co.,Ltd.",eps,FY2025,ytd_2q,79.13,jpy,jquants,2026-08-07
@@ -2528,7 +2521,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1951,"EXEO Group,Inc.",ordinary_profit,FY2027,ytd_1q,11317000000.0,jpy_abs,jquants,2026-08-07
 1951,"EXEO Group,Inc.",eps,FY2028,consensus,202.426,jpy,yfinance,2026-12-19
 1951,"EXEO Group,Inc.",net_sales,FY2028,consensus,782300000000.0,jpy_abs,yfinance,2026-12-19
-1952,"Shin Nippon Air Technologies Co.,Ltd.",dps,FY2025,actual,3641000000.0,jpy,jquants,2026-08-07
 1952,"Shin Nippon Air Technologies Co.,Ltd.",eps,FY2025,actual,211.62,jpy,jquants,2026-08-07
 1952,"Shin Nippon Air Technologies Co.,Ltd.",eps,FY2025,ytd_2q,82.07,jpy,jquants,2026-08-07
 1952,"Shin Nippon Air Technologies Co.,Ltd.",eps,FY2025,ytd_3q,84.84,jpy,jquants,2026-08-07
@@ -2829,7 +2821,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1969,"Takasago Thermal Engineering Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,22902000000.0,jpy_abs,jquants,2026-08-05
 1969,"Takasago Thermal Engineering Co.,Ltd.",shares,FY2025,actual,70239402.0,count,jquants,2026-08-05
 1969,"Takasago Thermal Engineering Co.,Ltd.",treasury,FY2025,actual,3833131.0,count,jquants,2026-08-05
-1969,"Takasago Thermal Engineering Co.,Ltd.",dps,FY2026,actual,15336000000.0,jpy,jquants,2026-08-05
 1969,"Takasago Thermal Engineering Co.,Ltd.",eps,FY2026,actual,285.73,jpy,jquants,2026-08-05
 1969,"Takasago Thermal Engineering Co.,Ltd.",eps,FY2026,ytd_1q,135.96,jpy,jquants,2026-08-05
 1969,"Takasago Thermal Engineering Co.,Ltd.",eps,FY2026,ytd_2q,153.77,jpy,jquants,2026-08-05
@@ -2998,7 +2989,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 1980,"DAI-DAN CO.,LTD.",ordinary_profit,FY2025,ytd_3q,16977000000.0,jpy_abs,jquants,2026-08-05
 1980,"DAI-DAN CO.,LTD.",shares,FY2025,actual,45963802.0,count,jquants,2026-08-05
 1980,"DAI-DAN CO.,LTD.",treasury,FY2025,actual,3077485.0,count,jquants,2026-08-05
-1980,"DAI-DAN CO.,LTD.",dps,FY2026,actual,10849000000.0,jpy,jquants,2026-08-05
 1980,"DAI-DAN CO.,LTD.",eps,FY2026,actual,207.33,jpy,jquants,2026-08-05
 1980,"DAI-DAN CO.,LTD.",eps,FY2026,ytd_1q,160.53,jpy,jquants,2026-08-05
 1980,"DAI-DAN CO.,LTD.",eps,FY2026,ytd_2q,291.44,jpy,jquants,2026-08-05
@@ -3415,7 +3405,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 2146,"UT Group Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,6742000000.0,jpy_abs,jquants,2026-08-07
 2146,"UT Group Co.,Ltd.",shares,FY2025,actual,39860383.0,count,jquants,2026-08-07
 2146,"UT Group Co.,Ltd.",treasury,FY2025,actual,397451.0,count,jquants,2026-08-07
-2146,"UT Group Co.,Ltd.",dps,FY2026,actual,7119000000.0,jpy,jquants,2026-08-07
 2146,"UT Group Co.,Ltd.",eps,FY2026,actual,12.37,jpy,jquants,2026-08-07
 2146,"UT Group Co.,Ltd.",eps,FY2026,ytd_1q,39.67,jpy,jquants,2026-08-07
 2146,"UT Group Co.,Ltd.",eps,FY2026,ytd_2q,84.17,jpy,jquants,2026-08-07
@@ -5342,7 +5331,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 2501,SAPPORO BREWERIES LIMITED,operating_profit,FY2026,ytd_2q,-5880000000.0,jpy_abs,jquants,2026-08-07
 2501,SAPPORO BREWERIES LIMITED,eps,FY2027,consensus,55.0966,jpy,yfinance,2026-12-19
 2501,SAPPORO BREWERIES LIMITED,net_sales,FY2027,consensus,523760775330.0,jpy_abs,yfinance,2026-12-19
-2502,"Asahi Group Holdings,Ltd.",dps,FY2024,actual,74037000000.0,jpy,jquants,2026-08-14
 2502,"Asahi Group Holdings,Ltd.",eps,FY2024,actual,126.66,jpy,jquants,2026-08-14
 2502,"Asahi Group Holdings,Ltd.",eps,FY2024,ytd_3q,91.66,jpy,jquants,2026-08-14
 2502,"Asahi Group Holdings,Ltd.",net_profit,FY2024,actual,192080000000.0,jpy_abs,jquants,2026-08-14
@@ -6222,7 +6210,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 2685,"and ST HD Co.,Ltd.",ordinary_profit,FY2027,ytd_1q,8047000000.0,jpy_abs,jquants,2026-06-30
 2685,"and ST HD Co.,Ltd.",eps,FY2028,consensus,278.82828,jpy,yfinance,2026-12-19
 2685,"and ST HD Co.,Ltd.",net_sales,FY2028,consensus,324980000000.0,jpy_abs,yfinance,2026-12-19
-268A,Rigaku Holdings Corporation,dps,FY2024,actual,675000000.0,jpy,jquants,2026-08-07
 268A,Rigaku Holdings Corporation,eps,FY2024,actual,60.44,jpy,jquants,2026-08-07
 268A,Rigaku Holdings Corporation,eps,FY2024,ytd_3q,39.91,jpy,jquants,2026-08-07
 268A,Rigaku Holdings Corporation,net_profit,FY2024,actual,13615000000.0,jpy_abs,jquants,2026-08-07
@@ -9111,7 +9098,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 3116,TOYOTA BOSHOKU CORPORATION,operating_profit,FY2027,ytd_1q,15882000000.0,jpy_abs,jquants,2026-07-31
 3116,TOYOTA BOSHOKU CORPORATION,eps,FY2028,consensus,272.0498,jpy,yfinance,2026-12-19
 3116,TOYOTA BOSHOKU CORPORATION,net_sales,FY2028,consensus,2151497725980.0,jpy_abs,yfinance,2026-12-19
-3132,"MACNICA HOLDINGS,INC.",dps,FY2025,actual,12547000000.0,jpy,jquants,2026-07-27
 3132,"MACNICA HOLDINGS,INC.",eps,FY2025,actual,140.93,jpy,jquants,2026-07-27
 3132,"MACNICA HOLDINGS,INC.",eps,FY2025,ytd_2q,84.68,jpy,jquants,2026-07-27
 3132,"MACNICA HOLDINGS,INC.",eps,FY2025,ytd_3q,125.96,jpy,jquants,2026-07-27
@@ -10057,7 +10043,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 3387,create restaurants holdings inc.,ordinary_profit,FY2025,actual,3123000000.0,jpy_abs,jquants:nonconsolidated,2026-07-14
 3387,create restaurants holdings inc.,shares,FY2025,actual,212814284.0,count,jquants,2026-07-14
 3387,create restaurants holdings inc.,treasury,FY2025,actual,2387100.0,count,jquants,2026-07-14
-3387,create restaurants holdings inc.,dps,FY2026,actual,1909000000.0,jpy,jquants,2026-07-14
 3387,create restaurants holdings inc.,eps,FY2026,actual,11.11,jpy,jquants,2026-07-14
 3387,create restaurants holdings inc.,eps,FY2026,ytd_1q,9.92,jpy,jquants,2026-07-14
 3387,create restaurants holdings inc.,eps,FY2026,ytd_2q,7.59,jpy,jquants,2026-07-14
@@ -10117,7 +10102,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 3391,TSURUHA HOLDINGS INC.,ordinary_profit,FY2025,ytd_2q,27026000000.0,jpy_abs,jquants,2026-07-14
 3391,TSURUHA HOLDINGS INC.,shares,FY2025,actual,49557068.0,count,jquants,2026-07-14
 3391,TSURUHA HOLDINGS INC.,treasury,FY2025,actual,890955.0,count,jquants,2026-07-14
-3391,TSURUHA HOLDINGS INC.,dps,FY2026,actual,16958000000.0,jpy,jquants,2026-07-14
 3391,TSURUHA HOLDINGS INC.,eps,FY2026,actual,144.55,jpy,jquants,2026-07-14
 3391,TSURUHA HOLDINGS INC.,eps,FY2026,ytd_1q,228.31,jpy,jquants,2026-07-14
 3391,TSURUHA HOLDINGS INC.,eps,FY2026,ytd_2q,83.64,jpy,jquants,2026-07-14
@@ -10499,7 +10483,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 3407,ASAHI KASEI CORPORATION,ordinary_profit,FY2027,ytd_1q,85330000000.0,jpy_abs,jquants,2026-07-31
 3407,ASAHI KASEI CORPORATION,eps,FY2028,consensus,140.7732,jpy,yfinance,2026-12-19
 3407,ASAHI KASEI CORPORATION,net_sales,FY2028,consensus,3420519043000.0,jpy_abs,yfinance,2026-12-19
-3431,"MIYAJI ENGINEERING GROUP,INC.",dps,FY2025,actual,2585000000.0,jpy,jquants,2026-08-06
 3431,"MIYAJI ENGINEERING GROUP,INC.",eps,FY2025,actual,181.78,jpy,jquants,2026-08-06
 3431,"MIYAJI ENGINEERING GROUP,INC.",eps,FY2025,ytd_2q,83.69,jpy,jquants,2026-08-06
 3431,"MIYAJI ENGINEERING GROUP,INC.",eps,FY2025,ytd_3q,138.72,jpy,jquants,2026-08-06
@@ -12910,7 +12893,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4028,"ISHIHARA SANGYO KAISHA,LTD.",ordinary_profit,FY2027,ytd_1q,4142000000.0,jpy_abs,jquants,2026-08-07
 4028,"ISHIHARA SANGYO KAISHA,LTD.",eps,FY2028,consensus,333.36667,jpy,yfinance,2026-12-19
 4028,"ISHIHARA SANGYO KAISHA,LTD.",net_sales,FY2028,consensus,152900000000.0,jpy_abs,yfinance,2026-12-19
-4041,"Nippon Soda Co.,Ltd.",dps,FY2025,actual,7723000000.0,jpy,jquants,2026-08-07
 4041,"Nippon Soda Co.,Ltd.",eps,FY2025,actual,272.56,jpy,jquants,2026-08-07
 4041,"Nippon Soda Co.,Ltd.",eps,FY2025,ytd_2q,115.24,jpy,jquants,2026-08-07
 4041,"Nippon Soda Co.,Ltd.",eps,FY2025,ytd_3q,227.66,jpy,jquants,2026-08-07
@@ -13215,7 +13197,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4045,"TOAGOSEI CO.,LTD.",ordinary_profit,FY2026,ytd_2q,8580000000.0,jpy_abs,jquants,2026-07-31
 4045,"TOAGOSEI CO.,LTD.",eps,FY2027,consensus,122.5,jpy,yfinance,2026-12-19
 4045,"TOAGOSEI CO.,LTD.",net_sales,FY2027,consensus,172250000000.0,jpy_abs,yfinance,2026-12-19
-4046,"OSAKA SODA CO.,LTD.",dps,FY2025,actual,2400000000.0,jpy,jquants,2026-08-07
 4046,"OSAKA SODA CO.,LTD.",eps,FY2025,actual,81.54,jpy,jquants,2026-08-07
 4046,"OSAKA SODA CO.,LTD.",eps,FY2025,ytd_2q,38.36,jpy,jquants,2026-08-07
 4046,"OSAKA SODA CO.,LTD.",eps,FY2025,ytd_3q,62.59,jpy,jquants,2026-08-07
@@ -13419,7 +13400,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4062,"IBIDEN CO.,LTD.",ordinary_profit,FY2025,ytd_3q,35907000000.0,jpy_abs,jquants,2026-08-04
 4062,"IBIDEN CO.,LTD.",shares,FY2025,actual,140860557.0,count,jquants,2026-08-04
 4062,"IBIDEN CO.,LTD.",treasury,FY2025,actual,1250166.0,count,jquants,2026-08-04
-4062,"IBIDEN CO.,LTD.",dps,FY2026,actual,8393000000.0,jpy,jquants,2026-08-04
 4062,"IBIDEN CO.,LTD.",eps,FY2026,actual,228.16,jpy,jquants,2026-08-04
 4062,"IBIDEN CO.,LTD.",eps,FY2026,ytd_1q,91.17,jpy,jquants,2026-08-04
 4062,"IBIDEN CO.,LTD.",eps,FY2026,ytd_2q,158.07,jpy,jquants,2026-08-04
@@ -14105,7 +14085,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4183,"Mitsui Chemicals,Inc.",ordinary_profit,FY2025,actual,19753000000.0,jpy_abs,jquants:nonconsolidated,2026-08-05
 4183,"Mitsui Chemicals,Inc.",shares,FY2025,actual,200843815.0,count,jquants,2026-08-05
 4183,"Mitsui Chemicals,Inc.",treasury,FY2025,actual,13502745.0,count,jquants,2026-08-05
-4183,"Mitsui Chemicals,Inc.",dps,FY2026,actual,27924000000.0,jpy,jquants,2026-08-05
 4183,"Mitsui Chemicals,Inc.",eps,FY2026,actual,91.62,jpy,jquants,2026-08-05
 4183,"Mitsui Chemicals,Inc.",eps,FY2026,ytd_1q,3.89,jpy,jquants,2026-08-05
 4183,"Mitsui Chemicals,Inc.",eps,FY2026,ytd_2q,41.76,jpy,jquants,2026-08-05
@@ -15955,7 +15934,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4506,"Sumitomo Pharma Co.,Ltd.",operating_profit,FY2027,ytd_1q,18188000000.0,jpy_abs,jquants,2026-07-31
 4506,"Sumitomo Pharma Co.,Ltd.",eps,FY2028,consensus,237.0966,jpy,yfinance,2026-12-19
 4506,"Sumitomo Pharma Co.,Ltd.",net_sales,FY2028,consensus,631050000000.0,jpy_abs,yfinance,2026-12-19
-4507,"Shionogi & Co.,Ltd.",dps,FY2025,actual,52727000000.0,jpy,jquants,2026-08-03
 4507,"Shionogi & Co.,Ltd.",eps,FY2025,actual,200.36,jpy,jquants,2026-08-03
 4507,"Shionogi & Co.,Ltd.",eps,FY2025,ytd_2q,97.74,jpy,jquants,2026-08-03
 4507,"Shionogi & Co.,Ltd.",eps,FY2025,ytd_3q,157.3,jpy,jquants,2026-08-03
@@ -17858,7 +17836,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4681,"RESORTTRUST,INC.",ordinary_profit,FY2027,ytd_1q,8034000000.0,jpy_abs,jquants,2026-08-12
 4681,"RESORTTRUST,INC.",eps,FY2028,consensus,109.79052,jpy,yfinance,2026-12-19
 4681,"RESORTTRUST,INC.",net_sales,FY2028,consensus,276689659250.0,jpy_abs,yfinance,2026-12-19
-4684,"OBIC Co.,Ltd.",dps,FY2025,actual,30792000000.0,jpy,jquants,2026-07-22
 4684,"OBIC Co.,Ltd.",eps,FY2025,actual,146.9,jpy,jquants,2026-07-22
 4684,"OBIC Co.,Ltd.",eps,FY2025,ytd_2q,72.88,jpy,jquants,2026-07-22
 4684,"OBIC Co.,Ltd.",eps,FY2025,ytd_3q,111.44,jpy,jquants,2026-07-22
@@ -18722,7 +18699,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4819,"Digital Garage,Inc.",net_sales,FY2027,ytd_1q,9432000000.0,jpy_abs,jquants,2026-08-13
 4819,"Digital Garage,Inc.",eps,FY2028,consensus,79.8315,jpy,yfinance,2026-12-19
 4819,"Digital Garage,Inc.",net_sales,FY2028,consensus,44942161500.0,jpy_abs,yfinance,2026-12-19
-4825,WEATHERNEWS INC.,dps,FY2025,actual,1550000000.0,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2025,actual,140.77,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2025,ytd_1q,25.31,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2025,ytd_2q,51.3,jpy,jquants,2026-07-09
@@ -18745,7 +18721,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4825,WEATHERNEWS INC.,ordinary_profit,FY2025,ytd_3q,3094000000.0,jpy_abs,jquants,2026-07-09
 4825,WEATHERNEWS INC.,shares,FY2025,actual,23688000.0,count,jquants,2026-07-09
 4825,WEATHERNEWS INC.,treasury,FY2025,actual,1529152.0,count,jquants,2026-07-09
-4825,WEATHERNEWS INC.,dps,FY2026,actual,3775000000.0,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2026,actual,85.76,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2026,ytd_1q,30.34,jpy,jquants,2026-07-09
 4825,WEATHERNEWS INC.,eps,FY2026,ytd_2q,73.86,jpy,jquants,2026-07-09
@@ -18836,7 +18811,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4849,en Inc.,ordinary_profit,FY2027,ytd_1q,1606000000.0,jpy_abs,jquants,2026-08-06
 4849,en Inc.,eps,FY2028,consensus,94.35,jpy,yfinance,2026-12-19
 4849,en Inc.,net_sales,FY2028,consensus,54857500000.0,jpy_abs,yfinance,2026-12-19
-4887,"SAWAI GROUP HOLDINGS Co.,Ltd.",dps,FY2025,actual,6340000000.0,jpy,jquants,2026-08-10
 4887,"SAWAI GROUP HOLDINGS Co.,Ltd.",eps,FY2025,actual,96.54,jpy,jquants,2026-08-10
 4887,"SAWAI GROUP HOLDINGS Co.,Ltd.",eps,FY2025,ytd_2q,146.25,jpy,jquants,2026-08-10
 4887,"SAWAI GROUP HOLDINGS Co.,Ltd.",eps,FY2025,ytd_3q,201.29,jpy,jquants,2026-08-10
@@ -19108,7 +19082,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4914,TAKASAGO INTERNATIONAL CORPORATION,ordinary_profit,FY2025,ytd_3q,14065000000.0,jpy_abs,jquants,2026-08-06
 4914,TAKASAGO INTERNATIONAL CORPORATION,shares,FY2025,actual,20152397.0,count,jquants,2026-08-06
 4914,TAKASAGO INTERNATIONAL CORPORATION,treasury,FY2025,actual,661966.0,count,jquants,2026-08-06
-4914,TAKASAGO INTERNATIONAL CORPORATION,dps,FY2026,actual,5069000000.0,jpy,jquants,2026-08-06
 4914,TAKASAGO INTERNATIONAL CORPORATION,eps,FY2026,actual,97.72,jpy,jquants,2026-08-06
 4914,TAKASAGO INTERNATIONAL CORPORATION,eps,FY2026,ytd_1q,145.37,jpy,jquants,2026-08-06
 4914,TAKASAGO INTERNATIONAL CORPORATION,eps,FY2026,ytd_2q,55.37,jpy,jquants,2026-08-06
@@ -19634,7 +19607,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 4975,JCU CORPORATION,ordinary_profit,FY2027,ytd_1q,2907000000.0,jpy_abs,jquants,2026-08-06
 4975,JCU CORPORATION,eps,FY2028,consensus,386.8,jpy,yfinance,2026-12-19
 4975,JCU CORPORATION,net_sales,FY2028,consensus,36435000000.0,jpy_abs,yfinance,2026-12-19
-4980,Dexerials Corporation,dps,FY2025,actual,10292000000.0,jpy,jquants,2026-08-04
 4980,Dexerials Corporation,eps,FY2025,actual,162.04,jpy,jquants,2026-08-04
 4980,Dexerials Corporation,eps,FY2025,ytd_2q,92.27,jpy,jquants,2026-08-04
 4980,Dexerials Corporation,eps,FY2025,ytd_3q,135.97,jpy,jquants,2026-08-04
@@ -19969,7 +19941,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",ordinary_profit,FY2025,ytd_3q,97482000000.0,jpy_abs,jquants,2026-08-06
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",shares,FY2025,actual,88353761.0,count,jquants,2026-08-06
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",treasury,FY2025,actual,5703453.0,count,jquants,2026-08-06
-5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",dps,FY2026,actual,26751000000.0,jpy,jquants,2026-08-06
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",eps,FY2026,actual,453.06,jpy,jquants,2026-08-06
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",eps,FY2026,ytd_1q,-24.66,jpy,jquants,2026-08-06
 5021,"COSMO ENERGY HOLDINGS COMPANY,LIMITED",eps,FY2026,ytd_2q,143.93,jpy,jquants,2026-08-06
@@ -20759,7 +20730,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5262,Nippon Hume Corporation,ordinary_profit,FY2025,ytd_3q,3108000000.0,jpy_abs,jquants,2026-08-07
 5262,Nippon Hume Corporation,shares,FY2025,actual,29347500.0,count,jquants,2026-08-07
 5262,Nippon Hume Corporation,treasury,FY2025,actual,6113875.0,count,jquants,2026-08-07
-5262,Nippon Hume Corporation,dps,FY2026,actual,1020000000.0,jpy,jquants,2026-08-07
 5262,Nippon Hume Corporation,eps,FY2026,actual,72.42,jpy,jquants,2026-08-07
 5262,Nippon Hume Corporation,eps,FY2026,ytd_1q,54.45,jpy,jquants,2026-08-07
 5262,Nippon Hume Corporation,eps,FY2026,ytd_2q,80.63,jpy,jquants,2026-08-07
@@ -21480,7 +21450,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5401,NIPPON STEEL CORPORATION,ordinary_profit,FY2025,actual,294242000000.0,jpy_abs,jquants:nonconsolidated,2026-08-04
 5401,NIPPON STEEL CORPORATION,shares,FY2025,actual,1074726752.0,count,jquants,2026-08-04
 5401,NIPPON STEEL CORPORATION,treasury,FY2025,actual,29538220.0,count,jquants,2026-08-04
-5401,NIPPON STEEL CORPORATION,dps,FY2026,actual,125592000000.0,jpy,jquants,2026-08-04
 5401,NIPPON STEEL CORPORATION,eps,FY2026,actual,3.28,jpy,jquants,2026-08-04
 5401,NIPPON STEEL CORPORATION,eps,FY2026,ytd_1q,-187.36,jpy,jquants,2026-08-04
 5401,NIPPON STEEL CORPORATION,eps,FY2026,ytd_2q,-21.69,jpy,jquants,2026-08-04
@@ -22081,7 +22050,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5463,Maruichi Steel Tube Ltd.,ordinary_profit,FY2025,ytd_3q,20683000000.0,jpy_abs,jquants,2026-08-07
 5463,Maruichi Steel Tube Ltd.,shares,FY2025,actual,84000000.0,count,jquants,2026-08-07
 5463,Maruichi Steel Tube Ltd.,treasury,FY2025,actual,6752665.0,count,jquants,2026-08-07
-5463,Maruichi Steel Tube Ltd.,dps,FY2026,actual,10067000000.0,jpy,jquants,2026-08-07
 5463,Maruichi Steel Tube Ltd.,eps,FY2026,actual,117.99,jpy,jquants,2026-08-07
 5463,Maruichi Steel Tube Ltd.,eps,FY2026,ytd_1q,53.82,jpy,jquants,2026-08-07
 5463,Maruichi Steel Tube Ltd.,eps,FY2026,ytd_2q,46.72,jpy,jquants,2026-08-07
@@ -22384,7 +22352,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5602,"Kurimoto,Ltd.",ordinary_profit,FY2025,ytd_3q,6211000000.0,jpy_abs,jquants,2026-08-06
 5602,"Kurimoto,Ltd.",shares,FY2025,actual,12798490.0,count,jquants,2026-08-06
 5602,"Kurimoto,Ltd.",treasury,FY2025,actual,671329.0,count,jquants,2026-08-06
-5602,"Kurimoto,Ltd.",dps,FY2026,actual,3509000000.0,jpy,jquants,2026-08-06
 5602,"Kurimoto,Ltd.",eps,FY2026,actual,110.44,jpy,jquants,2026-08-06
 5602,"Kurimoto,Ltd.",eps,FY2026,ytd_1q,128.58,jpy,jquants,2026-08-06
 5602,"Kurimoto,Ltd.",eps,FY2026,ytd_2q,49.72,jpy,jquants,2026-08-06
@@ -22968,7 +22935,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 5741,UACJ Corporation,ordinary_profit,FY2025,actual,8862000000.0,jpy_abs,jquants:nonconsolidated,2026-08-06
 5741,UACJ Corporation,shares,FY2025,actual,46328193.0,count,jquants,2026-08-06
 5741,UACJ Corporation,treasury,FY2025,actual,1069580.0,count,jquants,2026-08-06
-5741,UACJ Corporation,dps,FY2026,actual,9959000000.0,jpy,jquants,2026-08-06
 5741,UACJ Corporation,eps,FY2026,actual,214.75,jpy,jquants,2026-08-06
 5741,UACJ Corporation,eps,FY2026,ytd_1q,28.98,jpy,jquants,2026-08-06
 5741,UACJ Corporation,eps,FY2026,ytd_2q,40.7,jpy,jquants,2026-08-06
@@ -24602,7 +24568,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6080,"M&A Capital Partners Co.,Ltd.",operating_profit,FY2026,ytd_3q,8109000000.0,jpy_abs,jquants,2026-07-30
 6080,"M&A Capital Partners Co.,Ltd.",eps,FY2027,consensus,330.48,jpy,yfinance,2026-12-19
 6080,"M&A Capital Partners Co.,Ltd.",net_sales,FY2027,consensus,39414200000.0,jpy_abs,yfinance,2026-12-19
-6088,SIGMAXYZ Holdings Inc.,dps,FY2025,actual,1788000000.0,jpy,jquants,2026-08-04
 6088,SIGMAXYZ Holdings Inc.,eps,FY2025,actual,51.93,jpy,jquants,2026-08-04
 6088,SIGMAXYZ Holdings Inc.,eps,FY2025,ytd_2q,54.09,jpy,jquants,2026-08-04
 6088,SIGMAXYZ Holdings Inc.,eps,FY2025,ytd_3q,39.09,jpy,jquants,2026-08-04
@@ -26960,7 +26925,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6349,KOMORI CORPORATION,net_sales,FY2028,consensus,125500000000.0,jpy_abs,yfinance,2026-12-19
 6349,KOMORI CORPORATION,eps,FY2029,consensus,156.2,jpy,yfinance,2026-12-19
 6349,KOMORI CORPORATION,net_sales,FY2029,consensus,131000000000.0,jpy_abs,yfinance,2026-12-19
-6361,EBARA CORPORATION,dps,FY2024,actual,25404000000.0,jpy,jquants,2026-08-14
 6361,EBARA CORPORATION,eps,FY2024,actual,154.62,jpy,jquants,2026-08-14
 6361,EBARA CORPORATION,eps,FY2024,ytd_3q,88.87,jpy,jquants,2026-08-14
 6361,EBARA CORPORATION,net_profit,FY2024,actual,71401000000.0,jpy_abs,jquants,2026-08-14
@@ -27249,7 +27213,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6370,Kurita Water Industries Ltd.,operating_profit,FY2027,ytd_1q,14293000000.0,jpy_abs,jquants,2026-08-06
 6370,Kurita Water Industries Ltd.,eps,FY2028,consensus,449.78976,jpy,yfinance,2026-12-19
 6370,Kurita Water Industries Ltd.,net_sales,FY2028,consensus,496950000000.0,jpy_abs,yfinance,2026-12-19
-6371,TSUBAKIMOTO CHAIN CO.,dps,FY2025,actual,8220000000.0,jpy,jquants,2026-07-30
 6371,TSUBAKIMOTO CHAIN CO.,eps,FY2025,actual,212.65,jpy,jquants,2026-07-30
 6371,TSUBAKIMOTO CHAIN CO.,eps,FY2025,ytd_2q,94.96,jpy,jquants,2026-07-30
 6371,TSUBAKIMOTO CHAIN CO.,eps,FY2025,ytd_3q,143.06,jpy,jquants,2026-07-30
@@ -28061,7 +28024,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6457,GLORY LTD.,operating_profit,FY2027,ytd_1q,4847000000.0,jpy_abs,jquants,2026-08-07
 6457,GLORY LTD.,eps,FY2028,consensus,447.4,jpy,yfinance,2026-12-19
 6457,GLORY LTD.,net_sales,FY2028,consensus,381266666670.0,jpy_abs,yfinance,2026-12-19
-6458,SINKO INDUSTRIES LTD.,dps,FY2025,actual,3608000000.0,jpy,jquants,2026-08-06
 6458,SINKO INDUSTRIES LTD.,eps,FY2025,actual,107.68,jpy,jquants,2026-08-06
 6458,SINKO INDUSTRIES LTD.,eps,FY2025,ytd_2q,128.15,jpy,jquants,2026-08-06
 6458,SINKO INDUSTRIES LTD.,eps,FY2025,ytd_3q,75.63,jpy,jquants,2026-08-06
@@ -28198,7 +28160,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6463,"TPR CO.,LTD.",ordinary_profit,FY2025,ytd_3q,11765000000.0,jpy_abs,jquants,2026-08-07
 6463,"TPR CO.,LTD.",shares,FY2025,actual,34300099.0,count,jquants,2026-08-07
 6463,"TPR CO.,LTD.",treasury,FY2025,actual,1110273.0,count,jquants,2026-08-07
-6463,"TPR CO.,LTD.",dps,FY2026,actual,3658000000.0,jpy,jquants,2026-08-07
 6463,"TPR CO.,LTD.",eps,FY2026,actual,143.1,jpy,jquants,2026-08-07
 6463,"TPR CO.,LTD.",eps,FY2026,ytd_1q,43.76,jpy,jquants,2026-08-07
 6463,"TPR CO.,LTD.",eps,FY2026,ytd_2q,74.76,jpy,jquants,2026-08-07
@@ -29137,7 +29098,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6516,"SANYO DENKI CO.,LTD.",ordinary_profit,FY2025,actual,4985000000.0,jpy_abs,jquants:nonconsolidated,2026-07-30
 6516,"SANYO DENKI CO.,LTD.",shares,FY2025,actual,12972187.0,count,jquants,2026-07-30
 6516,"SANYO DENKI CO.,LTD.",treasury,FY2025,actual,1040575.0,count,jquants,2026-07-30
-6516,"SANYO DENKI CO.,LTD.",dps,FY2026,actual,3669000000.0,jpy,jquants,2026-07-30
 6516,"SANYO DENKI CO.,LTD.",eps,FY2026,actual,243.89,jpy,jquants,2026-07-30
 6516,"SANYO DENKI CO.,LTD.",eps,FY2026,ytd_1q,88.72,jpy,jquants,2026-07-30
 6516,"SANYO DENKI CO.,LTD.",eps,FY2026,ytd_2q,98.76,jpy,jquants,2026-07-30
@@ -29563,7 +29523,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6590,SHIBAURA MECHATRONICS CORPORATION,ordinary_profit,FY2025,ytd_3q,9180000000.0,jpy_abs,jquants,2026-08-06
 6590,SHIBAURA MECHATRONICS CORPORATION,shares,FY2025,actual,13971900.0,count,jquants,2026-08-06
 6590,SHIBAURA MECHATRONICS CORPORATION,treasury,FY2025,actual,856557.0,count,jquants,2026-08-06
-6590,SHIBAURA MECHATRONICS CORPORATION,dps,FY2026,actual,3944000000.0,jpy,jquants,2026-08-06
 6590,SHIBAURA MECHATRONICS CORPORATION,eps,FY2026,actual,170.28,jpy,jquants,2026-08-06
 6590,SHIBAURA MECHATRONICS CORPORATION,eps,FY2026,ytd_1q,219.15,jpy,jquants,2026-08-06
 6590,SHIBAURA MECHATRONICS CORPORATION,eps,FY2026,ytd_2q,405.3,jpy,jquants,2026-08-06
@@ -30476,7 +30435,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6728,"ULVAC, Inc.",ordinary_profit,FY2027,company_h1,12500000000.0,jpy_abs,jquants,2026-08-14
 6728,"ULVAC, Inc.",eps,FY2028,consensus,577.13745,jpy,yfinance,2026-12-19
 6728,"ULVAC, Inc.",net_sales,FY2028,consensus,304330100570.0,jpy_abs,yfinance,2026-12-19
-6737,EIZO Corporation,dps,FY2025,actual,4321000000.0,jpy,jquants,2026-07-31
 6737,EIZO Corporation,eps,FY2025,actual,100.81,jpy,jquants,2026-07-31
 6737,EIZO Corporation,eps,FY2025,ytd_2q,17.24,jpy,jquants,2026-07-31
 6737,EIZO Corporation,eps,FY2025,ytd_3q,48.44,jpy,jquants,2026-07-31
@@ -30812,7 +30770,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6754,ANRITSU CORPORATION,operating_profit,FY2027,ytd_1q,4278000000.0,jpy_abs,jquants,2026-07-30
 6754,ANRITSU CORPORATION,eps,FY2028,consensus,165.3295,jpy,yfinance,2026-12-19
 6754,ANRITSU CORPORATION,net_sales,FY2028,consensus,162901330160.0,jpy_abs,yfinance,2026-12-19
-6758,SONY GROUP CORPORATION,dps,FY2025,actual,120597000000.0,jpy,jquants,2026-07-31
 6758,SONY GROUP CORPORATION,eps,FY2025,actual,188.71,jpy,jquants,2026-07-31
 6758,SONY GROUP CORPORATION,eps,FY2025,ytd_2q,93.84,jpy,jquants,2026-07-31
 6758,SONY GROUP CORPORATION,eps,FY2025,ytd_3q,155.83,jpy,jquants,2026-07-31
@@ -30861,7 +30818,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6758,SONY GROUP CORPORATION,operating_profit,FY2027,ytd_1q,476499000000.0,jpy_abs,jquants,2026-07-31
 6758,SONY GROUP CORPORATION,eps,FY2028,consensus,245.24886,jpy,yfinance,2026-12-19
 6758,SONY GROUP CORPORATION,net_sales,FY2028,consensus,12985889647880.0,jpy_abs,yfinance,2026-12-19
-6762,TDK Corporation,dps,FY2025,actual,56926000000.0,jpy,jquants,2026-07-31
 6762,TDK Corporation,eps,FY2025,actual,88.1,jpy,jquants,2026-07-31
 6762,TDK Corporation,eps,FY2025,ytd_2q,55.72,jpy,jquants,2026-07-31
 6762,TDK Corporation,eps,FY2025,ytd_3q,84.79,jpy,jquants,2026-07-31
@@ -31438,7 +31394,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6841,YOKOGAWA ELECTRIC CORPORATION,ordinary_profit,FY2027,ytd_1q,16878000000.0,jpy_abs,jquants,2026-08-04
 6841,YOKOGAWA ELECTRIC CORPORATION,eps,FY2028,consensus,291.17642,jpy,yfinance,2026-12-19
 6841,YOKOGAWA ELECTRIC CORPORATION,net_sales,FY2028,consensus,683783333330.0,jpy_abs,yfinance,2026-12-19
-6845,Azbil Corporation,dps,FY2025,actual,12784000000.0,jpy,jquants,2026-08-06
 6845,Azbil Corporation,eps,FY2025,actual,77.96,jpy,jquants,2026-08-06
 6845,Azbil Corporation,eps,FY2025,ytd_2q,20.74,jpy,jquants,2026-08-06
 6845,Azbil Corporation,eps,FY2025,ytd_3q,54.42,jpy,jquants,2026-08-06
@@ -32837,7 +32792,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6965,HAMAMATSU PHOTONICS K.K.,ordinary_profit,FY2026,ytd_3q,19363000000.0,jpy_abs,jquants,2026-08-06
 6965,HAMAMATSU PHOTONICS K.K.,eps,FY2027,consensus,89.23333,jpy,yfinance,2026-12-19
 6965,HAMAMATSU PHOTONICS K.K.,net_sales,FY2027,consensus,278082878800.0,jpy_abs,yfinance,2026-12-19
-6966,"Mitsui High-tec,Inc.",dps,FY2025,actual,3221000000.0,jpy,jquants,2026-09-09
 6966,"Mitsui High-tec,Inc.",eps,FY2025,actual,66.86,jpy,jquants,2026-09-09
 6966,"Mitsui High-tec,Inc.",eps,FY2025,ytd_3q,51.15,jpy,jquants,2026-09-09
 6966,"Mitsui High-tec,Inc.",net_profit,FY2025,actual,12219000000.0,jpy_abs,jquants,2026-09-09
@@ -33055,7 +33009,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 6981,"Murata Manufacturing Co.,Ltd.",operating_profit,FY2027,ytd_1q,98454000000.0,jpy_abs,jquants,2026-07-31
 6981,"Murata Manufacturing Co.,Ltd.",eps,FY2028,consensus,322.64685,jpy,yfinance,2026-12-19
 6981,"Murata Manufacturing Co.,Ltd.",net_sales,FY2028,consensus,2675415640000.0,jpy_abs,yfinance,2026-12-19
-6988,NITTO DENKO CORPORATION,dps,FY2025,actual,39110000000.0,jpy,jquants,2026-07-28
 6988,NITTO DENKO CORPORATION,eps,FY2025,actual,195.74,jpy,jquants,2026-07-28
 6988,NITTO DENKO CORPORATION,eps,FY2025,ytd_2q,113.92,jpy,jquants,2026-07-28
 6988,NITTO DENKO CORPORATION,eps,FY2025,ytd_3q,154.84,jpy,jquants,2026-07-28
@@ -33497,7 +33450,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7013,IHI Corporation,ordinary_profit,FY2025,actual,110012000000.0,jpy_abs,jquants:nonconsolidated,2026-08-05
 7013,IHI Corporation,shares,FY2025,actual,154679954.0,count,jquants,2026-08-05
 7013,IHI Corporation,treasury,FY2025,actual,3315682.0,count,jquants,2026-08-05
-7013,IHI Corporation,dps,FY2026,actual,21278000000.0,jpy,jquants,2026-08-05
 7013,IHI Corporation,eps,FY2026,actual,151.88,jpy,jquants,2026-08-05
 7013,IHI Corporation,eps,FY2026,ytd_1q,76.64,jpy,jquants,2026-08-05
 7013,IHI Corporation,eps,FY2026,ytd_2q,52.76,jpy,jquants,2026-08-05
@@ -34972,7 +34924,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7241,"FUTABA INDUSTRIAL CO.,LTD.",ordinary_profit,FY2027,ytd_1q,4102000000.0,jpy_abs,jquants,2026-07-30
 7241,"FUTABA INDUSTRIAL CO.,LTD.",eps,FY2028,consensus,168.0,jpy,yfinance,2026-12-19
 7241,"FUTABA INDUSTRIAL CO.,LTD.",net_sales,FY2028,consensus,720000000000.0,jpy_abs,yfinance,2026-12-19
-7242,KYB Corporation,dps,FY2025,actual,5378000000.0,jpy,jquants,2026-08-06
 7242,KYB Corporation,eps,FY2025,actual,281.13,jpy,jquants,2026-08-06
 7242,KYB Corporation,eps,FY2025,ytd_2q,188.17,jpy,jquants,2026-08-06
 7242,KYB Corporation,eps,FY2025,ytd_3q,169.46,jpy,jquants,2026-08-06
@@ -35084,7 +35035,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7246,"PRESS KOGYO CO.,LTD.",ordinary_profit,FY2027,ytd_1q,3900000000.0,jpy_abs,jquants,2026-08-05
 7246,"PRESS KOGYO CO.,LTD.",eps,FY2028,consensus,94.3,jpy,yfinance,2026-12-19
 7246,"PRESS KOGYO CO.,LTD.",net_sales,FY2028,consensus,223000000000.0,jpy_abs,yfinance,2026-12-19
-7259,AISIN CORPORATION,dps,FY2025,actual,46132000000.0,jpy,jquants,2026-07-31
 7259,AISIN CORPORATION,eps,FY2025,actual,137.81,jpy,jquants,2026-07-31
 7259,AISIN CORPORATION,eps,FY2025,ytd_2q,10.11,jpy,jquants,2026-07-31
 7259,AISIN CORPORATION,eps,FY2025,ytd_3q,63.14,jpy,jquants,2026-07-31
@@ -35832,7 +35782,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7313,"TS TECH CO.,LTD.",operating_profit,FY2027,ytd_1q,1732000000.0,jpy_abs,jquants,2026-08-07
 7313,"TS TECH CO.,LTD.",eps,FY2028,consensus,99.98286,jpy,yfinance,2026-12-19
 7313,"TS TECH CO.,LTD.",net_sales,FY2028,consensus,452239091110.0,jpy_abs,yfinance,2026-12-19
-7327,"Daishi Hokuetsu Financial Group,Inc.",dps,FY2025,actual,11687000000.0,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2025,actual,335.91,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2025,ytd_2q,167.38,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2025,ytd_3q,242.78,jpy,jquants,2026-07-31
@@ -35847,7 +35796,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7327,"Daishi Hokuetsu Financial Group,Inc.",ordinary_profit,FY2025,ytd_3q,29736000000.0,jpy_abs,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",shares,FY2025,actual,91885956.0,count,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",treasury,FY2025,actual,4626872.0,count,jquants,2026-07-31
-7327,"Daishi Hokuetsu Financial Group,Inc.",dps,FY2026,actual,16862000000.0,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2026,actual,160.59,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2026,ytd_1q,146.5,jpy,jquants,2026-07-31
 7327,"Daishi Hokuetsu Financial Group,Inc.",eps,FY2026,ytd_2q,87.06,jpy,jquants,2026-07-31
@@ -36047,7 +35995,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7381,"CCI Group,Inc.",ordinary_profit,FY2025,ytd_3q,11469000000.0,jpy_abs,jquants,2026-07-30
 7381,"CCI Group,Inc.",shares,FY2025,actual,23408582.0,count,jquants,2026-07-30
 7381,"CCI Group,Inc.",treasury,FY2025,actual,704884.0,count,jquants,2026-07-30
-7381,"CCI Group,Inc.",dps,FY2026,actual,5180000000.0,jpy,jquants,2026-07-30
 7381,"CCI Group,Inc.",eps,FY2026,actual,55.98,jpy,jquants,2026-07-30
 7381,"CCI Group,Inc.",eps,FY2026,ytd_1q,251.48,jpy,jquants,2026-07-30
 7381,"CCI Group,Inc.",eps,FY2026,ytd_2q,35.74,jpy,jquants,2026-07-30
@@ -36196,7 +36143,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7419,"Nojima Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,34794000000.0,jpy_abs,jquants,2026-07-30
 7419,"Nojima Co.,Ltd.",shares,FY2025,actual,102579232.0,count,jquants,2026-07-30
 7419,"Nojima Co.,Ltd.",treasury,FY2025,actual,6794435.0,count,jquants,2026-07-30
-7419,"Nojima Co.,Ltd.",dps,FY2026,actual,5171000000.0,jpy,jquants,2026-07-30
 7419,"Nojima Co.,Ltd.",eps,FY2026,actual,134.61,jpy,jquants,2026-07-30
 7419,"Nojima Co.,Ltd.",eps,FY2026,ytd_1q,103.93,jpy,jquants,2026-07-30
 7419,"Nojima Co.,Ltd.",eps,FY2026,ytd_2q,202.06,jpy,jquants,2026-07-30
@@ -37013,7 +36959,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7552,HAPPINET CORPORATION,ordinary_profit,FY2025,ytd_3q,10074000000.0,jpy_abs,jquants,2026-08-10
 7552,HAPPINET CORPORATION,shares,FY2025,actual,24050000.0,count,jquants,2026-08-10
 7552,HAPPINET CORPORATION,treasury,FY2025,actual,2104362.0,count,jquants,2026-08-10
-7552,HAPPINET CORPORATION,dps,FY2026,actual,4161000000.0,jpy,jquants,2026-08-10
 7552,HAPPINET CORPORATION,eps,FY2026,actual,230.91,jpy,jquants,2026-08-10
 7552,HAPPINET CORPORATION,eps,FY2026,ytd_1q,151.21,jpy,jquants,2026-08-10
 7552,HAPPINET CORPORATION,eps,FY2026,ytd_2q,303.88,jpy,jquants,2026-08-10
@@ -37269,7 +37214,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7595,ARGO GRAPHICS Inc.,ordinary_profit,FY2025,ytd_3q,7964000000.0,jpy_abs,jquants,2026-07-31
 7595,ARGO GRAPHICS Inc.,shares,FY2025,actual,22354000.0,count,jquants,2026-07-31
 7595,ARGO GRAPHICS Inc.,treasury,FY2025,actual,1047377.0,count,jquants,2026-07-31
-7595,ARGO GRAPHICS Inc.,dps,FY2026,actual,5648000000.0,jpy,jquants,2026-07-31
 7595,ARGO GRAPHICS Inc.,eps,FY2026,actual,263.53,jpy,jquants,2026-07-31
 7595,ARGO GRAPHICS Inc.,eps,FY2026,ytd_1q,77.69,jpy,jquants,2026-07-31
 7595,ARGO GRAPHICS Inc.,eps,FY2026,ytd_2q,45.23,jpy,jquants,2026-07-31
@@ -38171,7 +38115,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7735,"SCREEN Holdings Co.,Ltd.",ordinary_profit,FY2027,ytd_1q,15419000000.0,jpy_abs,jquants,2026-08-13
 7735,"SCREEN Holdings Co.,Ltd.",eps,FY2028,consensus,863.4482,jpy,yfinance,2026-12-19
 7735,"SCREEN Holdings Co.,Ltd.",net_sales,FY2028,consensus,928738115560.0,jpy_abs,yfinance,2026-12-19
-7740,"Tamron Co.,Ltd.",dps,FY2024,actual,5841000000.0,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",eps,FY2024,actual,351.6,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",eps,FY2024,ytd_3q,295.77,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",net_profit,FY2024,actual,14526000000.0,jpy_abs,jquants,2026-08-07
@@ -38184,7 +38127,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7740,"Tamron Co.,Ltd.",ordinary_profit,FY2024,ytd_3q,16673000000.0,jpy_abs,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",shares,FY2024,actual,46000000.0,count,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",treasury,FY2024,actual,4781816.0,count,jquants,2026-08-07
-7740,"Tamron Co.,Ltd.",dps,FY2025,actual,5910000000.0,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",eps,FY2025,actual,72.79,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",eps,FY2025,ytd_1q,69.74,jpy,jquants,2026-08-07
 7740,"Tamron Co.,Ltd.",eps,FY2025,ytd_2q,42.48,jpy,jquants,2026-08-07
@@ -38287,7 +38229,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7744,"Noritsu Koki Co.,Ltd.",ordinary_profit,FY2024,actual,4608000000.0,jpy_abs,jquants:nonconsolidated,2026-08-14
 7744,"Noritsu Koki Co.,Ltd.",shares,FY2024,actual,36190872.0,count,jquants,2026-08-14
 7744,"Noritsu Koki Co.,Ltd.",treasury,FY2024,actual,490314.0,count,jquants,2026-08-14
-7744,"Noritsu Koki Co.,Ltd.",dps,FY2025,actual,7861000000.0,jpy,jquants,2026-08-14
 7744,"Noritsu Koki Co.,Ltd.",eps,FY2025,actual,146.95,jpy,jquants,2026-08-14
 7744,"Noritsu Koki Co.,Ltd.",eps,FY2025,ytd_1q,78.94,jpy,jquants,2026-08-14
 7744,"Noritsu Koki Co.,Ltd.",eps,FY2025,ytd_2q,68.17,jpy,jquants,2026-08-14
@@ -39257,7 +39198,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7911,TOPPAN Holdings Inc.,net_sales,FY2028,consensus,1928881200000.0,jpy_abs,yfinance,2026-12-19
 7911,TOPPAN Holdings Inc.,eps,FY2029,consensus,154.626,jpy,yfinance,2026-12-19
 7911,TOPPAN Holdings Inc.,net_sales,FY2029,consensus,1995220000000.0,jpy_abs,yfinance,2026-12-19
-7912,"Dai Nippon Printing Co.,Ltd.",dps,FY2025,actual,17302000000.0,jpy,jquants,2026-08-07
 7912,"Dai Nippon Printing Co.,Ltd.",eps,FY2025,actual,238.9,jpy,jquants,2026-08-07
 7912,"Dai Nippon Printing Co.,Ltd.",eps,FY2025,ytd_2q,191.12,jpy,jquants,2026-08-07
 7912,"Dai Nippon Printing Co.,Ltd.",eps,FY2025,ytd_3q,248.85,jpy,jquants,2026-08-07
@@ -39364,7 +39304,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7915,"Nissha Co.,Ltd.",operating_profit,FY2026,ytd_1q,750000000.0,jpy_abs,jquants,2026-05-12
 7915,"Nissha Co.,Ltd.",eps,FY2027,consensus,88.00049,jpy,yfinance,2026-12-19
 7915,"Nissha Co.,Ltd.",net_sales,FY2027,consensus,204154501170.0,jpy_abs,yfinance,2026-12-19
-7936,ASICS Corporation,dps,FY2024,actual,14390000000.0,jpy,jquants,2026-08-14
 7936,ASICS Corporation,eps,FY2024,actual,88.3,jpy,jquants,2026-08-14
 7936,ASICS Corporation,eps,FY2024,ytd_3q,89.61,jpy,jquants,2026-08-14
 7936,ASICS Corporation,net_profit,FY2024,actual,63806000000.0,jpy_abs,jquants,2026-08-14
@@ -39597,7 +39536,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7947,FP CORPORATION,ordinary_profit,FY2027,ytd_1q,4258000000.0,jpy_abs,jquants,2026-07-31
 7947,FP CORPORATION,eps,FY2028,consensus,223.17213,jpy,yfinance,2026-12-19
 7947,FP CORPORATION,net_sales,FY2028,consensus,270023541849.0,jpy_abs,yfinance,2026-12-19
-7951,YAMAHA CORPORATION,dps,FY2025,actual,11948000000.0,jpy,jquants,2026-08-04
 7951,YAMAHA CORPORATION,eps,FY2025,actual,27.58,jpy,jquants,2026-08-04
 7951,YAMAHA CORPORATION,eps,FY2025,ytd_2q,10.67,jpy,jquants,2026-08-04
 7951,YAMAHA CORPORATION,eps,FY2025,ytd_3q,29.13,jpy,jquants,2026-08-04
@@ -40136,7 +40074,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 7984,"KOKUYO CO.,LTD.",ordinary_profit,FY2024,ytd_3q,19197000000.0,jpy_abs,jquants,2026-07-31
 7984,"KOKUYO CO.,LTD.",shares,FY2024,actual,115742463.0,count,jquants,2026-07-31
 7984,"KOKUYO CO.,LTD.",treasury,FY2024,actual,2428833.0,count,jquants,2026-07-31
-7984,"KOKUYO CO.,LTD.",dps,FY2025,actual,10749000000.0,jpy,jquants,2026-07-31
 7984,"KOKUYO CO.,LTD.",eps,FY2025,actual,48.3,jpy,jquants,2026-07-31
 7984,"KOKUYO CO.,LTD.",eps,FY2025,ytd_1q,88.36,jpy,jquants,2026-07-31
 7984,"KOKUYO CO.,LTD.",eps,FY2025,ytd_2q,30.57,jpy,jquants,2026-07-31
@@ -40444,7 +40381,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8001,ITOCHU Corporation,ordinary_profit,FY2025,actual,468241000000.0,jpy_abs,jquants:nonconsolidated,2026-08-06
 8001,ITOCHU Corporation,shares,FY2025,actual,1584889504.0,count,jquants,2026-08-06
 8001,ITOCHU Corporation,treasury,FY2025,actual,167100878.0,count,jquants,2026-08-06
-8001,ITOCHU Corporation,dps,FY2026,actual,294692000000.0,jpy,jquants,2026-08-06
 8001,ITOCHU Corporation,eps,FY2026,actual,128.0,jpy,jquants,2026-08-06
 8001,ITOCHU Corporation,eps,FY2026,ytd_1q,200.5,jpy,jquants,2026-08-06
 8001,ITOCHU Corporation,eps,FY2026,ytd_2q,354.18,jpy,jquants,2026-08-06
@@ -40769,7 +40705,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8020,KANEMATSU CORPORATION,ordinary_profit,FY2025,actual,15413000000.0,jpy_abs,jquants:nonconsolidated,2026-08-04
 8020,KANEMATSU CORPORATION,shares,FY2025,actual,84500202.0,count,jquants,2026-08-04
 8020,KANEMATSU CORPORATION,treasury,FY2025,actual,1391064.0,count,jquants,2026-08-04
-8020,KANEMATSU CORPORATION,dps,FY2026,actual,10613000000.0,jpy,jquants,2026-08-04
 8020,KANEMATSU CORPORATION,eps,FY2026,actual,195.52,jpy,jquants,2026-08-04
 8020,KANEMATSU CORPORATION,eps,FY2026,ytd_1q,84.04,jpy,jquants,2026-08-04
 8020,KANEMATSU CORPORATION,eps,FY2026,ytd_2q,194.1,jpy,jquants,2026-08-04
@@ -41334,7 +41269,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8061,SEIKA CORPORATION,ordinary_profit,FY2025,ytd_3q,5879000000.0,jpy_abs,jquants,2026-08-07
 8061,SEIKA CORPORATION,shares,FY2025,actual,12320650.0,count,jquants,2026-08-07
 8061,SEIKA CORPORATION,treasury,FY2025,actual,337953.0,count,jquants,2026-08-07
-8061,SEIKA CORPORATION,dps,FY2026,actual,2965000000.0,jpy,jquants,2026-08-07
 8061,SEIKA CORPORATION,eps,FY2026,actual,208.44,jpy,jquants,2026-08-07
 8061,SEIKA CORPORATION,eps,FY2026,ytd_1q,148.85,jpy,jquants,2026-08-07
 8061,SEIKA CORPORATION,eps,FY2026,ytd_2q,86.71,jpy,jquants,2026-08-07
@@ -41809,7 +41743,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8111,Goldwin Inc.,ordinary_profit,FY2025,ytd_3q,21885000000.0,jpy_abs,jquants,2026-08-06
 8111,Goldwin Inc.,shares,FY2025,actual,47448172.0,count,jquants,2026-08-06
 8111,Goldwin Inc.,treasury,FY2025,actual,3117394.0,count,jquants,2026-08-06
-8111,Goldwin Inc.,dps,FY2026,actual,7983000000.0,jpy,jquants,2026-08-06
 8111,Goldwin Inc.,eps,FY2026,actual,175.76,jpy,jquants,2026-08-06
 8111,Goldwin Inc.,eps,FY2026,ytd_1q,69.99,jpy,jquants,2026-08-06
 8111,Goldwin Inc.,eps,FY2026,ytd_2q,49.56,jpy,jquants,2026-08-06
@@ -42235,7 +42168,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8153,"MOS FOOD SERVICES,INC.",ordinary_profit,FY2027,company,5700000000.0,jpy_abs,jquants,2026-08-07
 8153,"MOS FOOD SERVICES,INC.",ordinary_profit,FY2027,ytd_1q,893000000.0,jpy_abs,jquants,2026-08-07
 8153,"MOS FOOD SERVICES,INC.",net_sales,FY2028,consensus,0.0,jpy_abs,yfinance,2026-12-19
-8154,"KAGA ELECTRONICS CO.,LTD.",dps,FY2025,actual,5781000000.0,jpy,jquants,2026-09-25
 8154,"KAGA ELECTRONICS CO.,LTD.",eps,FY2025,actual,325.08,jpy,jquants,2026-09-25
 8154,"KAGA ELECTRONICS CO.,LTD.",eps,FY2025,ytd_2q,151.15,jpy,jquants,2026-09-25
 8154,"KAGA ELECTRONICS CO.,LTD.",eps,FY2025,ytd_3q,241.97,jpy,jquants,2026-09-25
@@ -42894,7 +42826,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8227,"SHIMAMURA Co.,Ltd.",ordinary_profit,FY2027,ytd_1q,18794000000.0,jpy_abs,jquants,2026-06-29
 8227,"SHIMAMURA Co.,Ltd.",eps,FY2028,consensus,247.5943,jpy,yfinance,2026-12-19
 8227,"SHIMAMURA Co.,Ltd.",net_sales,FY2028,consensus,759254400000.0,jpy_abs,yfinance,2026-12-19
-8233,"Takashimaya Company,Limited",dps,FY2025,actual,7571000000.0,jpy,jquants,2026-06-30
 8233,"Takashimaya Company,Limited",eps,FY2025,actual,126.33,jpy,jquants,2026-06-30
 8233,"Takashimaya Company,Limited",eps,FY2025,ytd_2q,60.47,jpy,jquants,2026-06-30
 8233,"Takashimaya Company,Limited",eps,FY2025,ytd_3q,82.75,jpy,jquants,2026-06-30
@@ -43184,7 +43115,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8267,"AEON CO.,LTD.",ordinary_profit,FY2025,ytd_3q,102063000000.0,jpy_abs,jquants,2026-07-10
 8267,"AEON CO.,LTD.",shares,FY2025,actual,871924572.0,count,jquants,2026-07-10
 8267,"AEON CO.,LTD.",treasury,FY2025,actual,10929896.0,count,jquants,2026-07-10
-8267,"AEON CO.,LTD.",dps,FY2026,actual,37845000000.0,jpy,jquants,2026-07-10
 8267,"AEON CO.,LTD.",eps,FY2026,actual,26.87,jpy,jquants,2026-07-10
 8267,"AEON CO.,LTD.",eps,FY2026,ytd_1q,-7.63,jpy,jquants,2026-07-10
 8267,"AEON CO.,LTD.",eps,FY2026,ytd_2q,1.53,jpy,jquants,2026-07-10
@@ -43777,7 +43707,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8309,"Sumitomo Mitsui Trust Group,Inc.",ordinary_profit,FY2027,ytd_1q,173469000000.0,jpy_abs,jquants,2026-07-30
 8309,"Sumitomo Mitsui Trust Group,Inc.",eps,FY2028,consensus,159.41312,jpy,yfinance,2026-12-19
 8309,"Sumitomo Mitsui Trust Group,Inc.",net_sales,FY2028,consensus,1183799881070.0,jpy_abs,yfinance,2026-12-19
-8316,"Sumitomo Mitsui Financial Group,Inc.",dps,FY2025,actual,475061000000.0,jpy,jquants,2026-07-31
 8316,"Sumitomo Mitsui Financial Group,Inc.",eps,FY2025,actual,301.55,jpy,jquants,2026-07-31
 8316,"Sumitomo Mitsui Financial Group,Inc.",eps,FY2025,ytd_2q,184.77,jpy,jquants,2026-07-31
 8316,"Sumitomo Mitsui Financial Group,Inc.",eps,FY2025,ytd_3q,289.99,jpy,jquants,2026-07-31
@@ -45136,7 +45065,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8473,"SBI Holdings,Inc.",ordinary_profit,FY2025,actual,112730000000.0,jpy_abs,jquants:nonconsolidated,2026-07-31
 8473,"SBI Holdings,Inc.",shares,FY2025,actual,303056907.0,count,jquants,2026-07-31
 8473,"SBI Holdings,Inc.",treasury,FY2025,actual,32768.0,count,jquants,2026-07-31
-8473,"SBI Holdings,Inc.",dps,FY2026,actual,61689000000.0,jpy,jquants,2026-07-31
 8473,"SBI Holdings,Inc.",dps,FY2026,company,75.0,jpy,jquants,2026-05-01
 8473,"SBI Holdings,Inc.",eps,FY2026,actual,666.82,jpy,jquants,2026-07-31
 8473,"SBI Holdings,Inc.",eps,FY2026,ytd_1q,279.2,jpy,jquants,2026-07-31
@@ -45230,7 +45158,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8522,"The Bank of Nagoya,Ltd.",ordinary_profit,FY2025,ytd_3q,17016000000.0,jpy_abs,jquants,2026-08-05
 8522,"The Bank of Nagoya,Ltd.",shares,FY2025,actual,16455487.0,count,jquants,2026-08-05
 8522,"The Bank of Nagoya,Ltd.",treasury,FY2025,actual,62998.0,count,jquants,2026-08-05
-8522,"The Bank of Nagoya,Ltd.",dps,FY2026,actual,8363000000.0,jpy,jquants,2026-08-05
 8522,"The Bank of Nagoya,Ltd.",eps,FY2026,actual,412.05,jpy,jquants,2026-08-05
 8522,"The Bank of Nagoya,Ltd.",eps,FY2026,ytd_1q,319.36,jpy,jquants,2026-08-05
 8522,"The Bank of Nagoya,Ltd.",eps,FY2026,ytd_2q,185.93,jpy,jquants,2026-08-05
@@ -46183,7 +46110,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8630,"Sompo Holdings,Inc.",net_sales,FY2027,consensus,6895500000000.0,jpy_abs,yfinance,2026-12-19
 8630,"Sompo Holdings,Inc.",eps,FY2028,consensus,666.4923,jpy,yfinance,2026-12-19
 8630,"Sompo Holdings,Inc.",net_sales,FY2028,consensus,7207700000000.0,jpy_abs,yfinance,2026-12-19
-8697,"Japan Exchange Group,Inc.",dps,FY2025,actual,47528000000.0,jpy,jquants,2026-09-24
 8697,"Japan Exchange Group,Inc.",eps,FY2025,actual,58.72,jpy,jquants,2026-09-24
 8697,"Japan Exchange Group,Inc.",eps,FY2025,ytd_2q,31.05,jpy,jquants,2026-09-24
 8697,"Japan Exchange Group,Inc.",eps,FY2025,ytd_3q,45.14,jpy,jquants,2026-09-24
@@ -46999,7 +46925,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 8830,"Sumitomo Realty & Development Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,218743000000.0,jpy_abs,jquants,2026-08-06
 8830,"Sumitomo Realty & Development Co.,Ltd.",shares,FY2025,actual,476085978.0,count,jquants,2026-08-06
 8830,"Sumitomo Realty & Development Co.,Ltd.",treasury,FY2025,actual,5416044.0,count,jquants,2026-08-06
-8830,"Sumitomo Realty & Development Co.,Ltd.",dps,FY2026,actual,40969000000.0,jpy,jquants,2026-08-06
 8830,"Sumitomo Realty & Development Co.,Ltd.",eps,FY2026,actual,228.42,jpy,jquants,2026-08-06
 8830,"Sumitomo Realty & Development Co.,Ltd.",eps,FY2026,ytd_1q,157.91,jpy,jquants,2026-08-06
 8830,"Sumitomo Realty & Development Co.,Ltd.",eps,FY2026,ytd_2q,253.74,jpy,jquants,2026-08-06
@@ -47906,7 +47831,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9008,Keio Corporation,ordinary_profit,FY2027,ytd_1q,16162000000.0,jpy_abs,jquants,2026-08-06
 9008,Keio Corporation,eps,FY2028,consensus,68.64314,jpy,yfinance,2026-12-19
 9008,Keio Corporation,net_sales,FY2028,consensus,534420000000.0,jpy_abs,yfinance,2026-12-19
-9009,"Keisei Electric Railway Co.,Ltd.",dps,FY2025,actual,10250000000.0,jpy,jquants,2026-07-31
 9009,"Keisei Electric Railway Co.,Ltd.",eps,FY2025,actual,143.46,jpy,jquants,2026-07-31
 9009,"Keisei Electric Railway Co.,Ltd.",eps,FY2025,ytd_2q,132.26,jpy,jquants,2026-07-31
 9009,"Keisei Electric Railway Co.,Ltd.",eps,FY2025,ytd_3q,124.36,jpy,jquants,2026-07-31
@@ -48437,7 +48361,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9031,"Nishi-Nippon Railroad Co.,Ltd.",ordinary_profit,FY2027,ytd_1q,7633000000.0,jpy_abs,jquants,2026-08-06
 9031,"Nishi-Nippon Railroad Co.,Ltd.",eps,FY2028,consensus,306.63416,jpy,yfinance,2026-12-19
 9031,"Nishi-Nippon Railroad Co.,Ltd.",net_sales,FY2028,consensus,525100000000.0,jpy_abs,yfinance,2026-12-19
-9037,"HAMAKYOREX CO.,LTD.",dps,FY2025,actual,2592000000.0,jpy,jquants,2026-07-30
 9037,"HAMAKYOREX CO.,LTD.",eps,FY2025,actual,120.13,jpy,jquants,2026-07-30
 9037,"HAMAKYOREX CO.,LTD.",eps,FY2025,ytd_2q,57.35,jpy,jquants,2026-07-30
 9037,"HAMAKYOREX CO.,LTD.",eps,FY2025,ytd_3q,92.39,jpy,jquants,2026-07-30
@@ -49104,7 +49027,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9069,"SENKO Group Holdings Co.,Ltd.",ordinary_profit,FY2027,ytd_1q,10239000000.0,jpy_abs,jquants,2026-08-12
 9069,"SENKO Group Holdings Co.,Ltd.",eps,FY2028,consensus,170.94336,jpy,yfinance,2026-12-19
 9069,"SENKO Group Holdings Co.,Ltd.",net_sales,FY2028,consensus,1074035000000.0,jpy_abs,yfinance,2026-12-19
-9072,"NIKKON Holdings Co.,Ltd.",dps,FY2025,actual,6630000000.0,jpy,jquants,2026-08-07
 9072,"NIKKON Holdings Co.,Ltd.",eps,FY2025,actual,133.99,jpy,jquants,2026-08-07
 9072,"NIKKON Holdings Co.,Ltd.",eps,FY2025,ytd_1q,70.57,jpy,jquants,2026-08-07
 9072,"NIKKON Holdings Co.,Ltd.",eps,FY2025,ytd_2q,52.07,jpy,jquants,2026-08-07
@@ -50120,7 +50042,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9274,"KPP GROUP HOLDINGS CO.,LTD.",ordinary_profit,FY2027,company,6500000000.0,jpy_abs,jquants,2026-08-07
 9274,"KPP GROUP HOLDINGS CO.,LTD.",ordinary_profit,FY2027,ytd_1q,1568000000.0,jpy_abs,jquants,2026-08-07
 9274,"KPP GROUP HOLDINGS CO.,LTD.",net_sales,FY2028,consensus,0.0,jpy_abs,yfinance,2026-12-19
-9301,Mitsubishi Logistics Corporation,dps,FY2025,actual,11705000000.0,jpy,jquants,2026-07-31
 9301,Mitsubishi Logistics Corporation,eps,FY2025,actual,85.92,jpy,jquants,2026-07-31
 9301,Mitsubishi Logistics Corporation,eps,FY2025,ytd_2q,217.4,jpy,jquants,2026-07-31
 9301,Mitsubishi Logistics Corporation,eps,FY2025,ytd_3q,59.75,jpy,jquants,2026-07-31
@@ -50935,7 +50856,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9433,KDDI CORPORATION,operating_profit,FY2027,ytd_1q,314248000000.0,jpy_abs,jquants,2026-08-07
 9433,KDDI CORPORATION,eps,FY2028,consensus,213.96642,jpy,yfinance,2026-12-19
 9433,KDDI CORPORATION,net_sales,FY2028,consensus,6566078338260.0,jpy_abs,yfinance,2026-12-19
-9434,SoftBank Corp.,dps,FY2025,actual,408226000000.0,jpy,jquants,2026-08-04
 9434,SoftBank Corp.,eps,FY2025,actual,10.99,jpy,jquants,2026-08-04
 9434,SoftBank Corp.,eps,FY2025,ytd_2q,6.83,jpy,jquants,2026-08-04
 9434,SoftBank Corp.,eps,FY2025,ytd_3q,9.16,jpy,jquants,2026-08-04
@@ -52696,7 +52616,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9682,DTS CORPORATION,ordinary_profit,FY2025,ytd_3q,10629000000.0,jpy_abs,jquants,2026-07-31
 9682,DTS CORPORATION,shares,FY2025,actual,41498032.0,count,jquants,2026-07-31
 9682,DTS CORPORATION,treasury,FY2025,actual,1202005.0,count,jquants,2026-07-31
-9682,DTS CORPORATION,dps,FY2026,actual,5895000000.0,jpy,jquants,2026-07-31
 9682,DTS CORPORATION,eps,FY2026,actual,72.94,jpy,jquants,2026-07-31
 9682,DTS CORPORATION,eps,FY2026,ytd_1q,67.16,jpy,jquants,2026-07-31
 9682,DTS CORPORATION,eps,FY2026,ytd_2q,34.17,jpy,jquants,2026-07-31
@@ -52753,7 +52672,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",ordinary_profit,FY2025,ytd_3q,37759000000.0,jpy_abs,jquants,2026-08-10
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",shares,FY2025,actual,122531596.0,count,jquants,2026-08-10
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",treasury,FY2025,actual,2431491.0,count,jquants,2026-08-10
-9684,"SQUARE ENIX HOLDINGS CO.,LTD.",dps,FY2026,actual,15505000000.0,jpy,jquants,2026-08-10
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",eps,FY2026,actual,82.15,jpy,jquants,2026-08-10
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",eps,FY2026,ytd_1q,40.0,jpy,jquants,2026-08-10
 9684,"SQUARE ENIX HOLDINGS CO.,LTD.",eps,FY2026,ytd_2q,27.89,jpy,jquants,2026-08-10
@@ -53211,7 +53129,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9722,FUJITA KANKO INC.,ordinary_profit,FY2026,ytd_2q,6072000000.0,jpy_abs,jquants,2026-08-06
 9722,FUJITA KANKO INC.,eps,FY2027,consensus,167.7,jpy,yfinance,2026-12-19
 9722,FUJITA KANKO INC.,net_sales,FY2027,consensus,89550000000.0,jpy_abs,yfinance,2026-12-19
-9735,"SECOM CO.,LTD.",dps,FY2025,actual,40484000000.0,jpy,jquants,2026-08-07
 9735,"SECOM CO.,LTD.",eps,FY2025,actual,259.97,jpy,jquants,2026-08-07
 9735,"SECOM CO.,LTD.",eps,FY2025,ytd_2q,120.97,jpy,jquants,2026-08-07
 9735,"SECOM CO.,LTD.",eps,FY2025,ytd_3q,190.92,jpy,jquants,2026-08-07
@@ -54068,7 +53985,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9843,"Nitori Holdings Co.,Ltd.",ordinary_profit,FY2025,ytd_3q,103250000000.0,jpy_abs,jquants,2026-08-07
 9843,"Nitori Holdings Co.,Ltd.",shares,FY2025,actual,114443496.0,count,jquants,2026-08-07
 9843,"Nitori Holdings Co.,Ltd.",treasury,FY2025,actual,1431914.0,count,jquants,2026-08-07
-9843,"Nitori Holdings Co.,Ltd.",dps,FY2026,actual,17463000000.0,jpy,jquants,2026-08-07
 9843,"Nitori Holdings Co.,Ltd.",eps,FY2026,actual,157.98,jpy,jquants,2026-08-07
 9843,"Nitori Holdings Co.,Ltd.",eps,FY2026,ytd_1q,231.44,jpy,jquants,2026-08-07
 9843,"Nitori Holdings Co.,Ltd.",eps,FY2026,ytd_2q,73.87,jpy,jquants,2026-08-07
@@ -54489,7 +54405,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9934,"INABA DENKISANGYO CO.,LTD.",ordinary_profit,FY2025,ytd_3q,18506000000.0,jpy_abs,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",shares,FY2025,actual,56824200.0,count,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",treasury,FY2025,actual,707604.0,count,jquants,2026-07-31
-9934,"INABA DENKISANGYO CO.,LTD.",dps,FY2026,actual,9569000000.0,jpy,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",eps,FY2026,actual,208.49,jpy,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",eps,FY2026,ytd_1q,83.97,jpy,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",eps,FY2026,ytd_2q,188.82,jpy,jquants,2026-07-31
@@ -54526,7 +54441,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9934,"INABA DENKISANGYO CO.,LTD.",ordinary_profit,FY2027,company,34400000000.0,jpy_abs,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",ordinary_profit,FY2027,ytd_1q,11752000000.0,jpy_abs,jquants,2026-07-31
 9934,"INABA DENKISANGYO CO.,LTD.",net_sales,FY2028,consensus,0.0,jpy_abs,yfinance,2026-12-19
-9936,OHSHO FOOD SERVICE CORP.,dps,FY2025,actual,2995000000.0,jpy,jquants,2026-07-31
 9936,OHSHO FOOD SERVICE CORP.,eps,FY2025,actual,142.88,jpy,jquants,2026-07-31
 9936,OHSHO FOOD SERVICE CORP.,eps,FY2025,ytd_2q,64.55,jpy,jquants,2026-07-31
 9936,OHSHO FOOD SERVICE CORP.,eps,FY2025,ytd_3q,92.16,jpy,jquants,2026-07-31
@@ -54946,7 +54860,6 @@ code,name,metric,fy,basis,value,unit,source,as_of
 9984,SoftBank Group Corp.,ordinary_profit,FY2025,actual,-481572000000.0,jpy_abs,jquants:nonconsolidated,2026-08-06
 9984,SoftBank Group Corp.,shares,FY2025,actual,1469995230.0,count,jquants,2026-08-06
 9984,SoftBank Group Corp.,treasury,FY2025,actual,32398924.0,count,jquants,2026-08-06
-9984,SoftBank Group Corp.,dps,FY2026,actual,62686000000.0,jpy,jquants,2026-08-06
 9984,SoftBank Group Corp.,eps,FY2026,actual,873.51,jpy,jquants,2026-08-06
 9984,SoftBank Group Corp.,eps,FY2026,ytd_1q,291.71,jpy,jquants,2026-08-06
 9984,SoftBank Group Corp.,eps,FY2026,ytd_2q,2041.5,jpy,jquants,2026-08-06
